@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:42:56.523Z",
+  "generatedAt": "2026-12-08T16:17:20.322Z",
   "sessions": [
     {
       "series": "goodwood_festival_of_speed",
@@ -419,32 +419,6 @@
     },
     {
       "series": "asian_le_mans",
-      "eventName": "4 Hours of Portimão | Race 2",
-      "circuit": "Autódromo Internacional do Algarve",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-02-21T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [],
-      "broadcastersVerifiedAt": null
-    },
-    {
-      "series": "asian_le_mans",
-      "eventName": "4 Hours of Jerez | Race 2",
-      "circuit": "Circuito de Jerez",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-01-17T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [],
-      "broadcastersVerifiedAt": null
-    },
-    {
-      "series": "asian_le_mans",
       "eventName": "4 Hours of Portimão | Race 1",
       "circuit": "Autódromo Internacional do Algarve",
       "round": null,
@@ -470,13 +444,96 @@
       "broadcastersVerifiedAt": null
     },
     {
+      "series": "asian_le_mans",
+      "eventName": "4 Hours of Jerez | Race 2",
+      "circuit": "Circuito de Jerez",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-01-17T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [],
+      "broadcastersVerifiedAt": null
+    },
+    {
+      "series": "asian_le_mans",
+      "eventName": "4 Hours of Portimão | Race 2",
+      "circuit": "Autódromo Internacional do Algarve",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-02-21T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [],
+      "broadcastersVerifiedAt": null
+    },
+    {
       "series": "imsa",
       "eventName": "Roar Before the Rolex 24",
       "circuit": "Daytona International Speedway",
       "round": null,
-      "sessionType": "fp",
-      "startUtc": "2027-01-22T00:00:00.000Z",
-      "endUtc": "2027-01-23T00:00:00.000Z",
+      "sessionType": "race",
+      "startUtc": "2027-01-23T14:55:00.000Z",
+      "endUtc": "2027-01-23T16:25:00.000Z",
+      "source": "ics",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube / IMSA TV (nur 'Available Globally'-Sessions)",
+          "type": "free-stream",
+          "url": "https://www.imsa.com/tvlive/"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29"
+    },
+    {
+      "series": "imsa",
+      "eventName": "Roar Before the Rolex 24",
+      "circuit": "Daytona International Speedway",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-01-23T19:40:00.000Z",
+      "endUtc": "2027-01-23T21:10:00.000Z",
+      "source": "ics",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube / IMSA TV (nur 'Available Globally'-Sessions)",
+          "type": "free-stream",
+          "url": "https://www.imsa.com/tvlive/"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29"
+    },
+    {
+      "series": "imsa",
+      "eventName": "Roar Before the Rolex 24",
+      "circuit": "Daytona International Speedway",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-01-23T23:15:00.000Z",
+      "endUtc": "2027-01-24T00:45:00.000Z",
+      "source": "ics",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube / IMSA TV (nur 'Available Globally'-Sessions)",
+          "type": "free-stream",
+          "url": "https://www.imsa.com/tvlive/"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29"
+    },
+    {
+      "series": "imsa",
+      "eventName": "Roar Before the Rolex 24",
+      "circuit": "Daytona International Speedway",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-01-24T15:20:00.000Z",
+      "endUtc": "2027-01-24T16:50:00.000Z",
       "source": "ics",
       "confidence": "exact",
       "broadcasters": [
@@ -494,27 +551,8 @@
       "circuit": "Daytona International Speedway",
       "round": null,
       "sessionType": "fp",
-      "startUtc": "2027-01-23T00:00:00.000Z",
-      "endUtc": "2027-01-24T00:00:00.000Z",
-      "source": "ics",
-      "confidence": "exact",
-      "broadcasters": [
-        {
-          "name": "YouTube / IMSA TV (nur 'Available Globally'-Sessions)",
-          "type": "free-stream",
-          "url": "https://www.imsa.com/tvlive/"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-08-29"
-    },
-    {
-      "series": "imsa",
-      "eventName": "Roar Before the Rolex 24",
-      "circuit": "Daytona International Speedway",
-      "round": null,
-      "sessionType": "fp",
-      "startUtc": "2027-01-24T00:00:00.000Z",
-      "endUtc": "2027-01-25T00:00:00.000Z",
+      "startUtc": "2027-01-24T19:30:00.000Z",
+      "endUtc": "2027-01-24T22:00:00.000Z",
       "source": "ics",
       "confidence": "exact",
       "broadcasters": [
@@ -532,8 +570,65 @@
       "circuit": "Daytona International Speedway",
       "round": null,
       "sessionType": "fp",
-      "startUtc": "2027-01-28T00:00:00.000Z",
-      "endUtc": "2027-01-29T00:00:00.000Z",
+      "startUtc": "2027-01-28T14:55:00.000Z",
+      "endUtc": "2027-01-28T16:25:00.000Z",
+      "source": "ics",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube / IMSA TV (nur 'Available Globally'-Sessions)",
+          "type": "free-stream",
+          "url": "https://www.imsa.com/tvlive/"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29"
+    },
+    {
+      "series": "imsa",
+      "eventName": "Rolex 24 at Daytona",
+      "circuit": "Daytona International Speedway",
+      "round": null,
+      "sessionType": "quali",
+      "startUtc": "2027-01-28T19:10:00.000Z",
+      "endUtc": "2027-01-28T20:10:00.000Z",
+      "source": "ics",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube / IMSA TV (nur 'Available Globally'-Sessions)",
+          "type": "free-stream",
+          "url": "https://www.imsa.com/tvlive/"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29"
+    },
+    {
+      "series": "imsa",
+      "eventName": "Rolex 24 at Daytona",
+      "circuit": "Daytona International Speedway",
+      "round": null,
+      "sessionType": "fp",
+      "startUtc": "2027-01-28T23:15:00.000Z",
+      "endUtc": "2027-01-29T00:45:00.000Z",
+      "source": "ics",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube / IMSA TV (nur 'Available Globally'-Sessions)",
+          "type": "free-stream",
+          "url": "https://www.imsa.com/tvlive/"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29"
+    },
+    {
+      "series": "imsa",
+      "eventName": "Rolex 24 at Daytona",
+      "circuit": "Daytona International Speedway",
+      "round": null,
+      "sessionType": "fp",
+      "startUtc": "2027-01-29T16:05:00.000Z",
+      "endUtc": "2027-01-29T17:35:00.000Z",
       "source": "ics",
       "confidence": "exact",
       "broadcasters": [
@@ -551,8 +646,8 @@
       "circuit": "Daytona International Speedway",
       "round": null,
       "sessionType": "race",
-      "startUtc": "2027-01-30T00:00:00.000Z",
-      "endUtc": "2027-01-31T00:00:00.000Z",
+      "startUtc": "2027-01-30T18:40:00.000Z",
+      "endUtc": "2027-01-31T18:40:00.000Z",
       "source": "ics",
       "confidence": "exact",
       "broadcasters": [
