@@ -8,10 +8,12 @@ import { SourceAttribution } from './components/SourceAttribution';
 import { SubscribeMenu } from './components/SubscribeMenu';
 import { UpcomingRail } from './components/UpcomingRail';
 import { WeekendSpotlight } from './components/WeekendSpotlight';
+import { hasFreeBroadcaster } from './broadcasterInfo';
 import { loadFavoriteSeries, saveFavoriteSeries } from './favorites';
 import { localeFor, SERIES_LABELS, SESSION_TYPE_LABELS, UI_TEXT, type Language } from './i18n';
 import { DEFAULT_TIME_ZONE, isSupportedTimeZone } from './timeZones';
 import type { Session, SessionsFile, SessionType, SeriesId } from './types';
+import { buildUrlSearch, parseUrlFilters } from './urlState';
 
 const SESSION_TYPE_ORDER: SessionType[] = ['fp', 'sprint_quali', 'quali', 'sprint', 'race', 'event'];
 const TIME_ZONE_STORAGE_KEY = 'timeZone-v2';
@@ -38,7 +40,12 @@ function getInitialTimeZone(): string {
   return isSupportedTimeZone(stored) ? stored : DEFAULT_TIME_ZONE;
 }
 
+// Beim Laden einmal aus der URL gelesen (geteilte Links), danach hält App die
+// URL per replaceState synchron (s. Effekt unten).
+const INITIAL_URL_FILTERS = parseUrlFilters(window.location.search);
+
 function getInitialViewMode(): ViewMode {
+  if (INITIAL_URL_FILTERS.view) return INITIAL_URL_FILTERS.view;
   return localStorage.getItem(VIEW_MODE_STORAGE_KEY) === 'agenda' ? 'agenda' : 'calendar';
 }
 
@@ -57,8 +64,10 @@ export function App() {
   const [error, setError] = useState<string | null>(null);
   const [selectedSeries, setSelectedSeries] = useState<Set<SeriesId>>(new Set());
   const [selectedSessionTypes, setSelectedSessionTypes] = useState<Set<SessionType>>(
-    new Set(DEFAULT_SESSION_TYPES),
+    () => new Set(INITIAL_URL_FILTERS.sessionTypes ?? DEFAULT_SESSION_TYPES),
   );
+  const [freeOnly, setFreeOnly] = useState(INITIAL_URL_FILTERS.freeOnly);
+  const [loaded, setLoaded] = useState(false);
   const [theme, setTheme] = useState<Theme>(getInitialTheme);
   const [language, setLanguage] = useState<Language>(getInitialLanguage);
   const [timeZone, setTimeZone] = useState<string>(getInitialTimeZone);
@@ -111,9 +120,13 @@ export function App() {
       .then((data) => {
         setSessions(data.sessions);
         setGeneratedAt(data.generatedAt);
-        // Alle Serien starten aktiviert -- erst nach dem Laden bekannt, da
-        // die Serienliste aus den tatsächlich vorhandenen Sessions kommt.
-        setSelectedSeries(new Set(data.sessions.map((s) => s.series)));
+        // Alle Serien starten aktiviert (außer ein geteilter Link schränkt
+        // sie ein) -- erst nach dem Laden bekannt, da die Serienliste aus den
+        // tatsächlich vorhandenen Sessions kommt.
+        const available = new Set(data.sessions.map((s) => s.series));
+        const fromUrl = INITIAL_URL_FILTERS.series?.filter((s) => available.has(s));
+        setSelectedSeries(fromUrl && fromUrl.length > 0 ? new Set(fromUrl) : available);
+        setLoaded(true);
       })
       .catch((err) => setError(err instanceof Error ? err.message : String(err)));
   }, []);
@@ -130,9 +143,26 @@ export function App() {
   );
 
   const filtered = useMemo(
-    () => sessions.filter((s) => selectedSeries.has(s.series) && selectedSessionTypes.has(s.sessionType)),
-    [sessions, selectedSeries, selectedSessionTypes],
+    () =>
+      sessions.filter(
+        (s) =>
+          selectedSeries.has(s.series) &&
+          selectedSessionTypes.has(s.sessionType) &&
+          (!freeOnly || hasFreeBroadcaster(s)),
+      ),
+    [sessions, selectedSeries, selectedSessionTypes, freeOnly],
   );
+
+  useEffect(() => {
+    if (!loaded) return;
+    const search = buildUrlSearch(
+      { series: selectedSeries, sessionTypes: selectedSessionTypes, view: viewMode, freeOnly },
+      { allSeries: availableSeries, sessionTypes: DEFAULT_SESSION_TYPES },
+    );
+    if (search !== window.location.search) {
+      window.history.replaceState(null, '', `${window.location.pathname}${search}${window.location.hash}`);
+    }
+  }, [loaded, selectedSeries, selectedSessionTypes, viewMode, freeOnly, availableSeries]);
 
   function toggleSeries(series: SeriesId) {
     setSelectedSeries((prev) => {
@@ -212,6 +242,15 @@ export function App() {
               ★ {text.favoritesOnly}
             </button>
           )}
+          <button
+            type="button"
+            className={`favorites-filter-button${freeOnly ? ' is-active' : ''}`}
+            aria-pressed={freeOnly}
+            title={text.freeOnlyHint}
+            onClick={() => setFreeOnly((value) => !value)}
+          >
+            🆓 {text.freeOnly}
+          </button>
           <SubscribeMenu series={availableSeries} favorites={favoriteSeries} language={language} />
           <div className="theme-toggle view-mode-toggle" aria-label={text.viewMode}>
             <button type="button" className={viewMode === 'calendar' ? 'is-active' : ''} onClick={() => setViewMode('calendar')}>

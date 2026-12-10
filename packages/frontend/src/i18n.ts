@@ -130,6 +130,8 @@ export const UI_TEXT = {
     copyLink: 'Link kopieren',
     copied: 'Kopiert ✓',
     allSeries: 'Alle Serien',
+    freeOnly: 'Nur kostenlos',
+    freeOnlyHint: 'Nur Termine mit Free-TV oder kostenlosem Stream',
   },
   en: {
     title: 'MOTORSPORT CALENDAR',
@@ -179,6 +181,8 @@ export const UI_TEXT = {
     copyLink: 'Copy link',
     copied: 'Copied ✓',
     allSeries: 'All series',
+    freeOnly: 'Free to watch',
+    freeOnlyHint: 'Only events on free-to-air TV or a free stream',
   },
 } satisfies Record<Language, Record<string, string>>;
 

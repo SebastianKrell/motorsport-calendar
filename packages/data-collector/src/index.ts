@@ -65,8 +65,8 @@ async function main() {
   const deduplicated = deduplicateCrossSeries(upcoming);
 
   const enriched: SessionWithBroadcasters[] = deduplicated.map((session) => {
-    const { broadcasters, verifiedAt } = resolveBroadcasters(broadcasterConfig, session);
-    return { ...session, broadcasters, broadcastersVerifiedAt: verifiedAt };
+    const { broadcasters, verifiedAt, unverified } = resolveBroadcasters(broadcasterConfig, session);
+    return { ...session, broadcasters, broadcastersVerifiedAt: verifiedAt, broadcastersUnverified: unverified };
   });
 
   const output: OutputFile = {

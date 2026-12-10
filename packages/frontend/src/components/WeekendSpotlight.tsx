@@ -1,5 +1,6 @@
 import { DateTime } from 'luxon';
 import { useEffect, useMemo, useState } from 'react';
+import { isBroadcasterInfoUncertain } from '../broadcasterInfo';
 import { getCircuitFlag } from '../circuitFlags';
 import { SERIES_COLORS } from '../colors';
 import { findNextEventGroup, isGroupLive } from '../eventGroups';
@@ -102,6 +103,9 @@ export function WeekendSpotlight({
                   {broadcasterLabel(broadcaster.name, language)}
                 </span>
               ),
+            )}
+            {isBroadcasterInfoUncertain(targetSession, now) && (
+              <span className="calendar-chip calendar-chip-stale">{text.unverified}</span>
             )}
           </div>
         )}

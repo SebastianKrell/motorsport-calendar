@@ -49,6 +49,7 @@ export interface Broadcaster {
 export interface SessionWithBroadcasters extends Session {
   broadcasters: Broadcaster[];
   broadcastersVerifiedAt: string | null;
+  broadcastersUnverified: boolean;
 }
 
 export interface Adapter {
