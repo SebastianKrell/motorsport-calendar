@@ -27,6 +27,8 @@ function normalizeCircuit(circuit: string): string {
 function normalizeEventName(eventName: string): string {
   const normalized = eventName.trim().toLowerCase();
   if (normalized.includes('indianapolis')) return 'indianapolis';
+  // IGTC "Texas 8 Hour" = GTWC-America-Wochenende "Circuit of The Americas".
+  if (normalized === 'texas 8 hour' || normalized === 'circuit of the americas') return 'cota';
   return normalized;
 }
 

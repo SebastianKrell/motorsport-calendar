@@ -39,11 +39,16 @@ function decodeHtmlEntities(text: string): string {
     .replace(/&auml;/g, 'ä')
     .replace(/&ouml;/g, 'ö')
     .replace(/&atilde;/g, 'ã')
+    .replace(/&#0?39;/g, "'")
     .replace(/&amp;/g, '&');
 }
 
 function fallbackCircuit(eventName: string): string {
   if (/^Indianapolis 8 Hour$/i.test(eventName)) return 'Indianapolis Motor Speedway';
+  // IGTC liefert für diese Events (noch) keinen location.name -- ohne echten
+  // Circuit-Namen griffe die Cross-Series-Dedup mit GTWC nicht (s. dedup.ts).
+  if (/^Texas 8 Hour$/i.test(eventName)) return 'Circuit of the Americas';
+  if (/24 Hours of Spa$/i.test(eventName)) return 'Spa-Francorchamps';
   return eventName;
 }
 
@@ -267,6 +272,10 @@ async function fetchSiteSessions(series: SeriesId, site: GtwcSite): Promise<Sess
       // Gala") haben keine Rundennummer und sind keine
       // Meisterschaftsrennen -- bewusst ausgelassen.
       if (event.round === null) continue;
+      // Prologue-Testtage ("Season Prologue", "24 Hours of Spa - Prologue")
+      // tragen teils trotzdem eine Rundennummer, sind aber keine Rennen
+      // (analog zum WEC "Official Prologue").
+      if (/prologue/i.test(event.name)) continue;
 
       const schedule = extractSchedule(html);
       const isPlaceholder = schedule.length === 1 && schedule[0].localMinutes === 0;

@@ -1,9 +1,10 @@
+import { collectSeasons, fetchSeasonText } from '../season.js';
 import type { Adapter, Session, SessionType } from '../types.js';
 
 const USER_AGENT = 'motorsport-calendar (https://github.com/SebastianKrell/motorsport-calendar)';
 const BASE_URL = 'https://www.lemanscup.com';
-const SEASON_URL = `${BASE_URL}/en/season/2026`;
-const RACE_URL_REGEX = /href="(\/en\/race\/[a-z0-9-]+-2026)"/g;
+const seasonUrl = (year: number) => `${BASE_URL}/en/season/${year}`;
+const raceUrlRegex = (year: number) => new RegExp(`href="(/en/race/[a-z0-9-]+-${year})"`, 'g');
 
 interface RawSubEvent {
   name: string;
@@ -22,9 +23,9 @@ async function fetchHtml(url: string): Promise<string> {
   return response.text();
 }
 
-export function extractRaceUrls(html: string): string[] {
+export function extractRaceUrls(html: string, year: number): string[] {
   const urls = new Set<string>();
-  for (const match of html.matchAll(RACE_URL_REGEX)) {
+  for (const match of html.matchAll(raceUrlRegex(year))) {
     if (match[1].includes('collective-tests')) continue;
     urls.add(`${BASE_URL}${match[1]}`);
   }
@@ -91,7 +92,9 @@ export function sessionsFromLeMansCupEvent(event: LeMansCupEvent): Session[] {
 export const leMansCupAdapter: Adapter = {
   series: 'michelin_le_mans_cup',
   async fetchSessions(): Promise<Session[]> {
-    const raceUrls = extractRaceUrls(await fetchHtml(SEASON_URL));
+    const raceUrls = await collectSeasons('michelin_le_mans_cup', async (year) =>
+      extractRaceUrls(await fetchSeasonText(seasonUrl(year), year, USER_AGENT), year),
+    );
     const sessions: Session[] = [];
 
     for (const url of raceUrls) {

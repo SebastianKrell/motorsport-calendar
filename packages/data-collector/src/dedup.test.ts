@@ -61,4 +61,11 @@ describe('deduplicateCrossSeries', () => {
 
     expect(deduplicateCrossSeries([igtc, gtAmerica])).toEqual([igtc, gtAmerica]);
   });
+
+  it('erkennt IGTC Texas 8 Hour als GTWC-America-Wochenende in Austin', () => {
+    const igtc = { ...session('igtc', 'Texas 8 Hour'), circuit: 'Circuit of the Americas' };
+    const gtwc = { ...session('gtwc_america', 'Circuit of The Americas'), circuit: 'Circuit of the Americas' };
+
+    expect(deduplicateCrossSeries([gtwc, igtc])).toEqual([expect.objectContaining({ series: 'igtc' })]);
+  });
 });

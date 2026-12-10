@@ -1,7 +1,8 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { wecAdapter } from './wec.js';
+import { dateOnlyRaces, wecAdapter } from './wec.js';
 
 afterEach(() => {
+  vi.useRealTimers();
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
 });
@@ -34,6 +35,8 @@ DTEND;TZID=America/Chicago:20260906T190000
 END:VEVENT
 END:VCALENDAR`;
 
+    vi.useFakeTimers({ toFake: ['Date'] });
+    vi.setSystemTime(new Date('2026-06-01T00:00:00Z'));
     vi.stubGlobal(
       'fetch',
       vi.fn(async (input: string | URL | Request) => {
@@ -54,6 +57,30 @@ END:VCALENDAR`;
         startUtc: '2026-09-06T18:00:00.000Z',
         endUtc: '2026-09-07T00:00:00.000Z',
       }),
+    ]);
+  });
+
+  it('nutzt nur den Renntag (date-only), solange der ICS-Export fehlt', () => {
+    const event = {
+      '@type': 'SportsEvent',
+      name: 'WEC Qatar 1812km 2027',
+      subEvent: [
+        { name: 'Free Practice 1 - Qatar 1812km', startDate: '2027-03-25T00:00:00+01:00' },
+        { name: 'Race - Qatar 1812km', startDate: '2027-03-27T13:00:00+01:00' },
+      ],
+    };
+    expect(dateOnlyRaces(event, 'Lusail')).toEqual([
+      {
+        series: 'wec',
+        eventName: 'Qatar 1812km',
+        circuit: 'Lusail',
+        round: null,
+        sessionType: 'race',
+        startUtc: '2027-03-27T00:00:00.000Z',
+        endUtc: null,
+        source: 'scrape',
+        confidence: 'date-only',
+      },
     ]);
   });
 });
