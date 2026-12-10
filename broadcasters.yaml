@@ -1,6 +1,7 @@
 # Sender-Mapping Deutschland — handgepflegt, s. CLAUDE.md.
 # Struktur pro Serie: "default" gilt für alle Sessions, "events" erlaubt
-# Ausnahmen für einzelne Events (Teilstring-Match gegen eventName).
+# Ausnahmen für einzelne Events (Teilstring-Match gegen eventName) und/oder
+# Sessiontypen (sessionTypes); beides zusammen = UND, erster Treffer gewinnt.
 # verifiedAt: Datum der letzten manuellen Prüfung (YYYY-MM-DD).
 # unverified: true markiert Einträge, die laut CLAUDE.md vor Saisonstart
 # noch bestätigt werden müssen.
@@ -108,14 +109,21 @@ nls:
     verifiedAt: "2026-08-29"
 
 dtm:
+  # Joyn streamt alle Sessions, ProSieben zeigt nur die Rennen im Free-TV.
   default:
     broadcasters:
-      - name: ProSieben (Rennen)
-        type: free-tv
-        url: https://ran.joyn.de/sports/motorsport/dtm
-      - name: Joyn (alle Sessions)
+      - name: Joyn
         type: free-stream
     verifiedAt: "2026-12-10"
+  events:
+    - sessionTypes: [race]
+      broadcasters:
+        - name: ProSieben
+          type: free-tv
+          url: https://ran.joyn.de/sports/motorsport/dtm
+        - name: Joyn
+          type: free-stream
+      verifiedAt: "2026-12-10"
 
 adac_gt_masters:
   default:
