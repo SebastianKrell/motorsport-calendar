@@ -106,3 +106,25 @@ describe('buildIcsCalendar – Ganztag, UIDs, Umbruch', () => {
     expect(folded.replace(/\r\n /g, '')).toBe(line);
   });
 });
+
+describe('buildIcsCalendar – Erinnerungen', () => {
+  it('adds a reminder to races and qualifyings with a known time', () => {
+    const ics = buildIcsCalendar([makeSession({ sessionType: 'race' })], () => 'Race', { alarmMinutesBefore: 30 });
+    expect(ics).toContain('BEGIN:VALARM');
+    expect(ics).toContain('TRIGGER:-PT30M');
+  });
+
+  it('adds no reminder to practice sessions or date-only sessions', () => {
+    const ics = buildIcsCalendar(
+      [makeSession({ sessionType: 'fp' }), makeSession({ sessionType: 'race', confidence: 'date-only' })],
+      () => 'X',
+      { alarmMinutesBefore: 30 },
+    );
+    expect(ics).not.toContain('VALARM');
+  });
+
+  it('adds no reminder without the option', () => {
+    expect(buildIcsCalendar([makeSession({ sessionType: 'race' })], () => 'Race')).not.toContain('VALARM');
+  });
+});
+

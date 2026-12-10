@@ -1,10 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { SERIES_LABELS, UI_TEXT, type Language } from '../i18n';
-import { ALL_SERIES_FEED, feedFileName, ICS_FEED_DIR } from '../icsFeeds';
+import { ALL_SERIES_FEED, feedFileName, ICS_FEED_DIR, REMINDER_MINUTES } from '../icsFeeds';
 import type { SeriesId } from '../types';
 
-function feedUrls(series: SeriesId | typeof ALL_SERIES_FEED): { https: string; webcal: string } {
-  const https = new URL(`${import.meta.env.BASE_URL}${ICS_FEED_DIR}/${feedFileName(series)}`, window.location.origin).href;
+function feedUrls(series: SeriesId | typeof ALL_SERIES_FEED, withReminder: boolean): { https: string; webcal: string } {
+  const https = new URL(
+    `${import.meta.env.BASE_URL}${ICS_FEED_DIR}/${feedFileName(series, withReminder)}`,
+    window.location.origin,
+  ).href;
   return { https, webcal: https.replace(/^https?:/, 'webcal:') };
 }
 
@@ -22,6 +25,7 @@ export function SubscribeMenu({
 }) {
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState<string | null>(null);
+  const [withReminder, setWithReminder] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const text = UI_TEXT[language];
 
@@ -50,7 +54,7 @@ export function SubscribeMenu({
   }
 
   function row(key: SeriesId | typeof ALL_SERIES_FEED, label: string) {
-    const urls = feedUrls(key);
+    const urls = feedUrls(key, withReminder);
     return (
       <div className="subscribe-row" key={key}>
         <span className="subscribe-row-label">
@@ -81,6 +85,10 @@ export function SubscribeMenu({
       {open && (
         <div className="dropdown-panel subscribe-panel">
           <p className="subscribe-intro">{text.subscribeIntro}</p>
+          <label className="subscribe-reminder">
+            <input type="checkbox" checked={withReminder} onChange={(event) => setWithReminder(event.target.checked)} />
+            {text.subscribeReminder.replace('{minutes}', String(REMINDER_MINUTES))}
+          </label>
           {row(ALL_SERIES_FEED, text.allSeries)}
           {ordered.map((s) => row(s, SERIES_LABELS[language][s]))}
         </div>
