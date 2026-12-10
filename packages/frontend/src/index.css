@@ -1216,3 +1216,7 @@ footer {
 footer a {
   color: var(--text-muted);
 }
+
+.upcoming-rail-openers {
+  margin-top: 0.6rem;
+}

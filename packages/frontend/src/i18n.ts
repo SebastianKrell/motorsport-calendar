@@ -131,6 +131,7 @@ export const UI_TEXT = {
     copied: 'Kopiert ✓',
     allSeries: 'Alle Serien',
     freeOnly: 'Nur kostenlos',
+    seasonOpeners: 'Die nächsten Saisonstarts',
     freeOnlyHint: 'Nur Termine mit Free-TV oder kostenlosem Stream',
   },
   en: {
@@ -182,6 +183,7 @@ export const UI_TEXT = {
     copied: 'Copied ✓',
     allSeries: 'All series',
     freeOnly: 'Free to watch',
+    seasonOpeners: 'Next season openers',
     freeOnlyHint: 'Only events on free-to-air TV or a free stream',
   },
 } satisfies Record<Language, Record<string, string>>;
