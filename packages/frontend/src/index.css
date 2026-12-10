@@ -313,6 +313,18 @@ main {
   max-height: 420px;
 }
 
+/* Auf dem Handy liegt der Button mittig -- ein links ausgerichtetes Panel
+   würde rechts über den Bildschirm ragen. Daher volle Breite mit Rand. */
+@media (max-width: 600px) {
+  .subscribe-panel {
+    position: fixed;
+    top: auto;
+    left: 1rem;
+    right: 1rem;
+    width: auto;
+  }
+}
+
 .subscribe-intro {
   margin: 0.2rem 0.3rem 0.5rem;
   font-size: 0.78rem;
