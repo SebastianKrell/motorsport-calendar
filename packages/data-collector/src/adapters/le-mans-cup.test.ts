@@ -57,4 +57,15 @@ describe('Le-Mans-Cup-Adapter', () => {
       }),
     ]);
   });
+
+  it('überspringt Sessions, deren Zeit noch nicht veröffentlicht ist (null statt 1970)', () => {
+    const sessions = sessionsFromLeMansCupEvent({
+      '@type': 'SportsEvent',
+      subEvent: [
+        { name: 'Free Practice 1 - Imola Round', startDate: null },
+        { name: 'Race - Imola Round', startDate: '2027-07-03T15:00:00+02:00' },
+      ],
+    });
+    expect(sessions).toEqual([expect.objectContaining({ sessionType: 'race', startUtc: '2027-07-03T13:00:00.000Z' })]);
+  });
 });

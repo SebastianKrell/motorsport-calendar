@@ -28,9 +28,14 @@ function dateOnlyToUtcMidnight(date: Date): string {
 }
 
 // Feeds von toomuchracing.com folgen dem Muster "<Serie> | <Eventname> | ...".
-function cleanEventName(summary: string): string {
+// Segmente wie "Race 1" / "Race 2 (Night Race)" werden entfernt, damit beide
+// Rennen eines Doppel-Wochenendes im Frontend als EIN Event gruppiert werden
+// (statt "Berlin ePrix | Race 1" und "Berlin ePrix | Race 2" getrennt).
+export function cleanEventName(summary: string): string {
   const parts = summary.split('|').map((part) => part.trim());
-  return parts.length > 1 ? parts.slice(1).join(' | ') : summary.trim();
+  const withoutSeries = parts.length > 1 ? parts.slice(1) : [summary.trim()];
+  const withoutRaceNumber = withoutSeries.filter((part, index) => index === 0 || !/^Race \d+\b/i.test(part));
+  return withoutRaceNumber.join(' | ');
 }
 
 // "location" ist eine volle Adresse ("Autodromo Nazionale Monza, Viale di

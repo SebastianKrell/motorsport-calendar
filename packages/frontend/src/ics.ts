@@ -19,6 +19,25 @@ export interface IcsCalendarOptions {
   describe?: (session: Session) => string | null;
   /** Empfohlenes Aktualisierungsintervall für abonnierte Kalender. */
   refreshHours?: number;
+  /** Erinnerung X Minuten vor Start (nur für ALARM_SESSION_TYPES mit Uhrzeit). */
+  alarmMinutesBefore?: number;
+}
+
+// Erinnerungen nur dort, wo man wirklich einschalten will -- nicht für jedes
+// Training. Termine ohne Uhrzeit bekommen keine: ein Alarm relativ zu einem
+// Ganztagstermin würde um Mitternacht auslösen.
+const ALARM_SESSION_TYPES: SessionType[] = ['sprint_quali', 'quali', 'sprint', 'race'];
+
+function buildAlarm(session: Session, summary: string, minutesBefore: number | undefined): string[] {
+  if (!minutesBefore || session.confidence === 'date-only') return [];
+  if (!ALARM_SESSION_TYPES.includes(session.sessionType)) return [];
+  return [
+    'BEGIN:VALARM',
+    'ACTION:DISPLAY',
+    `TRIGGER:-PT${minutesBefore}M`,
+    `DESCRIPTION:${escapeIcsText(summary)}`,
+    'END:VALARM',
+  ];
 }
 
 function formatIcsDateTime(iso: string): string {
@@ -89,7 +108,13 @@ function buildUids(sessions: Session[]): Map<Session, string> {
   return uids;
 }
 
-function buildVEvent(session: Session, uid: string, summary: string, description: string | null): string[] {
+function buildVEvent(
+  session: Session,
+  uid: string,
+  summary: string,
+  description: string | null,
+  alarmMinutesBefore?: number,
+): string[] {
   // Ohne bekannte Uhrzeit als Ganztagstermin exportieren, nicht als 00:00 UTC
   // -- sonst zeigt der Kalender eine erfundene Uhrzeit (CLAUDE.md:
   // "eine falsche Zeit ist schlimmer als keine").
@@ -119,6 +144,7 @@ function buildVEvent(session: Session, uid: string, summary: string, description
     `SUMMARY:${escapeIcsText(summary)}`,
     `LOCATION:${escapeIcsText(session.circuit)}`,
     ...(description ? [`DESCRIPTION:${escapeIcsText(description)}`] : []),
+    ...buildAlarm(session, summary, alarmMinutesBefore),
     'END:VEVENT',
   ];
 }
@@ -149,7 +175,13 @@ export function buildIcsCalendar(
   const lines = [
     ...header,
     ...sessions.flatMap((session) =>
-      buildVEvent(session, uids.get(session)!, summaryFor(session), options.describe?.(session) ?? null),
+      buildVEvent(
+        session,
+        uids.get(session)!,
+        summaryFor(session),
+        options.describe?.(session) ?? null,
+        options.alarmMinutesBefore,
+      ),
     ),
     'END:VCALENDAR',
   ];

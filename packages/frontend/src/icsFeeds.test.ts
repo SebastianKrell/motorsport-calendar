@@ -20,7 +20,17 @@ const session = (overrides: Partial<Session>): Session => ({
 describe('buildIcsFeeds', () => {
   it('creates one feed per series plus an all-series feed', () => {
     const feeds = buildIcsFeeds([session({}), session({ series: 'f1', eventName: 'Monaco Grand Prix' })]);
-    expect([...feeds.keys()].sort()).toEqual(['alle.ics', 'f1.ics', 'wec.ics']);
+    expect([...feeds.keys()].sort()).toEqual([
+      'alle-erinnerung.ics',
+      'alle.ics',
+      'f1-erinnerung.ics',
+      'f1.ics',
+      'wec-erinnerung.ics',
+      'wec.ics',
+    ]);
+    expect(feeds.get('wec.ics')).not.toContain('VALARM');
+    expect(feeds.get('wec-erinnerung.ics')).toContain('TRIGGER:-PT30M');
+    expect(feeds.get('wec-erinnerung.ics')).toContain('X-WR-CALNAME:WEC · Motorsport-Kalender (mit Erinnerung)');
     expect(feeds.get('wec.ics')).toContain('X-WR-CALNAME:WEC · Motorsport-Kalender');
     expect(feeds.get('wec.ics')).not.toContain('Monaco');
     expect(feeds.get('alle.ics')?.match(/BEGIN:VEVENT/g)).toHaveLength(2);
