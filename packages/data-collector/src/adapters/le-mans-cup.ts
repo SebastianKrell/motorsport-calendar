@@ -8,7 +8,8 @@ const raceUrlRegex = (year: number) => new RegExp(`href="(/en/race/[a-z0-9-]+-${
 
 interface RawSubEvent {
   name: string;
-  startDate: string;
+  // Noch nicht veröffentlichte Sessions kommen als null (s. elms.ts).
+  startDate?: string | null;
 }
 
 export interface LeMansCupEvent {
@@ -70,6 +71,7 @@ function sessionSuffix(label: string): string {
 export function sessionsFromLeMansCupEvent(event: LeMansCupEvent): Session[] {
   const sessions: Session[] = [];
   for (const subEvent of event.subEvent ?? []) {
+    if (!subEvent.startDate) continue; // Zeit noch nicht veröffentlicht
     const { label, eventName } = splitLabelAndEvent(subEvent.name);
     const sessionType = classifySession(label);
     if (!sessionType) continue;

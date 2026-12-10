@@ -29,7 +29,9 @@ async function fetchSeasonRaceUrls(year: number): Promise<string[]> {
 
 interface RawSubEvent {
   name: string;
-  startDate: string;
+  // Für die Folgesaison stehen oft nur die Rennen mit Zeit drin, Trainings
+  // und Qualifyings noch als null -- new Date(null) wäre der 1.1.1970.
+  startDate?: string | null;
 }
 
 interface RawSportsEvent {
@@ -110,6 +112,7 @@ export const elmsAdapter: Adapter = {
         const circuit = event.location?.name ?? '';
 
         for (const subEvent of event.subEvent) {
+          if (!subEvent.startDate) continue; // Zeit noch nicht veröffentlicht
           const { label, eventTitle } = splitLabelAndEventTitle(subEvent.name);
           const sessionType = classifySession(label);
           if (!sessionType) {
