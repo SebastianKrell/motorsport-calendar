@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:43:58.750Z",
+  "generatedAt": "2026-12-10T20:38:31.566Z",
   "sessions": [
     {
       "series": "goodwood_festival_of_speed",
@@ -22,7 +22,8 @@
           "url": "https://www.discoveryplus.com/de/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-09-18"
+      "broadcastersVerifiedAt": "2026-09-18",
+      "broadcastersUnverified": true
     },
     {
       "series": "goodwood_festival_of_speed",
@@ -45,7 +46,8 @@
           "url": "https://www.discoveryplus.com/de/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-09-18"
+      "broadcastersVerifiedAt": "2026-09-18",
+      "broadcastersUnverified": true
     },
     {
       "series": "goodwood_festival_of_speed",
@@ -68,7 +70,8 @@
           "url": "https://www.discoveryplus.com/de/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-09-18"
+      "broadcastersVerifiedAt": "2026-09-18",
+      "broadcastersUnverified": true
     },
     {
       "series": "goodwood_festival_of_speed",
@@ -91,7 +94,8 @@
           "url": "https://www.discoveryplus.com/de/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-09-18"
+      "broadcastersVerifiedAt": "2026-09-18",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -118,7 +122,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -145,7 +150,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -172,7 +178,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -199,7 +206,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -226,7 +234,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -253,7 +262,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -280,7 +290,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -307,7 +318,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -334,7 +346,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -361,7 +374,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -388,7 +402,8 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "creventic_24h",
@@ -415,37 +430,12 @@
           "type": "free-stream"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-22"
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": true
     },
     {
       "series": "asian_le_mans",
-      "eventName": "4 Hours of Jerez | Race 1",
-      "circuit": "Circuito de Jerez",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-01-16T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [],
-      "broadcastersVerifiedAt": null
-    },
-    {
-      "series": "asian_le_mans",
-      "eventName": "4 Hours of Portimão | Race 2",
-      "circuit": "Autódromo Internacional do Algarve",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-02-21T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [],
-      "broadcastersVerifiedAt": null
-    },
-    {
-      "series": "asian_le_mans",
-      "eventName": "4 Hours of Jerez | Race 2",
+      "eventName": "4 Hours of Jerez",
       "circuit": "Circuito de Jerez",
       "round": null,
       "sessionType": "race",
@@ -454,11 +444,26 @@
       "source": "ics",
       "confidence": "date-only",
       "broadcasters": [],
-      "broadcastersVerifiedAt": null
+      "broadcastersVerifiedAt": null,
+      "broadcastersUnverified": false
     },
     {
       "series": "asian_le_mans",
-      "eventName": "4 Hours of Portimão | Race 1",
+      "eventName": "4 Hours of Jerez",
+      "circuit": "Circuito de Jerez",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-01-16T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [],
+      "broadcastersVerifiedAt": null,
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "asian_le_mans",
+      "eventName": "4 Hours of Portimão",
       "circuit": "Autódromo Internacional do Algarve",
       "round": null,
       "sessionType": "race",
@@ -467,7 +472,22 @@
       "source": "ics",
       "confidence": "date-only",
       "broadcasters": [],
-      "broadcastersVerifiedAt": null
+      "broadcastersVerifiedAt": null,
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "asian_le_mans",
+      "eventName": "4 Hours of Portimão",
+      "circuit": "Autódromo Internacional do Algarve",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-02-21T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [],
+      "broadcastersVerifiedAt": null,
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -486,7 +506,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -505,7 +526,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -524,7 +546,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -543,7 +566,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -562,7 +586,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -581,7 +606,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -600,7 +626,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -619,7 +646,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -638,7 +666,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -657,7 +686,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -676,7 +706,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -695,7 +726,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -714,7 +746,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -733,7 +766,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -752,7 +786,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -771,7 +806,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -790,7 +826,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -809,7 +846,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -828,7 +866,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -847,7 +886,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -866,7 +906,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -885,7 +926,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -904,7 +946,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -923,7 +966,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -942,7 +986,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -961,7 +1006,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -980,7 +1026,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -999,7 +1046,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -1018,7 +1066,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "imsa",
@@ -1037,7 +1086,8 @@
           "url": "https://www.imsa.com/tvlive/"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1056,7 +1106,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1075,7 +1126,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1094,7 +1146,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1113,7 +1166,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1132,7 +1186,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1151,7 +1206,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1170,7 +1226,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1189,7 +1246,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1208,7 +1266,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1227,7 +1286,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1246,7 +1306,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1265,7 +1326,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1284,7 +1346,8 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
     },
     {
       "series": "gt_gt4_america",
@@ -1303,7 +1366,6304 @@
           "url": "https://www.youtube.com/@GTWorld"
         }
       ],
-      "broadcastersVerifiedAt": "2026-08-29"
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Bahrain Grand Prix",
+      "circuit": "Sakhir",
+      "round": 1,
+      "sessionType": "fp",
+      "startUtc": "2027-03-12T11:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Bahrain Grand Prix",
+      "circuit": "Sakhir",
+      "round": 1,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-03-12T15:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Bahrain Grand Prix",
+      "circuit": "Sakhir",
+      "round": 1,
+      "sessionType": "sprint",
+      "startUtc": "2027-03-13T12:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Bahrain Grand Prix",
+      "circuit": "Sakhir",
+      "round": 1,
+      "sessionType": "quali",
+      "startUtc": "2027-03-13T16:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Bahrain Grand Prix",
+      "circuit": "Sakhir",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-03-14T15:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah",
+      "round": 2,
+      "sessionType": "fp",
+      "startUtc": "2027-03-19T13:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah",
+      "round": 2,
+      "sessionType": "fp",
+      "startUtc": "2027-03-19T17:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah",
+      "round": 2,
+      "sessionType": "fp",
+      "startUtc": "2027-03-20T13:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah",
+      "round": 2,
+      "sessionType": "quali",
+      "startUtc": "2027-03-20T17:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah",
+      "round": 2,
+      "sessionType": "race",
+      "startUtc": "2027-03-21T18:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Australian Grand Prix",
+      "circuit": "Melbourne",
+      "round": 3,
+      "sessionType": "fp",
+      "startUtc": "2027-04-02T01:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Australian Grand Prix",
+      "circuit": "Melbourne",
+      "round": 3,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-04-02T05:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Australian Grand Prix",
+      "circuit": "Melbourne",
+      "round": 3,
+      "sessionType": "sprint",
+      "startUtc": "2027-04-03T01:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Australian Grand Prix",
+      "circuit": "Melbourne",
+      "round": 3,
+      "sessionType": "quali",
+      "startUtc": "2027-04-03T05:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Australian Grand Prix",
+      "circuit": "Melbourne",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-04-04T05:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Japanese Grand Prix",
+      "circuit": "Suzuka",
+      "round": 4,
+      "sessionType": "fp",
+      "startUtc": "2027-04-09T02:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Japanese Grand Prix",
+      "circuit": "Suzuka",
+      "round": 4,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-04-09T06:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Japanese Grand Prix",
+      "circuit": "Suzuka",
+      "round": 4,
+      "sessionType": "sprint",
+      "startUtc": "2027-04-10T02:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Japanese Grand Prix",
+      "circuit": "Suzuka",
+      "round": 4,
+      "sessionType": "quali",
+      "startUtc": "2027-04-10T06:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Japanese Grand Prix",
+      "circuit": "Suzuka",
+      "round": 4,
+      "sessionType": "race",
+      "startUtc": "2027-04-11T06:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Chinese Grand Prix",
+      "circuit": "Shanghai",
+      "round": 5,
+      "sessionType": "fp",
+      "startUtc": "2027-04-16T04:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Chinese Grand Prix",
+      "circuit": "Shanghai",
+      "round": 5,
+      "sessionType": "fp",
+      "startUtc": "2027-04-16T08:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Chinese Grand Prix",
+      "circuit": "Shanghai",
+      "round": 5,
+      "sessionType": "fp",
+      "startUtc": "2027-04-17T04:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Chinese Grand Prix",
+      "circuit": "Shanghai",
+      "round": 5,
+      "sessionType": "quali",
+      "startUtc": "2027-04-17T08:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Chinese Grand Prix",
+      "circuit": "Shanghai",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-04-18T07:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Miami Grand Prix",
+      "circuit": "Miami",
+      "round": 6,
+      "sessionType": "fp",
+      "startUtc": "2027-04-30T16:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Miami Grand Prix",
+      "circuit": "Miami",
+      "round": 6,
+      "sessionType": "fp",
+      "startUtc": "2027-04-30T20:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Miami Grand Prix",
+      "circuit": "Miami",
+      "round": 6,
+      "sessionType": "fp",
+      "startUtc": "2027-05-01T16:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Miami Grand Prix",
+      "circuit": "Miami",
+      "round": 6,
+      "sessionType": "quali",
+      "startUtc": "2027-05-01T20:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Miami Grand Prix",
+      "circuit": "Miami",
+      "round": 6,
+      "sessionType": "race",
+      "startUtc": "2027-05-02T20:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Canadian Grand Prix",
+      "circuit": "Montreal",
+      "round": 7,
+      "sessionType": "fp",
+      "startUtc": "2027-05-21T16:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Canadian Grand Prix",
+      "circuit": "Montreal",
+      "round": 7,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-05-21T20:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Canadian Grand Prix",
+      "circuit": "Montreal",
+      "round": 7,
+      "sessionType": "sprint",
+      "startUtc": "2027-05-22T16:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Canadian Grand Prix",
+      "circuit": "Montreal",
+      "round": 7,
+      "sessionType": "quali",
+      "startUtc": "2027-05-22T20:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Canadian Grand Prix",
+      "circuit": "Montreal",
+      "round": 7,
+      "sessionType": "race",
+      "startUtc": "2027-05-23T19:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Monaco Grand Prix",
+      "circuit": "Monte Carlo",
+      "round": 8,
+      "sessionType": "fp",
+      "startUtc": "2027-06-04T10:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Monaco Grand Prix",
+      "circuit": "Monte Carlo",
+      "round": 8,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-06-04T14:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Monaco Grand Prix",
+      "circuit": "Monte Carlo",
+      "round": 8,
+      "sessionType": "sprint",
+      "startUtc": "2027-06-05T10:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Monaco Grand Prix",
+      "circuit": "Monte Carlo",
+      "round": 8,
+      "sessionType": "quali",
+      "startUtc": "2027-06-05T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Monaco Grand Prix",
+      "circuit": "Monte Carlo",
+      "round": 8,
+      "sessionType": "race",
+      "startUtc": "2027-06-06T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Portuguese Grand Prix",
+      "circuit": "Portimao",
+      "round": 9,
+      "sessionType": "fp",
+      "startUtc": "2027-06-18T12:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Portuguese Grand Prix",
+      "circuit": "Portimao",
+      "round": 9,
+      "sessionType": "fp",
+      "startUtc": "2027-06-18T16:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Portuguese Grand Prix",
+      "circuit": "Portimao",
+      "round": 9,
+      "sessionType": "fp",
+      "startUtc": "2027-06-19T11:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Portuguese Grand Prix",
+      "circuit": "Portimao",
+      "round": 9,
+      "sessionType": "quali",
+      "startUtc": "2027-06-19T15:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Portuguese Grand Prix",
+      "circuit": "Portimao",
+      "round": 9,
+      "sessionType": "race",
+      "startUtc": "2027-06-20T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "British Grand Prix",
+      "circuit": "Silverstone",
+      "round": 10,
+      "sessionType": "fp",
+      "startUtc": "2027-07-02T11:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "British Grand Prix",
+      "circuit": "Silverstone",
+      "round": 10,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-07-02T15:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "British Grand Prix",
+      "circuit": "Silverstone",
+      "round": 10,
+      "sessionType": "sprint",
+      "startUtc": "2027-07-03T11:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "British Grand Prix",
+      "circuit": "Silverstone",
+      "round": 10,
+      "sessionType": "quali",
+      "startUtc": "2027-07-03T15:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "British Grand Prix",
+      "circuit": "Silverstone",
+      "round": 10,
+      "sessionType": "race",
+      "startUtc": "2027-07-04T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Austrian Grand Prix",
+      "circuit": "Spielberg",
+      "round": 11,
+      "sessionType": "fp",
+      "startUtc": "2027-07-09T11:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Austrian Grand Prix",
+      "circuit": "Spielberg",
+      "round": 11,
+      "sessionType": "fp",
+      "startUtc": "2027-07-09T15:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Austrian Grand Prix",
+      "circuit": "Spielberg",
+      "round": 11,
+      "sessionType": "fp",
+      "startUtc": "2027-07-10T10:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Austrian Grand Prix",
+      "circuit": "Spielberg",
+      "round": 11,
+      "sessionType": "quali",
+      "startUtc": "2027-07-10T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Austrian Grand Prix",
+      "circuit": "Spielberg",
+      "round": 11,
+      "sessionType": "race",
+      "startUtc": "2027-07-11T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Belgian Grand Prix",
+      "circuit": "Spa-Francorchamps",
+      "round": 12,
+      "sessionType": "fp",
+      "startUtc": "2027-07-23T11:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Belgian Grand Prix",
+      "circuit": "Spa-Francorchamps",
+      "round": 12,
+      "sessionType": "fp",
+      "startUtc": "2027-07-23T15:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Belgian Grand Prix",
+      "circuit": "Spa-Francorchamps",
+      "round": 12,
+      "sessionType": "fp",
+      "startUtc": "2027-07-24T10:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Belgian Grand Prix",
+      "circuit": "Spa-Francorchamps",
+      "round": 12,
+      "sessionType": "quali",
+      "startUtc": "2027-07-24T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Belgian Grand Prix",
+      "circuit": "Spa-Francorchamps",
+      "round": 12,
+      "sessionType": "race",
+      "startUtc": "2027-07-25T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Hungarian Grand Prix",
+      "circuit": "Budapest",
+      "round": 13,
+      "sessionType": "fp",
+      "startUtc": "2027-07-30T11:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Hungarian Grand Prix",
+      "circuit": "Budapest",
+      "round": 13,
+      "sessionType": "fp",
+      "startUtc": "2027-07-30T15:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Hungarian Grand Prix",
+      "circuit": "Budapest",
+      "round": 13,
+      "sessionType": "fp",
+      "startUtc": "2027-07-31T10:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Hungarian Grand Prix",
+      "circuit": "Budapest",
+      "round": 13,
+      "sessionType": "quali",
+      "startUtc": "2027-07-31T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Hungarian Grand Prix",
+      "circuit": "Budapest",
+      "round": 13,
+      "sessionType": "race",
+      "startUtc": "2027-08-01T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Italian Grand Prix",
+      "circuit": "Monza",
+      "round": 14,
+      "sessionType": "fp",
+      "startUtc": "2027-09-03T10:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Italian Grand Prix",
+      "circuit": "Monza",
+      "round": 14,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-09-03T14:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Italian Grand Prix",
+      "circuit": "Monza",
+      "round": 14,
+      "sessionType": "sprint",
+      "startUtc": "2027-09-04T10:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Italian Grand Prix",
+      "circuit": "Monza",
+      "round": 14,
+      "sessionType": "quali",
+      "startUtc": "2027-09-04T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Italian Grand Prix",
+      "circuit": "Monza",
+      "round": 14,
+      "sessionType": "race",
+      "startUtc": "2027-09-05T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Spanish Grand Prix",
+      "circuit": "Madrid",
+      "round": 15,
+      "sessionType": "fp",
+      "startUtc": "2027-09-10T11:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Spanish Grand Prix",
+      "circuit": "Madrid",
+      "round": 15,
+      "sessionType": "fp",
+      "startUtc": "2027-09-10T15:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Spanish Grand Prix",
+      "circuit": "Madrid",
+      "round": 15,
+      "sessionType": "fp",
+      "startUtc": "2027-09-11T10:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Spanish Grand Prix",
+      "circuit": "Madrid",
+      "round": 15,
+      "sessionType": "quali",
+      "startUtc": "2027-09-11T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Spanish Grand Prix",
+      "circuit": "Madrid",
+      "round": 15,
+      "sessionType": "race",
+      "startUtc": "2027-09-12T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Azerbaijan Grand Prix",
+      "circuit": "Baku",
+      "round": 16,
+      "sessionType": "fp",
+      "startUtc": "2027-09-24T08:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Azerbaijan Grand Prix",
+      "circuit": "Baku",
+      "round": 16,
+      "sessionType": "fp",
+      "startUtc": "2027-09-24T12:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Azerbaijan Grand Prix",
+      "circuit": "Baku",
+      "round": 16,
+      "sessionType": "fp",
+      "startUtc": "2027-09-25T08:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Azerbaijan Grand Prix",
+      "circuit": "Baku",
+      "round": 16,
+      "sessionType": "quali",
+      "startUtc": "2027-09-25T12:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Azerbaijan Grand Prix",
+      "circuit": "Baku",
+      "round": 16,
+      "sessionType": "race",
+      "startUtc": "2027-09-26T11:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Turkish Grand Prix",
+      "circuit": "Istanbul",
+      "round": 17,
+      "sessionType": "fp",
+      "startUtc": "2027-10-01T10:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Turkish Grand Prix",
+      "circuit": "Istanbul",
+      "round": 17,
+      "sessionType": "fp",
+      "startUtc": "2027-10-01T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Turkish Grand Prix",
+      "circuit": "Istanbul",
+      "round": 17,
+      "sessionType": "fp",
+      "startUtc": "2027-10-02T09:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Turkish Grand Prix",
+      "circuit": "Istanbul",
+      "round": 17,
+      "sessionType": "quali",
+      "startUtc": "2027-10-02T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Turkish Grand Prix",
+      "circuit": "Istanbul",
+      "round": 17,
+      "sessionType": "race",
+      "startUtc": "2027-10-03T12:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Singapore Grand Prix",
+      "circuit": "Singapore",
+      "round": 18,
+      "sessionType": "fp",
+      "startUtc": "2027-10-08T09:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Singapore Grand Prix",
+      "circuit": "Singapore",
+      "round": 18,
+      "sessionType": "fp",
+      "startUtc": "2027-10-08T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Singapore Grand Prix",
+      "circuit": "Singapore",
+      "round": 18,
+      "sessionType": "fp",
+      "startUtc": "2027-10-09T09:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Singapore Grand Prix",
+      "circuit": "Singapore",
+      "round": 18,
+      "sessionType": "quali",
+      "startUtc": "2027-10-09T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Singapore Grand Prix",
+      "circuit": "Singapore",
+      "round": 18,
+      "sessionType": "race",
+      "startUtc": "2027-10-10T12:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "United States Grand Prix",
+      "circuit": "Austin",
+      "round": 19,
+      "sessionType": "fp",
+      "startUtc": "2027-10-22T17:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "United States Grand Prix",
+      "circuit": "Austin",
+      "round": 19,
+      "sessionType": "fp",
+      "startUtc": "2027-10-22T21:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "United States Grand Prix",
+      "circuit": "Austin",
+      "round": 19,
+      "sessionType": "fp",
+      "startUtc": "2027-10-23T17:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "United States Grand Prix",
+      "circuit": "Austin",
+      "round": 19,
+      "sessionType": "quali",
+      "startUtc": "2027-10-23T21:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "United States Grand Prix",
+      "circuit": "Austin",
+      "round": 19,
+      "sessionType": "race",
+      "startUtc": "2027-10-24T20:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Mexican Grand Prix",
+      "circuit": "Mexico City",
+      "round": 20,
+      "sessionType": "fp",
+      "startUtc": "2027-10-29T18:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Mexican Grand Prix",
+      "circuit": "Mexico City",
+      "round": 20,
+      "sessionType": "fp",
+      "startUtc": "2027-10-29T22:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Mexican Grand Prix",
+      "circuit": "Mexico City",
+      "round": 20,
+      "sessionType": "fp",
+      "startUtc": "2027-10-30T17:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Mexican Grand Prix",
+      "circuit": "Mexico City",
+      "round": 20,
+      "sessionType": "quali",
+      "startUtc": "2027-10-30T21:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Mexican Grand Prix",
+      "circuit": "Mexico City",
+      "round": 20,
+      "sessionType": "race",
+      "startUtc": "2027-10-31T20:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Brazilian Grand Prix",
+      "circuit": "Sao Paulo",
+      "round": 21,
+      "sessionType": "fp",
+      "startUtc": "2027-11-05T14:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Brazilian Grand Prix",
+      "circuit": "Sao Paulo",
+      "round": 21,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-11-05T18:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Brazilian Grand Prix",
+      "circuit": "Sao Paulo",
+      "round": 21,
+      "sessionType": "sprint",
+      "startUtc": "2027-11-06T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Brazilian Grand Prix",
+      "circuit": "Sao Paulo",
+      "round": 21,
+      "sessionType": "quali",
+      "startUtc": "2027-11-06T18:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Brazilian Grand Prix",
+      "circuit": "Sao Paulo",
+      "round": 21,
+      "sessionType": "race",
+      "startUtc": "2027-11-07T17:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Las Vegas Grand Prix",
+      "circuit": "Las Vegas",
+      "round": 22,
+      "sessionType": "fp",
+      "startUtc": "2027-11-19T00:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Las Vegas Grand Prix",
+      "circuit": "Las Vegas",
+      "round": 22,
+      "sessionType": "fp",
+      "startUtc": "2027-11-19T04:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Las Vegas Grand Prix",
+      "circuit": "Las Vegas",
+      "round": 22,
+      "sessionType": "fp",
+      "startUtc": "2027-11-20T00:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Las Vegas Grand Prix",
+      "circuit": "Las Vegas",
+      "round": 22,
+      "sessionType": "quali",
+      "startUtc": "2027-11-20T04:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Las Vegas Grand Prix",
+      "circuit": "Las Vegas",
+      "round": 22,
+      "sessionType": "race",
+      "startUtc": "2027-11-21T04:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Qatar Grand Prix",
+      "circuit": "Doha",
+      "round": 23,
+      "sessionType": "fp",
+      "startUtc": "2027-12-03T13:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Qatar Grand Prix",
+      "circuit": "Doha",
+      "round": 23,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-12-03T17:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Qatar Grand Prix",
+      "circuit": "Doha",
+      "round": 23,
+      "sessionType": "sprint",
+      "startUtc": "2027-12-04T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Qatar Grand Prix",
+      "circuit": "Doha",
+      "round": 23,
+      "sessionType": "quali",
+      "startUtc": "2027-12-04T18:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Qatar Grand Prix",
+      "circuit": "Doha",
+      "round": 23,
+      "sessionType": "race",
+      "startUtc": "2027-12-05T16:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina",
+      "round": 24,
+      "sessionType": "fp",
+      "startUtc": "2027-12-10T09:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina",
+      "round": 24,
+      "sessionType": "sprint_quali",
+      "startUtc": "2027-12-10T13:30:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina",
+      "round": 24,
+      "sessionType": "sprint",
+      "startUtc": "2027-12-11T10:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina",
+      "round": 24,
+      "sessionType": "quali",
+      "startUtc": "2027-12-11T14:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "f1",
+      "eventName": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina",
+      "round": 24,
+      "sessionType": "race",
+      "startUtc": "2027-12-12T13:00:00Z",
+      "endUtc": null,
+      "source": "api",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Sky Sport F1",
+          "type": "pay-tv",
+          "url": "https://www.sky.de/sport/formel1"
+        },
+        {
+          "name": "F1 TV Pro",
+          "type": "streaming-paid",
+          "url": "https://www.formula1.com/en/subscribe-to-f1-tv.html"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-09-12",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Jeddah ePrix",
+      "circuit": "Jeddah Corniche Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-04-16T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "London ePrix",
+      "circuit": "Brands Hatch Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-30T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Madrid ePrix",
+      "circuit": "Circuito del Jarama",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-06-27T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Madrid ePrix",
+      "circuit": "Circuito del Jarama",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-06-26T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Jeddah ePrix",
+      "circuit": "Jeddah Corniche Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-04-17T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Austin ePrix",
+      "circuit": "Circuit of The Americas",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-02-06T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Berlin ePrix",
+      "circuit": "Tempelhof Airport",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-08T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Berlin ePrix",
+      "circuit": "Tempelhof Airport",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-09T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Shanghai ePrix",
+      "circuit": "Shanghai Audi International Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-07-11T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Tokyo ePrix",
+      "circuit": "Tokyo Big Sight",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-07-24T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Sanya ePrix",
+      "circuit": "Haitang Bay",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-04-03T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Miami ePrix",
+      "circuit": "Miami International Autodrome",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-02-20T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Tokyo ePrix",
+      "circuit": "Tokyo Big Sight",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-07-25T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "London ePrix",
+      "circuit": "Brands Hatch Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-29T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Monaco ePrix",
+      "circuit": "Monaco Grand Prix",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-02T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Monaco ePrix",
+      "circuit": "Monaco Grand Prix",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-01T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Mexico City ePrix",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-01-16T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Dutch ePrix",
+      "circuit": "MASCOT Circuit Zandvoort",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-06-20T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Dutch ePrix",
+      "circuit": "MASCOT Circuit Zandvoort",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-06-19T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Shanghai ePrix",
+      "circuit": "Shanghai Audi International Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-07-10T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "São Paulo ePrix",
+      "circuit": "São Paulo Street Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-03-13T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "wec",
+      "eventName": "Qatar 1812km",
+      "circuit": "Lusail International Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-03-27T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Eurosport",
+          "type": "pay-tv"
+        },
+        {
+          "name": "HBO Max / discovery+",
+          "type": "streaming"
+        },
+        {
+          "name": "FIAWEC+",
+          "type": "streaming-paid"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "wec",
+      "eventName": "6 Hours of Imola",
+      "circuit": "Imola",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-04-11T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Eurosport",
+          "type": "pay-tv"
+        },
+        {
+          "name": "HBO Max / discovery+",
+          "type": "streaming"
+        },
+        {
+          "name": "FIAWEC+",
+          "type": "streaming-paid"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "wec",
+      "eventName": "6 Hours of Silverstone",
+      "circuit": "Silverstone",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-04-25T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Eurosport",
+          "type": "pay-tv"
+        },
+        {
+          "name": "HBO Max / discovery+",
+          "type": "streaming"
+        },
+        {
+          "name": "FIAWEC+",
+          "type": "streaming-paid"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "wec",
+      "eventName": "TotalEnergies 6 Hours of Spa-Francorchamps",
+      "circuit": "Spa-Francorchamps",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-15T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Eurosport",
+          "type": "pay-tv"
+        },
+        {
+          "name": "HBO Max / discovery+",
+          "type": "streaming"
+        },
+        {
+          "name": "FIAWEC+",
+          "type": "streaming-paid"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "wec",
+      "eventName": "24 Hours of Le Mans",
+      "circuit": "24 Heures du Mans",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-06-12T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Eurosport 1",
+          "type": "free-tv"
+        },
+        {
+          "name": "RTL Nitro",
+          "type": "free-tv"
+        },
+        {
+          "name": "RTL+",
+          "type": "streaming"
+        },
+        {
+          "name": "ServusTV On",
+          "type": "streaming"
+        },
+        {
+          "name": "FIAWEC+",
+          "type": "streaming-paid"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-21",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "wec",
+      "eventName": "ROLEX 6 Hours of São Paulo",
+      "circuit": "Interlagos",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-07-11T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Eurosport",
+          "type": "pay-tv"
+        },
+        {
+          "name": "HBO Max / discovery+",
+          "type": "streaming"
+        },
+        {
+          "name": "FIAWEC+",
+          "type": "streaming-paid"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "wec",
+      "eventName": "Lone Star Le Mans",
+      "circuit": "Circuit des Amériques",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-09-12T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Eurosport 1",
+          "type": "free-tv"
+        },
+        {
+          "name": "RTL Nitro",
+          "type": "free-tv"
+        },
+        {
+          "name": "RTL+",
+          "type": "streaming"
+        },
+        {
+          "name": "ServusTV On",
+          "type": "streaming"
+        },
+        {
+          "name": "FIAWEC+",
+          "type": "streaming-paid"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-21",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "wec",
+      "eventName": "6 Hours of Fuji",
+      "circuit": "Fuji Speedway",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-09-26T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Eurosport",
+          "type": "pay-tv"
+        },
+        {
+          "name": "HBO Max / discovery+",
+          "type": "streaming"
+        },
+        {
+          "name": "FIAWEC+",
+          "type": "streaming-paid"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "wec",
+      "eventName": "Bapco Energies 8 Hours of Bahrain",
+      "circuit": "Circuit international de Sakhir",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-11-06T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Eurosport",
+          "type": "pay-tv"
+        },
+        {
+          "name": "HBO Max / discovery+",
+          "type": "streaming"
+        },
+        {
+          "name": "FIAWEC+",
+          "type": "streaming-paid"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "elms",
+      "eventName": "4 Hours of Barcelona",
+      "circuit": "Barcelona",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-03-13T11:00:00.000Z",
+      "endUtc": "2027-03-13T15:00:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@EuropeanLeMansSeriesOfficial)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@EuropeanLeMansSeriesOfficial"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "elms",
+      "eventName": "4 Hours of Le Castellet",
+      "circuit": "Paul Ricard",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-01T15:00:00.000Z",
+      "endUtc": "2027-05-01T19:00:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@EuropeanLeMansSeriesOfficial)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@EuropeanLeMansSeriesOfficial"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "elms",
+      "eventName": "4 Hours of Imola",
+      "circuit": "Imola",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-07-04T12:00:00.000Z",
+      "endUtc": "2027-07-04T16:00:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@EuropeanLeMansSeriesOfficial)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@EuropeanLeMansSeriesOfficial"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "elms",
+      "eventName": "4 Hours of Spa-Francorchamps",
+      "circuit": "Spa-Francorchamps",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-08-22T11:00:00.000Z",
+      "endUtc": "2027-08-22T15:00:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@EuropeanLeMansSeriesOfficial)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@EuropeanLeMansSeriesOfficial"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "elms",
+      "eventName": "Goodyear 4 Hours of Silverstone",
+      "circuit": "Silverstone",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-09-05T11:00:00.000Z",
+      "endUtc": "2027-09-05T15:00:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@EuropeanLeMansSeriesOfficial)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@EuropeanLeMansSeriesOfficial"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "elms",
+      "eventName": "4 Hours of Portimão",
+      "circuit": "Autódromo Internacional do Algarve",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-10-16T12:30:00.000Z",
+      "endUtc": "2027-10-16T16:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@EuropeanLeMansSeriesOfficial)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@EuropeanLeMansSeriesOfficial"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "michelin_le_mans_cup",
+      "eventName": "Barcelona Round",
+      "circuit": "Barcelona",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-03-13T15:45:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@LeMansCup)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@LeMansCup"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "michelin_le_mans_cup",
+      "eventName": "Le Castellet Round",
+      "circuit": "Paul Ricard",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-01T10:20:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@LeMansCup)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@LeMansCup"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "michelin_le_mans_cup",
+      "eventName": "Spa-Francorchamps Round",
+      "circuit": "Spa-Francorchamps",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-08-21T13:50:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@LeMansCup)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@LeMansCup"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "michelin_le_mans_cup",
+      "eventName": "Silverstone Round",
+      "circuit": "Silverstone",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-09-04T14:35:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@LeMansCup)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@LeMansCup"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "michelin_le_mans_cup",
+      "eventName": "Portimão Round",
+      "circuit": "Autódromo Internacional do Algarve",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-10-16T07:30:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@LeMansCup)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@LeMansCup"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-29",
+      "broadcastersUnverified": true
+    },
+    {
+      "series": "dtm",
+      "eventName": "Red Bull Ring",
+      "circuit": "Red Bull Ring",
+      "round": 1,
+      "sessionType": "fp",
+      "startUtc": "2027-04-23T08:25:00.000Z",
+      "endUtc": "2027-04-23T09:10:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Red Bull Ring",
+      "circuit": "Red Bull Ring",
+      "round": 1,
+      "sessionType": "fp",
+      "startUtc": "2027-04-23T10:15:00.000Z",
+      "endUtc": "2027-04-23T10:45:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Red Bull Ring",
+      "circuit": "Red Bull Ring",
+      "round": 1,
+      "sessionType": "quali",
+      "startUtc": "2027-04-24T07:40:00.000Z",
+      "endUtc": "2027-04-24T08:00:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Red Bull Ring",
+      "circuit": "Red Bull Ring",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-04-24T11:30:00.000Z",
+      "endUtc": "2027-04-24T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Red Bull Ring",
+      "circuit": "Red Bull Ring",
+      "round": 1,
+      "sessionType": "quali",
+      "startUtc": "2027-04-25T07:30:00.000Z",
+      "endUtc": "2027-04-25T07:50:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Red Bull Ring",
+      "circuit": "Red Bull Ring",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-04-25T11:30:00.000Z",
+      "endUtc": "2027-04-25T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Oschersleben",
+      "circuit": "Oschersleben",
+      "round": 2,
+      "sessionType": "fp",
+      "startUtc": "2027-05-07T09:00:00.000Z",
+      "endUtc": "2027-05-07T09:45:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Oschersleben",
+      "circuit": "Oschersleben",
+      "round": 2,
+      "sessionType": "fp",
+      "startUtc": "2027-05-07T13:35:00.000Z",
+      "endUtc": "2027-05-07T14:05:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Oschersleben",
+      "circuit": "Oschersleben",
+      "round": 2,
+      "sessionType": "quali",
+      "startUtc": "2027-05-08T07:45:00.000Z",
+      "endUtc": "2027-05-08T08:05:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Oschersleben",
+      "circuit": "Oschersleben",
+      "round": 2,
+      "sessionType": "race",
+      "startUtc": "2027-05-08T11:30:00.000Z",
+      "endUtc": "2027-05-08T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Oschersleben",
+      "circuit": "Oschersleben",
+      "round": 2,
+      "sessionType": "quali",
+      "startUtc": "2027-05-09T07:25:00.000Z",
+      "endUtc": "2027-05-09T07:45:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Oschersleben",
+      "circuit": "Oschersleben",
+      "round": 2,
+      "sessionType": "race",
+      "startUtc": "2027-05-09T11:30:00.000Z",
+      "endUtc": "2027-05-09T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Lausitzring",
+      "circuit": "Lausitzring",
+      "round": 3,
+      "sessionType": "fp",
+      "startUtc": "2027-06-18T09:40:00.000Z",
+      "endUtc": "2027-06-18T10:25:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Lausitzring",
+      "circuit": "Lausitzring",
+      "round": 3,
+      "sessionType": "fp",
+      "startUtc": "2027-06-18T14:10:00.000Z",
+      "endUtc": "2027-06-18T14:40:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Lausitzring",
+      "circuit": "Lausitzring",
+      "round": 3,
+      "sessionType": "quali",
+      "startUtc": "2027-06-19T07:00:00.000Z",
+      "endUtc": "2027-06-19T07:20:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Lausitzring",
+      "circuit": "Lausitzring",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-06-19T11:30:00.000Z",
+      "endUtc": "2027-06-19T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Lausitzring",
+      "circuit": "Lausitzring",
+      "round": 3,
+      "sessionType": "quali",
+      "startUtc": "2027-06-20T07:05:00.000Z",
+      "endUtc": "2027-06-20T07:25:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Lausitzring",
+      "circuit": "Lausitzring",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-06-20T11:30:00.000Z",
+      "endUtc": "2027-06-20T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Norisring",
+      "circuit": "Norisring",
+      "round": 4,
+      "sessionType": "fp",
+      "startUtc": "2027-07-02T09:30:00.000Z",
+      "endUtc": "2027-07-02T10:15:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Norisring",
+      "circuit": "Norisring",
+      "round": 4,
+      "sessionType": "fp",
+      "startUtc": "2027-07-02T14:00:00.000Z",
+      "endUtc": "2027-07-02T14:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Norisring",
+      "circuit": "Norisring",
+      "round": 4,
+      "sessionType": "quali",
+      "startUtc": "2027-07-03T07:35:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Norisring",
+      "circuit": "Norisring",
+      "round": 4,
+      "sessionType": "quali",
+      "startUtc": "2027-07-03T08:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Norisring",
+      "circuit": "Norisring",
+      "round": 4,
+      "sessionType": "race",
+      "startUtc": "2027-07-03T11:30:00.000Z",
+      "endUtc": "2027-07-03T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Norisring",
+      "circuit": "Norisring",
+      "round": 4,
+      "sessionType": "quali",
+      "startUtc": "2027-07-04T07:10:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Norisring",
+      "circuit": "Norisring",
+      "round": 4,
+      "sessionType": "quali",
+      "startUtc": "2027-07-04T07:35:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Norisring",
+      "circuit": "Norisring",
+      "round": 4,
+      "sessionType": "race",
+      "startUtc": "2027-07-04T11:30:00.000Z",
+      "endUtc": "2027-07-04T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Zandvoort",
+      "circuit": "Zandvoort",
+      "round": 5,
+      "sessionType": "fp",
+      "startUtc": "2027-08-06T10:00:00.000Z",
+      "endUtc": "2027-08-06T10:45:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Zandvoort",
+      "circuit": "Zandvoort",
+      "round": 5,
+      "sessionType": "fp",
+      "startUtc": "2027-08-06T14:20:00.000Z",
+      "endUtc": "2027-08-06T14:50:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Zandvoort",
+      "circuit": "Zandvoort",
+      "round": 5,
+      "sessionType": "quali",
+      "startUtc": "2027-08-07T07:45:00.000Z",
+      "endUtc": "2027-08-07T08:05:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Zandvoort",
+      "circuit": "Zandvoort",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-08-07T11:30:00.000Z",
+      "endUtc": "2027-08-07T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Zandvoort",
+      "circuit": "Zandvoort",
+      "round": 5,
+      "sessionType": "quali",
+      "startUtc": "2027-08-08T07:40:00.000Z",
+      "endUtc": "2027-08-08T08:00:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Zandvoort",
+      "circuit": "Zandvoort",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-08-08T11:30:00.000Z",
+      "endUtc": "2027-08-08T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Nürburgring",
+      "circuit": "Nürburgring",
+      "round": 6,
+      "sessionType": "fp",
+      "startUtc": "2027-08-20T09:30:00.000Z",
+      "endUtc": "2027-08-20T10:15:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Nürburgring",
+      "circuit": "Nürburgring",
+      "round": 6,
+      "sessionType": "fp",
+      "startUtc": "2027-08-20T14:00:00.000Z",
+      "endUtc": "2027-08-20T14:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Nürburgring",
+      "circuit": "Nürburgring",
+      "round": 6,
+      "sessionType": "quali",
+      "startUtc": "2027-08-21T07:55:00.000Z",
+      "endUtc": "2027-08-21T08:15:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Nürburgring",
+      "circuit": "Nürburgring",
+      "round": 6,
+      "sessionType": "race",
+      "startUtc": "2027-08-21T11:30:00.000Z",
+      "endUtc": "2027-08-21T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Nürburgring",
+      "circuit": "Nürburgring",
+      "round": 6,
+      "sessionType": "quali",
+      "startUtc": "2027-08-22T07:10:00.000Z",
+      "endUtc": "2027-08-22T07:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Nürburgring",
+      "circuit": "Nürburgring",
+      "round": 6,
+      "sessionType": "race",
+      "startUtc": "2027-08-22T11:30:00.000Z",
+      "endUtc": "2027-08-22T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Sachsenring",
+      "circuit": "Sachsenring",
+      "round": 7,
+      "sessionType": "fp",
+      "startUtc": "2027-09-24T09:30:00.000Z",
+      "endUtc": "2027-09-24T10:15:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Sachsenring",
+      "circuit": "Sachsenring",
+      "round": 7,
+      "sessionType": "fp",
+      "startUtc": "2027-09-24T13:50:00.000Z",
+      "endUtc": "2027-09-24T14:20:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Sachsenring",
+      "circuit": "Sachsenring",
+      "round": 7,
+      "sessionType": "quali",
+      "startUtc": "2027-09-25T07:55:00.000Z",
+      "endUtc": "2027-09-25T08:15:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Sachsenring",
+      "circuit": "Sachsenring",
+      "round": 7,
+      "sessionType": "race",
+      "startUtc": "2027-09-25T11:30:00.000Z",
+      "endUtc": "2027-09-25T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Sachsenring",
+      "circuit": "Sachsenring",
+      "round": 7,
+      "sessionType": "quali",
+      "startUtc": "2027-09-26T07:00:00.000Z",
+      "endUtc": "2027-09-26T07:20:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Sachsenring",
+      "circuit": "Sachsenring",
+      "round": 7,
+      "sessionType": "race",
+      "startUtc": "2027-09-26T11:30:00.000Z",
+      "endUtc": "2027-09-26T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Hockenheimring",
+      "circuit": "Hockenheimring",
+      "round": 8,
+      "sessionType": "fp",
+      "startUtc": "2027-10-08T10:05:00.000Z",
+      "endUtc": "2027-10-08T10:50:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Hockenheimring",
+      "circuit": "Hockenheimring",
+      "round": 8,
+      "sessionType": "fp",
+      "startUtc": "2027-10-08T13:30:00.000Z",
+      "endUtc": "2027-10-08T14:00:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Hockenheimring",
+      "circuit": "Hockenheimring",
+      "round": 8,
+      "sessionType": "quali",
+      "startUtc": "2027-10-09T07:35:00.000Z",
+      "endUtc": "2027-10-09T07:55:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Hockenheimring",
+      "circuit": "Hockenheimring",
+      "round": 8,
+      "sessionType": "race",
+      "startUtc": "2027-10-09T11:30:00.000Z",
+      "endUtc": "2027-10-09T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Hockenheimring",
+      "circuit": "Hockenheimring",
+      "round": 8,
+      "sessionType": "quali",
+      "startUtc": "2027-10-10T07:35:00.000Z",
+      "endUtc": "2027-10-10T07:55:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "dtm",
+      "eventName": "Hockenheimring",
+      "circuit": "Hockenheimring",
+      "round": 8,
+      "sessionType": "race",
+      "startUtc": "2027-10-10T11:30:00.000Z",
+      "endUtc": "2027-10-10T12:30:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "ProSieben",
+          "type": "free-tv",
+          "url": "https://ran.joyn.de/sports/motorsport/dtm"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Red Bull Ring (ADAC GT Masters)",
+      "circuit": "Red Bull Ring",
+      "round": 1,
+      "sessionType": "fp",
+      "startUtc": "2027-04-23T07:05:00.000Z",
+      "endUtc": "2027-04-23T08:05:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Red Bull Ring (ADAC GT Masters)",
+      "circuit": "Red Bull Ring",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-04-25T13:10:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "DEKRA Lausitzring (ADAC GT Masters)",
+      "circuit": "DEKRA Lausitzring",
+      "round": 2,
+      "sessionType": "fp",
+      "startUtc": "2027-06-18T06:00:00.000Z",
+      "endUtc": "2027-06-18T07:00:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "DEKRA Lausitzring (ADAC GT Masters)",
+      "circuit": "DEKRA Lausitzring",
+      "round": 2,
+      "sessionType": "race",
+      "startUtc": "2027-06-20T13:10:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Nürburgring (ADAC Truck Grand Prix) (ADAC GT Masters)",
+      "circuit": "Nürburgring (ADAC Truck Grand Prix)",
+      "round": 3,
+      "sessionType": "fp",
+      "startUtc": "2027-07-09T08:05:00.000Z",
+      "endUtc": "2027-07-09T09:05:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Nürburgring (ADAC Truck Grand Prix) (ADAC GT Masters)",
+      "circuit": "Nürburgring (ADAC Truck Grand Prix)",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-07-11T11:45:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Circuit Zandvoort (ADAC GT Masters)",
+      "circuit": "Circuit Zandvoort",
+      "round": 4,
+      "sessionType": "fp",
+      "startUtc": "2027-08-06T07:10:00.000Z",
+      "endUtc": "2027-08-06T08:10:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Circuit Zandvoort (ADAC GT Masters)",
+      "circuit": "Circuit Zandvoort",
+      "round": 4,
+      "sessionType": "race",
+      "startUtc": "2027-08-08T13:10:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Sachsenring (ADAC GT Masters)",
+      "circuit": "Sachsenring",
+      "round": 5,
+      "sessionType": "fp",
+      "startUtc": "2027-09-24T07:05:00.000Z",
+      "endUtc": "2027-09-24T08:05:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Sachsenring (ADAC GT Masters)",
+      "circuit": "Sachsenring",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-09-26T13:10:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Hockenheimring Baden-Württemberg (ADAC GT Masters)",
+      "circuit": "Hockenheimring Baden-Württemberg",
+      "round": 6,
+      "sessionType": "fp",
+      "startUtc": "2027-10-08T08:05:00.000Z",
+      "endUtc": "2027-10-08T09:05:00.000Z",
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "adac_gt_masters",
+      "eventName": "Hockenheimring Baden-Württemberg (ADAC GT Masters)",
+      "circuit": "Hockenheimring Baden-Württemberg",
+      "round": 6,
+      "sessionType": "race",
+      "startUtc": "2027-10-10T13:05:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "DF1 (mind. ein Rennen pro Wochenende)",
+          "type": "free-tv",
+          "url": "https://df1.de"
+        },
+        {
+          "name": "df1.de/live",
+          "type": "free-stream",
+          "url": "https://df1.de/live"
+        },
+        {
+          "name": "YouTube (@ADACMotorsports)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/adacmotorsports"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Imola (Porsche Carrera Cup)",
+      "circuit": "Imola",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-04-10T15:40:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Imola (Porsche Carrera Cup)",
+      "circuit": "Imola",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-04-11T07:50:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Red Bull Ring (Porsche Carrera Cup)",
+      "circuit": "Red Bull Ring",
+      "round": 2,
+      "sessionType": "race",
+      "startUtc": "2027-04-24T09:25:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Red Bull Ring (Porsche Carrera Cup)",
+      "circuit": "Red Bull Ring",
+      "round": 2,
+      "sessionType": "race",
+      "startUtc": "2027-04-25T09:35:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Norisring (Porsche Carrera Cup)",
+      "circuit": "Norisring",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-07-03T09:20:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Norisring (Porsche Carrera Cup)",
+      "circuit": "Norisring",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-07-04T09:25:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Zandvoort (Porsche Carrera Cup)",
+      "circuit": "Zandvoort",
+      "round": 4,
+      "sessionType": "race",
+      "startUtc": "2027-08-07T15:45:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Zandvoort (Porsche Carrera Cup)",
+      "circuit": "Zandvoort",
+      "round": 4,
+      "sessionType": "race",
+      "startUtc": "2027-08-08T09:25:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Nürburgring (Porsche Carrera Cup)",
+      "circuit": "Nürburgring",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-08-21T09:25:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Nürburgring (Porsche Carrera Cup)",
+      "circuit": "Nürburgring",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-08-22T09:35:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Monza (Porsche Carrera Cup)",
+      "circuit": "Monza",
+      "round": 6,
+      "sessionType": "race",
+      "startUtc": "2027-09-18T09:25:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Monza (Porsche Carrera Cup)",
+      "circuit": "Monza",
+      "round": 6,
+      "sessionType": "race",
+      "startUtc": "2027-09-19T09:35:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Sachsenring (Porsche Carrera Cup)",
+      "circuit": "Sachsenring",
+      "round": 7,
+      "sessionType": "race",
+      "startUtc": "2027-09-25T09:15:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Sachsenring (Porsche Carrera Cup)",
+      "circuit": "Sachsenring",
+      "round": 7,
+      "sessionType": "race",
+      "startUtc": "2027-09-26T09:05:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Hockenheimring (Porsche Carrera Cup)",
+      "circuit": "Hockenheimring",
+      "round": 8,
+      "sessionType": "race",
+      "startUtc": "2027-10-09T08:50:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "porsche_carrera_cup_de",
+      "eventName": "Hockenheimring (Porsche Carrera Cup)",
+      "circuit": "Hockenheimring",
+      "round": 8,
+      "sessionType": "race",
+      "startUtc": "2027-10-10T10:30:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "exact",
+      "broadcasters": [
+        {
+          "name": "YouTube (@PorscheCarreraCupDeutschland)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@PorscheCarreraCupDeutschland"
+        },
+        {
+          "name": "Joyn",
+          "type": "free-stream"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "british_gt",
+      "eventName": "Snetterton",
+      "circuit": "Snetterton",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-04-11T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube) / britishgt.com",
+          "type": "free-stream",
+          "url": "https://www.britishgt.com/live"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "british_gt",
+      "eventName": "Oulton Park",
+      "circuit": "Oulton Park International Circuit",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-05-31T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube) / britishgt.com",
+          "type": "free-stream",
+          "url": "https://www.britishgt.com/live"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "british_gt",
+      "eventName": "Spa-Francorchamps",
+      "circuit": "Spa-Francorchamps",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-06-20T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube) / britishgt.com",
+          "type": "free-stream",
+          "url": "https://www.britishgt.com/live"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "british_gt",
+      "eventName": "Silverstone 500",
+      "circuit": "Silverstone 500",
+      "round": 6,
+      "sessionType": "race",
+      "startUtc": "2027-08-08T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube) / britishgt.com",
+          "type": "free-stream",
+          "url": "https://www.britishgt.com/live"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "british_gt",
+      "eventName": "Brands Hatch",
+      "circuit": "Brands Hatch Circuit",
+      "round": 7,
+      "sessionType": "race",
+      "startUtc": "2027-09-12T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube) / britishgt.com",
+          "type": "free-stream",
+          "url": "https://www.britishgt.com/live"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "british_gt",
+      "eventName": "Donington Park",
+      "circuit": "Donington Park",
+      "round": 8,
+      "sessionType": "race",
+      "startUtc": "2027-10-17T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube) / britishgt.com",
+          "type": "free-stream",
+          "url": "https://www.britishgt.com/live"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-22",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "igtc",
+      "eventName": "Meguiar's Bathurst 12 Hour",
+      "circuit": "Mount Panorama Bathurst",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-02-14T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "igtc",
+      "eventName": "Texas 8 Hour",
+      "circuit": "Circuit of the Americas",
+      "round": 2,
+      "sessionType": "race",
+      "startUtc": "2027-05-08T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "igtc",
+      "eventName": "ADAC RAVENOL 24h Nürburgring",
+      "circuit": "Nürburgring Nordschleife",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-05-30T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "NITRO",
+          "type": "free-tv"
+        },
+        {
+          "name": "RTL (ausgewählte Phasen)",
+          "type": "free-tv"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "igtc",
+      "eventName": "24 Hours of Spa",
+      "circuit": "Spa-Francorchamps",
+      "round": 4,
+      "sessionType": "race",
+      "startUtc": "2027-06-27T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "igtc",
+      "eventName": "Suzuka 1000km",
+      "circuit": "Suzuka",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-09-05T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_europe",
+      "eventName": "Circuit Paul Ricard",
+      "circuit": "Paul Ricard",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-04-18T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube, deutscher Kommentar)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_europe",
+      "eventName": "Brands Hatch",
+      "circuit": "Brands Hatch",
+      "round": 2,
+      "sessionType": "race",
+      "startUtc": "2027-05-02T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube, deutscher Kommentar)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_europe",
+      "eventName": "Misano",
+      "circuit": "Misano World Circuit",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-07-18T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube, deutscher Kommentar)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_europe",
+      "eventName": "Magny-Cours",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "round": 6,
+      "sessionType": "race",
+      "startUtc": "2027-08-01T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube, deutscher Kommentar)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_europe",
+      "eventName": "Nürburgring",
+      "circuit": "Nürburgring",
+      "round": 7,
+      "sessionType": "race",
+      "startUtc": "2027-08-29T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube, deutscher Kommentar)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_europe",
+      "eventName": "Zandvoort",
+      "circuit": "Circuit Park Zandvoort",
+      "round": 8,
+      "sessionType": "race",
+      "startUtc": "2027-09-19T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube, deutscher Kommentar)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_europe",
+      "eventName": "Budapest",
+      "circuit": "Hungaroring",
+      "round": 9,
+      "sessionType": "race",
+      "startUtc": "2027-10-03T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube, deutscher Kommentar)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_europe",
+      "eventName": "Barcelona",
+      "circuit": "Circuit de Barcelona - Catalunya",
+      "round": 10,
+      "sessionType": "race",
+      "startUtc": "2027-10-24T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube, deutscher Kommentar)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_america",
+      "eventName": "Sonoma Raceway",
+      "circuit": "Sonoma Raceway",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-04-04T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_america",
+      "eventName": "Watkins Glen International",
+      "circuit": "Watkins Glen International",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-05-23T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_america",
+      "eventName": "Michelin Raceway Road Atlanta",
+      "circuit": "Michelin Raceway Road Atlanta",
+      "round": 4,
+      "sessionType": "race",
+      "startUtc": "2027-06-20T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_america",
+      "eventName": "Road America",
+      "circuit": "Road America",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-08-29T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_america",
+      "eventName": "Barber Motorsports Park",
+      "circuit": "Barber Motorsports Park",
+      "round": 6,
+      "sessionType": "race",
+      "startUtc": "2027-09-12T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_america",
+      "eventName": "Indianapolis Motor Speedway",
+      "circuit": "Indianapolis Motor Speedway",
+      "round": 7,
+      "sessionType": "race",
+      "startUtc": "2027-10-03T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_asia",
+      "eventName": "Sepang International Circuit",
+      "circuit": "Sepang International Circuit",
+      "round": 1,
+      "sessionType": "race",
+      "startUtc": "2027-04-04T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_asia",
+      "eventName": "Chang International Circuit",
+      "circuit": "Chang International Circuit",
+      "round": 3,
+      "sessionType": "race",
+      "startUtc": "2027-05-02T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_asia",
+      "eventName": "Suzuka International Circuit",
+      "circuit": "Suzuka International Circuit",
+      "round": 5,
+      "sessionType": "race",
+      "startUtc": "2027-06-13T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_asia",
+      "eventName": "Fuji International Speedway",
+      "circuit": "Fuji Speedway International Circuit",
+      "round": 7,
+      "sessionType": "race",
+      "startUtc": "2027-07-11T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_asia",
+      "eventName": "Beijing Street Circuit",
+      "circuit": "Beijing Street Circuit",
+      "round": 9,
+      "sessionType": "race",
+      "startUtc": "2027-10-03T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "gtwc_asia",
+      "eventName": "Shanghai International Circuit",
+      "circuit": "Shanghai International Circuit",
+      "round": 11,
+      "sessionType": "race",
+      "startUtc": "2027-10-24T00:00:00.000Z",
+      "endUtc": null,
+      "source": "scrape",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "GT World (YouTube)",
+          "type": "free-stream",
+          "url": "https://www.youtube.com/@GTWorld"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-08-28",
+      "broadcastersUnverified": false
     }
   ]
 }
