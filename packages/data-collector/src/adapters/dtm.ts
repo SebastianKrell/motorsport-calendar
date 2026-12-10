@@ -98,6 +98,17 @@ function buildDayLookup(startIso: string, endIso: string): Map<string, DateTime>
   return lookup;
 }
 
+// Renntag ohne Uhrzeit (Konvention wie ICS/GTWC: Kalenderdatum als UTC-
+// Mitternacht, confidence 'date-only'). Das Datum wird LOKAL gelesen: die
+// Seite liefert "2027-04-25T00:00:00+02:00" -- über toUTC() würde daraus der
+// 24.04. (22:00 UTC) und im Frontend ein Tag zu früh. Genommen wird der
+// letzte Tag des Eventfensters (Sonntag = Hauptrenntag), nicht der Freitag,
+// an dem meist nur trainiert wird.
+export function dateOnlyRaceDayUtc(endIso: string): string | null {
+  const localDate = DateTime.fromISO(endIso, { setZone: true }).toISODate();
+  return localDate ? `${localDate}T00:00:00.000Z` : null;
+}
+
 function localTimeToUtcIso(date: DateTime, time: string): string {
   const [hour, minute] = time.split(':').map(Number);
   // date liefert nur das korrekte Kalenderdatum (aus dem Eventfenster); die
@@ -173,15 +184,15 @@ async function fetchSeasonSessions(config: AdapterConfig, year: number): Promise
 
     // Falls die Seite für ein Event (noch) keinen Zeitplan hat (z.B. weit im
     // Voraus), Datum-ohne-Uhrzeit-Fallback statt das Event ganz auszulassen.
-    if (!addedAny) {
-      const start = DateTime.fromISO(event.startIso, { setZone: true });
+    const raceDay = addedAny ? null : dateOnlyRaceDayUtc(event.endIso);
+    if (raceDay) {
       sessions.push({
         series: config.seriesLabel as Session['series'],
         eventName,
         circuit: event.circuit,
         round: event.round,
         sessionType: 'race',
-        startUtc: start.toUTC().toISO()!,
+        startUtc: raceDay,
         endUtc: null,
         source: 'scrape',
         confidence: 'date-only',
