@@ -18,11 +18,15 @@ f1:
 
 fe:
   default:
+    # Saison 13 (2026/27): Disney+ hat die globalen Streaming-Rechte, laut
+    # Formel-E-Chef Longo inkl. Deutschland (e-formel.de, 21.11.2026). Ob DF1
+    # weiter Free-TV zeigt, ist offen (Stand 10.12.2026) -- erst nach
+    # Bestätigung wieder ergänzen.
     broadcasters:
-      - name: DF1
-        type: free-tv
-        url: https://df1.de
-    verifiedAt: "2026-08-21"
+      - name: Disney+
+        type: streaming
+        url: https://www.disneyplus.com
+    verifiedAt: "2026-12-10"
 
 wec:
   default:
@@ -33,7 +37,8 @@ wec:
         type: streaming
       - name: FIAWEC+
         type: streaming-paid
-    verifiedAt: "2026-08-21"
+    # WBD-Vertrag (Eurosport, HBO Max, discovery+) bis mind. 2030, s. fiawec.com
+    verifiedAt: "2026-12-10"
   events:
     # Sprachunabhängiger Teilstring -- ICS lieferte "24 Heures du Mans"
     # (franz.), der WEC-Scraper (fiawec.com) liefert "24 Hours of Le Mans".
@@ -50,6 +55,9 @@ wec:
         - name: FIAWEC+
           type: streaming-paid
       verifiedAt: "2026-08-21"
+      # 2027 nur Eurosport/HBO Max vertraglich bestätigt; RTL Nitro/RTL+ nur
+      # für 2026 belegt, ServusTV On ohne Quelle.
+      unverified: true
 
 elms:
   default:
@@ -58,6 +66,9 @@ elms:
         type: free-stream
         url: https://www.youtube.com/@EuropeanLeMansSeriesOfficial
     verifiedAt: "2026-08-29"
+    # Seit 2026 laufen die Live-Rennen auf FIAWEC+ (kostenlos mit Konto), nicht
+    # mehr auf YouTube; 2027 noch nicht angekündigt.
+    unverified: true
 
 michelin_le_mans_cup:
   default:
@@ -66,6 +77,8 @@ michelin_le_mans_cup:
         type: free-stream
         url: https://www.youtube.com/@LeMansCup
     verifiedAt: "2026-08-29"
+    # Seit 2026 live auf FIAWEC+ (kostenlos mit Konto); 2027 noch offen.
+    unverified: true
 
 imsa:
   default:
@@ -97,18 +110,26 @@ nls:
 dtm:
   default:
     broadcasters:
-      - name: ProSieben / ran.de
+      - name: ProSieben (Rennen)
         type: free-tv
-        url: https://www.ran.de/sports/motorsport/dtm
-    verifiedAt: "2026-08-29"
+        url: https://ran.joyn.de/sports/motorsport/dtm
+      - name: Joyn (alle Sessions)
+        type: free-stream
+    verifiedAt: "2026-12-10"
 
 adac_gt_masters:
   default:
     broadcasters:
-      - name: ProSieben / ran.de
+      - name: DF1 (mind. ein Rennen pro Wochenende)
         type: free-tv
-    verifiedAt: "2026-08-21"
-    unverified: true
+        url: https://df1.de
+      - name: df1.de/live
+        type: free-stream
+        url: https://df1.de/live
+      - name: "YouTube (@ADACMotorsports)"
+        type: free-stream
+        url: https://www.youtube.com/adacmotorsports
+    verifiedAt: "2026-12-10"
 
 porsche_carrera_cup_de:
   default:
@@ -131,12 +152,15 @@ igtc:
     # Kronjuwel Nürburgring 24h hat abweichend deutsches Free-TV, s. CLAUDE.md
     # Sonderfall-Logik bei Le Mans (analog: nationaler Sender + Stream extra).
     - match: "Nürburgring"
+      # RTL Deutschland ist Free-TV-Partner 2027-2030 (NITRO komplett, RTL mit
+      # ausgewählten Phasen). Ein Livestream für 2027 ist noch nicht
+      # angekündigt -- 24h-rennen.de erst nach Bestätigung wieder ergänzen.
       broadcasters:
-        - name: RTL Nitro
+        - name: NITRO
           type: free-tv
-        - name: 24h-rennen.de
-          type: free-stream
-      verifiedAt: "2026-08-22"
+        - name: RTL (ausgewählte Phasen)
+          type: free-tv
+      verifiedAt: "2026-12-10"
 
 gtwc_america:
   default:
@@ -192,8 +216,9 @@ gt_open:
       - name: "International GT Open (YouTube, @GTOPENseries)"
         type: free-stream
         url: https://www.youtube.com/@GTOPENseries
+    # Kanal ist offiziell (verlinkt als "Live TV" auf gtopen.gtsport.es/media);
+    # Übertragung 2027 noch nicht angekündigt, daher verifiedAt unverändert.
     verifiedAt: "2026-08-22"
-    unverified: true
 
 creventic_24h:
   default:
@@ -206,6 +231,9 @@ creventic_24h:
       - name: ServusTV On
         type: free-stream
     verifiedAt: "2026-08-22"
+    # Sportdeutschland.tv heißt inzwischen Sporteurope.TV, Partnerliste auf
+    # 24hseries.com ist undatiert; 2027 nicht angekündigt.
+    unverified: true
 
 super_gt:
   default:
