@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "collect": "tsx src/index.ts"
+    "collect": "tsx src/index.ts",
+    "health": "tsx src/health-cli.ts"
   },
   "dependencies": {
     "cheerio": "^1.2.0",

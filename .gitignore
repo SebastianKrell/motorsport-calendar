@@ -6,3 +6,5 @@ CLAUDE.md
 .claude/
 .github/
 *.tsbuildinfo
+collect-report.json
+health.md
