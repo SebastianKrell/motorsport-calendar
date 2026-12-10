@@ -24,7 +24,15 @@ describe('resolveBroadcasters', () => {
     expect(result).toEqual({
       broadcasters: [{ name: 'Eurosport 1', type: 'free-tv' }],
       verifiedAt: '2026-08-20',
+      unverified: false,
     });
+  });
+
+  it('reicht unverified: true aus der YAML durch', () => {
+    const unverifiedConfig = {
+      gt_open: { default: { broadcasters: [{ name: 'YouTube', type: 'free-stream' }], verifiedAt: '2026-08-22', unverified: true } },
+    };
+    expect(resolveBroadcasters(unverifiedConfig, { series: 'gt_open', eventName: 'Spa' }).unverified).toBe(true);
   });
 
   it('verwendet andernfalls die Serien-Vorgabe', () => {
@@ -37,6 +45,7 @@ describe('resolveBroadcasters', () => {
     expect(resolveBroadcasters(config, { series: 'super_gt', eventName: 'Fuji' })).toEqual({
       broadcasters: [],
       verifiedAt: null,
+      unverified: false,
     });
   });
 });

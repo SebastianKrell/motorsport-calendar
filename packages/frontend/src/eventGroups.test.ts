@@ -1,6 +1,6 @@
 import { DateTime } from 'luxon';
 import { describe, expect, it } from 'vitest';
-import { findNextEventGroup, groupSessionsByEvent, isGroupLive, isGroupPast } from './eventGroups';
+import { findNextEventGroup, findSeasonOpeners, groupSessionsByEvent, isGroupLive, isGroupPast } from './eventGroups';
 import type { Session } from './types';
 
 const makeSession = (overrides: Partial<Session>): Session => ({
@@ -91,5 +91,21 @@ describe('isGroupLive / isGroupPast', () => {
       makeSession({ sessionType: 'race', startUtc: '2026-09-11T13:00:00.000Z' }),
     ]);
     expect(isGroupPast(groups[0], now)).toBe(true);
+  });
+});
+
+describe('findSeasonOpeners', () => {
+  it('returns the first upcoming event per series, sorted by date', () => {
+    const now = DateTime.fromISO('2026-12-10T12:00:00Z');
+    const groups = findSeasonOpeners(
+      [
+        makeSession({ series: 'f1', eventName: 'Bahrain Grand Prix', startUtc: '2027-03-14T15:00:00.000Z' }),
+        makeSession({ series: 'f1', eventName: 'Saudi Grand Prix', startUtc: '2027-03-21T17:00:00.000Z' }),
+        makeSession({ series: 'imsa', eventName: 'Rolex 24', startUtc: '2027-01-23T18:40:00.000Z' }),
+        makeSession({ series: 'wec', eventName: 'Past Race', startUtc: '2026-11-07T11:00:00.000Z' }),
+      ],
+      now,
+    );
+    expect(groups.map((g) => g.eventName)).toEqual(['Rolex 24', 'Bahrain Grand Prix']);
   });
 });

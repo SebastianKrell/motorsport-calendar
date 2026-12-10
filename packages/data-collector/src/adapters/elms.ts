@@ -1,12 +1,13 @@
+import { collectSeasons, fetchSeasonText } from '../season.js';
 import type { Adapter, Session, SessionType } from '../types.js';
 
 const USER_AGENT = 'motorsport-calendar (https://github.com/SebastianKrell/motorsport-calendar)';
 // Season-Übersichtsseite listet auch schon Termine der Folgesaison -- wir
-// filtern per Slug-Endung "-2026" (s. fetchSeasonRaceUrls). europeanlemans
+// filtern per Slug-Endung "-<Jahr>" (s. fetchSeasonRaceUrls). europeanlemans
 // series.com läuft, wie fiawec.com, auf der ACO-Plattform mit identischer
 // schema.org-JSON-LD-Struktur.
-const SEASON_URL = 'https://www.europeanlemansseries.com/en/season/2026';
-const RACE_URL_REGEX = /href="(\/en\/race\/[a-z0-9-]+-2026)"/g;
+const seasonUrl = (year: number) => `https://www.europeanlemansseries.com/en/season/${year}`;
+const raceUrlRegex = (year: number) => new RegExp(`href="(/en/race/[a-z0-9-]+-${year})"`, 'g');
 
 async function fetchHtml(url: string): Promise<string> {
   const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
@@ -16,10 +17,10 @@ async function fetchHtml(url: string): Promise<string> {
 
 // "Official Tests Barcelona" ist ein Testtag ohne Meisterschaftspunkte und
 // hat keinen eigenen Sender-Fokus -- bewusst ausgelassen.
-async function fetchSeasonRaceUrls(): Promise<string[]> {
-  const html = await fetchHtml(SEASON_URL);
+async function fetchSeasonRaceUrls(year: number): Promise<string[]> {
+  const html = await fetchSeasonText(seasonUrl(year), year, USER_AGENT);
   const urls = new Set<string>();
-  for (const match of html.matchAll(RACE_URL_REGEX)) {
+  for (const match of html.matchAll(raceUrlRegex(year))) {
     if (match[1].includes('test')) continue;
     urls.add(`https://www.europeanlemansseries.com${match[1]}`);
   }
@@ -94,7 +95,7 @@ function raceDurationHours(eventTitle: string): number | null {
 export const elmsAdapter: Adapter = {
   series: 'elms',
   async fetchSessions(): Promise<Session[]> {
-    const raceUrls = await fetchSeasonRaceUrls();
+    const raceUrls = await collectSeasons('elms', fetchSeasonRaceUrls);
     const sessions: Session[] = [];
 
     for (const url of raceUrls) {

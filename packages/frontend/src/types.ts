@@ -48,6 +48,8 @@ export interface Session {
   confidence: 'exact' | 'date-only';
   broadcasters: Broadcaster[];
   broadcastersVerifiedAt: string | null;
+  /** Ältere sessions.json-Stände haben das Feld noch nicht. */
+  broadcastersUnverified?: boolean;
 }
 
 export interface SessionsFile {

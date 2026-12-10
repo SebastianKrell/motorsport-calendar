@@ -5,7 +5,7 @@ import { elmsAdapter } from './elms.js';
 import { formelEAdapter } from './formel-e.js';
 import { formula1Adapter } from './formula-1.js';
 import { gtOpenAdapter } from './gt_open.js';
-import { createCombinedGtwcAdapter, createGtwcAdapter } from './gtwc.js';
+import { createCombinedGtwcAdapter } from './gtwc.js';
 import { createIcsAdapter } from './ics.js';
 import { imsaAdapter } from './imsa.js';
 import { leMansCupAdapter } from './le-mans-cup.js';
@@ -28,7 +28,9 @@ const ICS_SERIES: [SeriesId, string][] = [
 ];
 
 // Die vier GTWC-Regionalseiten, IGTC und British GT laufen auf demselben SRO-CMS und liefern
-// echte Session-Zeiten über gtwc.ts (s. dort) statt nur Renntage.
+// echte Session-Zeiten über gtwc.ts (s. dort) statt nur Renntage. Die Kalenderseiten
+// zeigen die Folgesaison oft Monate vor der ersten Timetable -- dann mit Renntag ohne
+// Uhrzeit (dateOnlyFallback), statt die Serie bis zur Timetable ganz zu verlieren.
 const GTWC_SITES: [SeriesId, string][] = [
   ['british_gt', 'https://www.britishgt.com'],
   ['igtc', 'https://www.intercontinentalgtchallenge.com'],
@@ -78,6 +80,6 @@ export const adapters: Adapter[] = [
       dateOnlyFallback: true,
     },
   ]),
-  ...GTWC_SITES.map(([series, baseUrl]) => createGtwcAdapter(series, baseUrl)),
+  ...GTWC_SITES.map(([series, baseUrl]) => createCombinedGtwcAdapter(series, [{ baseUrl, dateOnlyFallback: true }])),
   ...ICS_SERIES.map(([series, calendarId]) => createIcsAdapter(series, calendarId)),
 ];

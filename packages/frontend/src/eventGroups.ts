@@ -56,3 +56,16 @@ export function isGroupLive(group: EventGroup, now: DateTime): boolean {
 export function isGroupPast(group: EventGroup, now: DateTime): boolean {
   return group.sessions.every((session) => isPast(session, now));
 }
+
+// Winterpause: pro Serie die erste noch ausstehende Veranstaltung, nach
+// Datum sortiert -- "wann geht's wieder los?" statt einer leeren Liste.
+export function findSeasonOpeners(sessions: Session[], now: DateTime, limit = 8): EventGroup[] {
+  const firstBySeries = new Map<SeriesId, EventGroup>();
+  const upcomingGroups = groupSessionsByEvent(sessions.filter((session) => !isPast(session, now))).sort((a, b) =>
+    a.sessions[0].startUtc.localeCompare(b.sessions[0].startUtc),
+  );
+  for (const group of upcomingGroups) {
+    if (!firstBySeries.has(group.series)) firstBySeries.set(group.series, group);
+  }
+  return [...firstBySeries.values()].slice(0, limit);
+}

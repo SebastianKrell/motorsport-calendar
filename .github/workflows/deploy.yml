@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -37,6 +38,13 @@ jobs:
 
       - run: npm run collect
 
+      # Übersicht pro Quelle in der Job-Zusammenfassung; has_problems steuert
+      # unten das Sammel-Issue. Ein Ausfall soll den Deploy der übrigen Serien
+      # nicht blockieren, deshalb Issue statt fehlschlagendem Job.
+      - name: Check data health
+        id: health
+        run: npm run health -w data-collector
+
       # Nur bei Cron/manuellem Trigger zurückcommitten. Bei normalen Pushes
       # würde ein Bot-Commit den Remote-Branch weiterlaufen lassen und bei
       # jedem lokalen `npm run collect` + push zu Merge-Konflikten in
@@ -49,6 +57,28 @@ jobs:
           git add packages/frontend/public/data/sessions.json
           git diff --cached --quiet || git commit -m "chore: update session data"
           git push
+
+      # Nur bei Cron/manuellem Lauf: ein offenes Issue "Datenabruf gestört"
+      # anlegen bzw. aktualisieren, solange eine Quelle ausfällt, und es
+      # automatisch schließen, sobald wieder alle liefern.
+      - name: Open, update or close data health issue
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAS_PROBLEMS: ${{ steps.health.outputs.has_problems }}
+        run: |
+          TITLE="Datenabruf gestört: Quelle liefert keine Daten"
+          NUMBER=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number,title \
+            --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n1)
+          if [ "$HAS_PROBLEMS" = "true" ]; then
+            if [ -n "$NUMBER" ]; then
+              gh issue edit "$NUMBER" --body-file health.md
+            else
+              gh issue create --title "$TITLE" --body-file health.md
+            fi
+          elif [ -n "$NUMBER" ]; then
+            gh issue close "$NUMBER" --comment "Alle Quellen liefern wieder Daten (Lauf ${{ github.run_id }})."
+          fi
 
       - run: npm run build
 

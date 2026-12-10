@@ -1,5 +1,6 @@
 import { DateTime } from 'luxon';
 import { useState } from 'react';
+import { isBroadcasterInfoUncertain } from '../broadcasterInfo';
 import { getCircuitFlag } from '../circuitFlags';
 import { SERIES_COLORS } from '../colors';
 import type { EventGroup } from '../eventGroups';
@@ -7,16 +8,10 @@ import { isGroupLive, isGroupPast } from '../eventGroups';
 import { displayStart, formatWhen } from '../formatSessionTime';
 import { broadcasterLabel, localeFor, SERIES_LABELS, SESSION_TYPE_LABELS, UI_TEXT, type Language } from '../i18n';
 import { buildIcsCalendar, triggerIcsDownload } from '../ics';
+import { describeSession, sessionSummary } from '../icsFeeds';
 import { findNextSession } from '../nextSession';
 import { isLive, isPast, isToday } from '../sessionStatus';
 import { SESSION_TYPE_ICONS } from '../sessionTypeIcons';
-
-const VERIFIED_STALE_AFTER_DAYS = 60;
-
-function isStale(verifiedAt: string | null): boolean {
-  if (!verifiedAt) return true;
-  return DateTime.now().diff(DateTime.fromISO(verifiedAt), 'days').days > VERIFIED_STALE_AFTER_DAYS;
-}
 
 function formatDateRange(group: EventGroup, timeZone: string, language: Language): string {
   const first = displayStart(group.sessions[0], timeZone).setLocale(localeFor(language));
@@ -51,11 +46,9 @@ export function EventGroupCard({
 
   function handleDownload(event: React.MouseEvent) {
     event.stopPropagation();
-    const seriesLabel = SERIES_LABELS[language][group.series];
-    const ics = buildIcsCalendar(
-      group.sessions,
-      (session) => `${seriesLabel} – ${group.eventName} (${SESSION_TYPE_LABELS[language][session.sessionType]})`,
-    );
+    const ics = buildIcsCalendar(group.sessions, (session) => sessionSummary(session, language), {
+      describe: (session) => describeSession(session, language),
+    });
     triggerIcsDownload(`${group.series}-${group.eventName}`.replace(/\s+/g, '-').toLowerCase() + '.ics', ics);
   }
 
@@ -141,7 +134,7 @@ export function EventGroupCard({
                     </span>
                   ),
                 )}
-                {session.broadcasters.length > 0 && isStale(session.broadcastersVerifiedAt) && (
+                {session.broadcasters.length > 0 && isBroadcasterInfoUncertain(session, now) && (
                   <span className="calendar-chip calendar-chip-stale">{text.unverified}</span>
                 )}
               </div>

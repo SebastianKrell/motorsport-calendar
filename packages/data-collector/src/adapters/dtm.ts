@@ -1,9 +1,9 @@
 import * as cheerio from 'cheerio';
 import { DateTime } from 'luxon';
+import { collectSeasons, fetchSeasonText } from '../season.js';
 import type { Adapter, Session, SessionType } from '../types.js';
 
 const USER_AGENT = 'motorsport-calendar (https://github.com/SebastianKrell/motorsport-calendar)';
-const SEASON_YEAR = 2026;
 // DTM, ADAC GT Masters und der Porsche Sixt Carrera Cup Deutschland fahren
 // ausschließlich in Mitteleuropa (DE/AT/NL/BE/IT) -- alle auf derselben
 // CET/CEST-Zeitzone mit gemeinsamem DST-Wechsel, eine einzige IANA-Zone
@@ -11,12 +11,6 @@ const SEASON_YEAR = 2026;
 const TIMEZONE = 'Europe/Berlin';
 // Luxon-Wochentag (1=Montag...7=Sonntag) -> deutsches Kürzel wie auf der Seite.
 const WEEKDAY_ABBR: Record<number, string> = { 1: 'Mo', 2: 'Di', 3: 'Mi', 4: 'Do', 5: 'Fr', 6: 'Sa', 7: 'So' };
-
-async function fetchHtml(url: string): Promise<string> {
-  const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} bei ${url}`);
-  return res.text();
-}
 
 interface RawSessionRow {
   day: string;
@@ -128,9 +122,16 @@ interface AdapterConfig {
 // gemeinsamen Wochenenden auf demselben Circuit wie DTM, sind aber andere
 // Rennen -- dedup.ts braucht exakt gleiche Eventnamen, um zwei Sessions als
 // Duplikat zu werten, ein Zusatz verhindert also eine fälschliche Dopplung.
-async function fetchSessionsFor(config: AdapterConfig): Promise<Session[]> {
-  const url = `https://www.motorsport-magazin.com/${config.urlSlug}/rennkalender-${SEASON_YEAR}.html`;
-  const html = await fetchHtml(url);
+// Laufendes + nächstes Jahr (s. season.ts). motorsport-magazin.com leitet ein
+// noch unbekanntes Jahr auf die aktuelle Saison um -- fetchSeasonText erkennt
+// das und wertet es als "noch nicht veröffentlicht" statt als Duplikat.
+function fetchSessionsFor(config: AdapterConfig): Promise<Session[]> {
+  return collectSeasons(config.seriesLabel, (year) => fetchSeasonSessions(config, year));
+}
+
+async function fetchSeasonSessions(config: AdapterConfig, year: number): Promise<Session[]> {
+  const url = `https://www.motorsport-magazin.com/${config.urlSlug}/rennkalender-${year}.html`;
+  const html = await fetchSeasonText(url, year, USER_AGENT);
   const rawEvents = parseCalendar(html);
   const sessions: Session[] = [];
 

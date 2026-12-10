@@ -2,16 +2,20 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { formula1Adapter } from './formula-1.js';
 
 afterEach(() => {
+  vi.useRealTimers();
   vi.unstubAllGlobals();
   vi.restoreAllMocks();
 });
 
 describe('Formula 1 adapter', () => {
   it('maps all supported F1 session types from the structured feed', async () => {
+    // Saisonjahre sind 2026 + 2027; 2027 ist (im Test) noch nicht veröffentlicht.
+    vi.useFakeTimers({ toFake: ['Date'] });
+    vi.setSystemTime(new Date('2026-06-01T00:00:00Z'));
     vi.stubGlobal(
       'fetch',
-      vi.fn(async () =>
-        new Response(
+      vi.fn(async (input: string | URL | Request) =>
+        !String(input).endsWith('/2026.json') ? new Response('', { status: 404 }) : new Response(
           JSON.stringify({
             races: [
               {

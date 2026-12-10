@@ -1,11 +1,13 @@
 import * as cheerio from 'cheerio';
 import { DateTime } from 'luxon';
+import { collectSeasons, fetchSeasonText } from '../season.js';
 import type { Adapter, Session, SessionType } from '../types.js';
 
 const USER_AGENT = 'motorsport-calendar (https://github.com/SebastianKrell/motorsport-calendar)';
 // vln.de leitet inzwischen hierher weiter (Stand 2026-08-22, s. CLAUDE.md).
-const CALENDAR_URL =
-  'https://www.nuerburgring-langstrecken-serie.de/language/de/termine-adac-ravenol-nuerburgring-langstrecken-serie-2026/';
+// Pro Saison eine eigene Terminseite; laufendes + nächstes Jahr (s. season.ts).
+const calendarUrl = (year: number) =>
+  `https://www.nuerburgring-langstrecken-serie.de/language/de/termine-adac-ravenol-nuerburgring-langstrecken-serie-${year}/`;
 const CIRCUIT = 'Nürburgring';
 
 interface CalendarRow {
@@ -43,8 +45,8 @@ function localTimeToUtcIso(dateDe: string, time: string): string {
 
 // Liest die Kalendertabelle auf der Terminübersichtsseite aus (ein <tr> pro
 // Rennen, Spalte 1 Datum, Spalte 2 Link zur Event-Detailseite mit Zeitplan).
-async function fetchCalendarRows(): Promise<CalendarRow[]> {
-  const html = await fetchHtml(CALENDAR_URL);
+async function fetchCalendarRows(year: number): Promise<CalendarRow[]> {
+  const html = await fetchSeasonText(calendarUrl(year), year, USER_AGENT);
   const $ = cheerio.load(html);
   const rows: CalendarRow[] = [];
 
@@ -114,7 +116,7 @@ function extractSchedule($: cheerio.CheerioAPI): ScheduleEntry[] {
 export const nlsAdapter: Adapter = {
   series: 'nls',
   async fetchSessions(): Promise<Session[]> {
-    const rows = await fetchCalendarRows();
+    const rows = await collectSeasons('nls', fetchCalendarRows);
     const sessions: Session[] = [];
 
     for (const row of rows) {

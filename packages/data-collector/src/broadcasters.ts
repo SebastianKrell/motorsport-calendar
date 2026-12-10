@@ -27,10 +27,10 @@ export async function loadBroadcasterConfig(path: string): Promise<BroadcasterCo
 export function resolveBroadcasters(
   config: BroadcasterConfig,
   session: Pick<Session, 'series' | 'eventName'>,
-): { broadcasters: Broadcaster[]; verifiedAt: string | null } {
+): { broadcasters: Broadcaster[]; verifiedAt: string | null; unverified: boolean } {
   const seriesConfig = config[session.series];
   if (!seriesConfig) {
-    return { broadcasters: [], verifiedAt: null };
+    return { broadcasters: [], verifiedAt: null, unverified: false };
   }
 
   const exception = seriesConfig.events?.find((event) =>
@@ -38,5 +38,7 @@ export function resolveBroadcasters(
   );
   const entry = exception ?? seriesConfig.default;
 
-  return { broadcasters: entry.broadcasters, verifiedAt: entry.verifiedAt };
+  // unverified: true (s. broadcasters.yaml) = Zuordnung ist ausdrücklich
+  // unbestätigt -- das Frontend zeigt dann unabhängig vom Datum "ohne Gewähr".
+  return { broadcasters: entry.broadcasters, verifiedAt: entry.verifiedAt, unverified: entry.unverified === true };
 }

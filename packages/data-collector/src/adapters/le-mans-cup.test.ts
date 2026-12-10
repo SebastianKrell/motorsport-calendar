@@ -25,7 +25,7 @@ describe('Le-Mans-Cup-Adapter', () => {
       '<a href="/en/race/portimao-round-2026">',
     ].join('');
 
-    expect(extractRaceUrls(html)).toEqual([
+    expect(extractRaceUrls(html, 2026)).toEqual([
       'https://www.lemanscup.com/en/race/silverstone-round-2026',
       'https://www.lemanscup.com/en/race/portimao-round-2026',
     ]);

@@ -1,12 +1,14 @@
 import ical from 'node-ical';
 import type { ParameterValue } from 'node-ical';
+import { collectSeasons, fetchSeasonText } from '../season.js';
 import type { Adapter, Session, SessionType } from '../types.js';
 
 const USER_AGENT = 'motorsport-calendar (https://github.com/SebastianKrell/motorsport-calendar)';
 // Season-Übersichtsseite listet auch schon Termine der Folgesaison -- wir
-// filtern per Slug-Endung "-2026" (s. fetchSeasonRaceUrls).
-const SEASON_URL = 'https://www.fiawec.com/en/season/2026';
-const RACE_URL_REGEX = /href="(\/en\/race\/[a-z0-9-]+-2026)"/g;
+// filtern per Slug-Endung "-<Jahr>" (s. fetchSeasonRaceUrls). Abgefragt
+// werden laufendes und nächstes Jahr (s. season.ts).
+const seasonUrl = (year: number) => `https://www.fiawec.com/en/season/${year}`;
+const raceUrlRegex = (year: number) => new RegExp(`href="(/en/race/[a-z0-9-]+-${year})"`, 'g');
 
 async function fetchHtml(url: string): Promise<string> {
   const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
@@ -14,13 +16,21 @@ async function fetchHtml(url: string): Promise<string> {
   return res.text();
 }
 
+// Wie fetchHtml, liefert bei HTTP 404 aber null statt eines Fehlers.
+async function fetchOptionalHtml(url: string): Promise<string | null> {
+  const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`HTTP ${res.status} bei ${url}`);
+  return res.text();
+}
+
 // Der "Official Prologue" ist ein Testtag ohne Meisterschaftspunkte (s.
 // CLAUDE.md: "alle 8 Saisonrennen") und hat keinen eigenen Sender-Fokus --
 // bewusst ausgelassen.
-async function fetchSeasonRaceUrls(): Promise<string[]> {
-  const html = await fetchHtml(SEASON_URL);
+async function fetchSeasonRaceUrls(year: number): Promise<string[]> {
+  const html = await fetchSeasonText(seasonUrl(year), year, USER_AGENT);
   const urls = new Set<string>();
-  for (const match of html.matchAll(RACE_URL_REGEX)) {
+  for (const match of html.matchAll(raceUrlRegex(year))) {
     if (match[1].includes('prologue')) continue;
     urls.add(`https://www.fiawec.com${match[1]}`);
   }
@@ -31,6 +41,7 @@ interface RawSportsEvent {
   '@type': string;
   name: string;
   location?: { name?: string };
+  subEvent?: { name: string; startDate: string }[];
 }
 
 // Das JSON-LD liefert zuverlässige Event-Metadaten, seine Session-Zeiten sind
@@ -84,10 +95,37 @@ function classSuffix(label: string): string {
   return withoutPrefix === label ? '' : ` (${withoutPrefix})`;
 }
 
+// Für die Folgesaison stehen die Event-Seiten oft schon online, der
+// ICS-Export aber noch nicht (HTTP 404). Die JSON-LD-Zeiten sind dann
+// Platzhalter bzw. mit falschem Offset versehen (s.o.) -- verlässlich ist nur
+// der Kalendertag des Rennens. Deshalb nur das Rennen als 'date-only', statt
+// das Event ganz wegzulassen oder eine Uhrzeit zu erfinden.
+export function dateOnlyRaces(event: RawSportsEvent, circuit: string): Session[] {
+  return (event.subEvent ?? [])
+    .filter((subEvent) => /^Race\b/i.test(subEvent.name))
+    .flatMap((subEvent) => {
+      const date = subEvent.startDate.match(/^\d{4}-\d{2}-\d{2}/)?.[0];
+      if (!date) return [];
+      return [
+        {
+          series: 'wec' as const,
+          eventName: subEvent.name.replace(/^Race\s*-\s*/i, '').trim(),
+          circuit,
+          round: null,
+          sessionType: 'race' as const,
+          startUtc: `${date}T00:00:00.000Z`,
+          endUtc: null,
+          source: 'scrape' as const,
+          confidence: 'date-only' as const,
+        },
+      ];
+    });
+}
+
 export const wecAdapter: Adapter = {
   series: 'wec',
   async fetchSessions(): Promise<Session[]> {
-    const raceUrls = await fetchSeasonRaceUrls();
+    const raceUrls = await collectSeasons('wec', fetchSeasonRaceUrls);
     const sessions: Session[] = [];
 
     for (const url of raceUrls) {
@@ -98,14 +136,17 @@ export const wecAdapter: Adapter = {
           console.warn(`[wec] keine JSON-LD-Eventdaten auf ${url} gefunden, überspringe`);
           continue;
         }
+        const circuit = event.location?.name ?? '';
         const calendarUrl = extractCalendarUrl(html);
-        if (!calendarUrl) {
-          console.warn(`[wec] kein offizieller Kalenderexport auf ${url} gefunden, überspringe`);
+        const calendarIcs = calendarUrl ? await fetchOptionalHtml(calendarUrl) : null;
+        if (!calendarIcs) {
+          const fallback = dateOnlyRaces(event, circuit);
+          console.warn(`[wec] noch kein Zeitplan-Export für ${url}, nutze ${fallback.length} Renntag(e) ohne Uhrzeit`);
+          sessions.push(...fallback);
           continue;
         }
 
-        const circuit = event.location?.name ?? '';
-        const calendar = ical.sync.parseICS(await fetchHtml(calendarUrl));
+        const calendar = ical.sync.parseICS(calendarIcs);
 
         for (const component of Object.values(calendar)) {
           if (!component || component.type !== 'VEVENT') continue;
