@@ -5,9 +5,9 @@ import { loadBroadcasterConfig, resolveBroadcasters } from './broadcasters.js';
 import { deduplicateCrossSeries } from './dedup.js';
 import type { AdapterReport, CollectReport } from './health.js';
 import { BROADCASTERS_PATH, OUTPUT_PATH, REPORT_PATH } from './paths.js';
+import { isUpcoming } from './upcoming.js';
 import type { Session, SessionWithBroadcasters } from './types.js';
 
-const GRACE_PERIOD_MS = 24 * 60 * 60 * 1000;
 
 interface OutputFile {
   generatedAt: string;
@@ -52,13 +52,9 @@ async function main() {
 
   // Zentral statt pro Adapter gefiltert, damit alle Quellen (echte API wie
   // Formel E, ICS-Feeds, künftig Scraper) einheitlich behandelt werden.
-  // 24h Kulanz nach Sessionbeginn, da uns bei ICS-Einträgen kein endUtc
-  // vorliegt und Rennen über Mitternacht laufen können (Le Mans, N24, ...).
-  const cutoff = Date.now() - GRACE_PERIOD_MS;
-  const upcoming = allSessions.filter((session) => {
-    const reference = session.endUtc ?? session.startUtc;
-    return new Date(reference).getTime() >= cutoff;
-  });
+  // 24h Kulanz nach Sessionbeginn (s. upcoming.ts).
+  const now = new Date();
+  const upcoming = allSessions.filter((session) => isUpcoming(session, now));
 
   // IGTC <-> GTWC <-> NLS: dieselbe Veranstaltung kann in mehreren
   // Meisterschaftskalendern auftauchen (s. CLAUDE.md, Konventionen).

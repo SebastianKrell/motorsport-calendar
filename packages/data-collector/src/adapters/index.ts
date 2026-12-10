@@ -6,6 +6,7 @@ import { formelEAdapter } from './formel-e.js';
 import { formula1Adapter } from './formula-1.js';
 import { gtOpenAdapter } from './gt_open.js';
 import { createCombinedGtwcAdapter } from './gtwc.js';
+import { withFallback } from './fallback.js';
 import { createIcsAdapter } from './ics.js';
 import { imsaAdapter } from './imsa.js';
 import { leMansCupAdapter } from './le-mans-cup.js';
@@ -42,11 +43,13 @@ const GTWC_SITES: [SeriesId, string][] = [
 
 export const adapters: Adapter[] = [
   formula1Adapter,
-  formelEAdapter,
+  // Ersatz bis zur nächsten Saison in der Hauptquelle (s. fallback.ts);
+  // Kalender-IDs aus CLAUDE.md ("Formel E (Fallback)", "NLS (Nürburgring)").
+  withFallback(formelEAdapter, createIcsAdapter('fe', 'vno0ntshopq0nmob26db2pcen8')),
   creventic24hAdapter,
   adac1000KmNuerburgringAdapter,
   goodwoodFestivalOfSpeedAdapter,
-  nlsAdapter,
+  withFallback(nlsAdapter, createIcsAdapter('nls', 'f7ubn1ltpc4p7amil7kefgj754')),
   wecAdapter,
   imsaAdapter,
   elmsAdapter,

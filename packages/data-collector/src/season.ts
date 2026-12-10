@@ -64,7 +64,9 @@ export async function collectSeasons<T>(
   }
 
   if (publishedCount === 0) {
-    throw new Error(`keine der Saisons ${years.join('/')} veröffentlicht`);
+    // Eigener Fehlertyp, damit adapters/fallback.ts auf eine Ersatzquelle
+    // ausweichen kann; ohne Ersatz behandelt index.ts ihn wie jeden Fehler.
+    throw new SeasonNotPublishedError(`keine der Saisons ${years.join('/')} veröffentlicht`);
   }
   return results;
 }
