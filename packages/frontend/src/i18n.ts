@@ -123,6 +123,13 @@ export const UI_TEXT = {
     next7Days: 'Nächste 7 Tage',
     noUpcoming: 'Keine Termine in den nächsten 7 Tagen.',
     agendaEmpty: 'Keine Termine für die gewählten Filter.',
+    subscribeCalendar: 'Abonnieren',
+    subscribeIntro:
+      'Kalender abonnieren: Termine aktualisieren sich automatisch in deiner Kalender-App, inkl. Sender. Für Google Kalender den Link kopieren und unter „Per URL hinzufügen“ einfügen.',
+    subscribe: 'Abonnieren',
+    copyLink: 'Link kopieren',
+    copied: 'Kopiert ✓',
+    allSeries: 'Alle Serien',
   },
   en: {
     title: 'MOTORSPORT CALENDAR',
@@ -165,6 +172,13 @@ export const UI_TEXT = {
     next7Days: 'Next 7 days',
     noUpcoming: 'No events in the next 7 days.',
     agendaEmpty: 'No events for the selected filters.',
+    subscribeCalendar: 'Subscribe',
+    subscribeIntro:
+      'Subscribe to a calendar: events update automatically in your calendar app, including broadcasters. For Google Calendar, copy the link and use “From URL”.',
+    subscribe: 'Subscribe',
+    copyLink: 'Copy link',
+    copied: 'Copied ✓',
+    allSeries: 'All series',
   },
 } satisfies Record<Language, Record<string, string>>;
 

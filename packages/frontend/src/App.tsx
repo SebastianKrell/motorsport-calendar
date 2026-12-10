@@ -5,6 +5,7 @@ import { MonthCalendar } from './components/MonthCalendar';
 import { MultiSelectDropdown } from './components/MultiSelectDropdown';
 import { SiteHeader } from './components/SiteHeader';
 import { SourceAttribution } from './components/SourceAttribution';
+import { SubscribeMenu } from './components/SubscribeMenu';
 import { UpcomingRail } from './components/UpcomingRail';
 import { WeekendSpotlight } from './components/WeekendSpotlight';
 import { loadFavoriteSeries, saveFavoriteSeries } from './favorites';
@@ -211,6 +212,7 @@ export function App() {
               ★ {text.favoritesOnly}
             </button>
           )}
+          <SubscribeMenu series={availableSeries} favorites={favoriteSeries} language={language} />
           <div className="theme-toggle view-mode-toggle" aria-label={text.viewMode}>
             <button type="button" className={viewMode === 'calendar' ? 'is-active' : ''} onClick={() => setViewMode('calendar')}>
               {text.viewCalendar}

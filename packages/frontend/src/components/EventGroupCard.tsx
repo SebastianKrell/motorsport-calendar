@@ -7,6 +7,7 @@ import { isGroupLive, isGroupPast } from '../eventGroups';
 import { displayStart, formatWhen } from '../formatSessionTime';
 import { broadcasterLabel, localeFor, SERIES_LABELS, SESSION_TYPE_LABELS, UI_TEXT, type Language } from '../i18n';
 import { buildIcsCalendar, triggerIcsDownload } from '../ics';
+import { describeSession, sessionSummary } from '../icsFeeds';
 import { findNextSession } from '../nextSession';
 import { isLive, isPast, isToday } from '../sessionStatus';
 import { SESSION_TYPE_ICONS } from '../sessionTypeIcons';
@@ -51,11 +52,9 @@ export function EventGroupCard({
 
   function handleDownload(event: React.MouseEvent) {
     event.stopPropagation();
-    const seriesLabel = SERIES_LABELS[language][group.series];
-    const ics = buildIcsCalendar(
-      group.sessions,
-      (session) => `${seriesLabel} – ${group.eventName} (${SESSION_TYPE_LABELS[language][session.sessionType]})`,
-    );
+    const ics = buildIcsCalendar(group.sessions, (session) => sessionSummary(session, language), {
+      describe: (session) => describeSession(session, language),
+    });
     triggerIcsDownload(`${group.series}-${group.eventName}`.replace(/\s+/g, '-').toLowerCase() + '.ics', ics);
   }
 
