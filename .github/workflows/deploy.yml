@@ -67,7 +67,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           HAS_PROBLEMS: ${{ steps.health.outputs.has_problems }}
         run: |
-          TITLE="Datenabruf gestört: Quelle liefert keine Daten"
+          TITLE="Datenabruf gestört: Quelle ausgefallen oder auffällig"
           NUMBER=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number,title \
             --jq ".[] | select(.title == \"$TITLE\") | .number" | head -n1)
           if [ "$HAS_PROBLEMS" = "true" ]; then

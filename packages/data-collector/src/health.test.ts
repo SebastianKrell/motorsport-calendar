@@ -27,4 +27,28 @@ describe('summarizeHealth', () => {
     expect(result.hasProblems).toBe(true);
     expect(result.markdown).toContain('gar keine Sessions');
   });
+
+  it('meldet einen deutlichen Einbruch gegenüber dem Vortag', () => {
+    const result = report([
+      { series: 'dtm', status: 'ok', fetched: 101, upcoming: 10, upcomingExact: 10, previousUpcoming: 50, previousUpcomingExact: 50 },
+    ]);
+    expect(result.hasProblems).toBe(true);
+    expect(result.markdown).toContain('`dtm`: 50 → 10');
+  });
+
+  it('ignoriert kleine Rückgänge bei wenigen Terminen', () => {
+    const result = report([
+      { series: 'igtc', status: 'ok', fetched: 5, upcoming: 1, upcomingExact: 0, previousUpcoming: 3, previousUpcomingExact: 0 },
+    ]);
+    expect(result.hasProblems).toBe(false);
+  });
+
+  it('meldet, wenn eine Serie plötzlich nur noch Termine ohne Uhrzeit hat', () => {
+    const result = report([
+      { series: 'nls', status: 'ok', fetched: 16, upcoming: 8, upcomingExact: 0, previousUpcoming: 8, previousUpcomingExact: 16 },
+    ]);
+    expect(result.hasProblems).toBe(true);
+    expect(result.markdown).toContain('Uhrzeiten verschwunden');
+  });
 });
+
