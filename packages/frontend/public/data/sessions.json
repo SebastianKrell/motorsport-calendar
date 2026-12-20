@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:31:35.710Z",
+  "generatedAt": "2026-12-20T10:44:12.751Z",
   "sessions": [
     {
       "series": "goodwood_festival_of_speed",
@@ -435,6 +435,20 @@
     },
     {
       "series": "asian_le_mans",
+      "eventName": "4 Hours of Jerez",
+      "circuit": "Circuito de Jerez",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-01-16T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [],
+      "broadcastersVerifiedAt": null,
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "asian_le_mans",
       "eventName": "4 Hours of Portimão",
       "circuit": "Autódromo Internacional do Algarve",
       "round": null,
@@ -468,20 +482,6 @@
       "round": null,
       "sessionType": "race",
       "startUtc": "2027-02-20T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [],
-      "broadcastersVerifiedAt": null,
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "asian_le_mans",
-      "eventName": "4 Hours of Jerez",
-      "circuit": "Circuito de Jerez",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-01-16T00:00:00.000Z",
       "endUtc": null,
       "source": "ics",
       "confidence": "date-only",
@@ -4371,11 +4371,271 @@
     },
     {
       "series": "fe",
-      "eventName": "Austin ePrix",
-      "circuit": "Circuit of The Americas",
+      "eventName": "Shanghai ePrix",
+      "circuit": "Shanghai Audi International Circuit",
       "round": null,
       "sessionType": "race",
-      "startUtc": "2027-02-06T00:00:00.000Z",
+      "startUtc": "2027-07-11T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Tokyo ePrix",
+      "circuit": "Tokyo Big Sight",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-07-24T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Shanghai ePrix",
+      "circuit": "Shanghai Audi International Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-07-10T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Monaco ePrix",
+      "circuit": "Monaco Grand Prix",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-01T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Jeddah ePrix",
+      "circuit": "Jeddah Corniche Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-04-16T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "London ePrix",
+      "circuit": "Brands Hatch Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-29T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Miami ePrix",
+      "circuit": "Miami International Autodrome",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-02-20T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Dutch ePrix",
+      "circuit": "MASCOT Circuit Zandvoort",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-06-19T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "London ePrix",
+      "circuit": "Brands Hatch Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-30T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Monaco ePrix",
+      "circuit": "Monaco Grand Prix",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-02T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Jeddah ePrix",
+      "circuit": "Jeddah Corniche Circuit",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-04-17T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Sanya ePrix",
+      "circuit": "Haitang Bay",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-04-03T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Madrid ePrix",
+      "circuit": "Circuito del Jarama",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-06-26T00:00:00.000Z",
+      "endUtc": null,
+      "source": "ics",
+      "confidence": "date-only",
+      "broadcasters": [
+        {
+          "name": "Disney+",
+          "type": "streaming",
+          "url": "https://www.disneyplus.com"
+        }
+      ],
+      "broadcastersVerifiedAt": "2026-12-10",
+      "broadcastersUnverified": false
+    },
+    {
+      "series": "fe",
+      "eventName": "Berlin ePrix",
+      "circuit": "Tempelhof Airport",
+      "round": null,
+      "sessionType": "race",
+      "startUtc": "2027-05-09T00:00:00.000Z",
       "endUtc": null,
       "source": "ics",
       "confidence": "date-only",
@@ -4451,71 +4711,11 @@
     },
     {
       "series": "fe",
-      "eventName": "Jeddah ePrix",
-      "circuit": "Jeddah Corniche Circuit",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-04-16T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
       "eventName": "Dutch ePrix",
       "circuit": "MASCOT Circuit Zandvoort",
       "round": null,
       "sessionType": "race",
-      "startUtc": "2027-06-19T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Madrid ePrix",
-      "circuit": "Circuito del Jarama",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-06-27T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Monaco ePrix",
-      "circuit": "Monaco Grand Prix",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-05-01T00:00:00.000Z",
+      "startUtc": "2027-06-20T00:00:00.000Z",
       "endUtc": null,
       "source": "ics",
       "confidence": "date-only",
@@ -4551,131 +4751,11 @@
     },
     {
       "series": "fe",
-      "eventName": "Sanya ePrix",
-      "circuit": "Haitang Bay",
+      "eventName": "Austin ePrix",
+      "circuit": "Circuit of The Americas",
       "round": null,
       "sessionType": "race",
-      "startUtc": "2027-04-03T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "London ePrix",
-      "circuit": "Brands Hatch Circuit",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-05-30T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Dutch ePrix",
-      "circuit": "MASCOT Circuit Zandvoort",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-06-20T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Monaco ePrix",
-      "circuit": "Monaco Grand Prix",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-05-02T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Berlin ePrix",
-      "circuit": "Tempelhof Airport",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-05-09T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Jeddah ePrix",
-      "circuit": "Jeddah Corniche Circuit",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-04-17T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Tokyo ePrix",
-      "circuit": "Tokyo Big Sight",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-07-24T00:00:00.000Z",
+      "startUtc": "2027-02-06T00:00:00.000Z",
       "endUtc": null,
       "source": "ics",
       "confidence": "date-only",
@@ -4695,87 +4775,7 @@
       "circuit": "Circuito del Jarama",
       "round": null,
       "sessionType": "race",
-      "startUtc": "2027-06-26T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Shanghai ePrix",
-      "circuit": "Shanghai Audi International Circuit",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-07-10T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "London ePrix",
-      "circuit": "Brands Hatch Circuit",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-05-29T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Miami ePrix",
-      "circuit": "Miami International Autodrome",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-02-20T00:00:00.000Z",
-      "endUtc": null,
-      "source": "ics",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Disney+",
-          "type": "streaming",
-          "url": "https://www.disneyplus.com"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-12-10",
-      "broadcastersUnverified": false
-    },
-    {
-      "series": "fe",
-      "eventName": "Shanghai ePrix",
-      "circuit": "Shanghai Audi International Circuit",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-07-11T00:00:00.000Z",
+      "startUtc": "2027-06-27T00:00:00.000Z",
       "endUtc": null,
       "source": "ics",
       "confidence": "date-only",
@@ -4896,41 +4896,6 @@
       ],
       "broadcastersVerifiedAt": "2026-12-10",
       "broadcastersUnverified": false
-    },
-    {
-      "series": "wec",
-      "eventName": "24 Hours of Le Mans",
-      "circuit": "24 Heures du Mans",
-      "round": null,
-      "sessionType": "race",
-      "startUtc": "2027-06-12T00:00:00.000Z",
-      "endUtc": null,
-      "source": "scrape",
-      "confidence": "date-only",
-      "broadcasters": [
-        {
-          "name": "Eurosport 1",
-          "type": "free-tv"
-        },
-        {
-          "name": "RTL Nitro",
-          "type": "free-tv"
-        },
-        {
-          "name": "RTL+",
-          "type": "streaming"
-        },
-        {
-          "name": "ServusTV On",
-          "type": "streaming"
-        },
-        {
-          "name": "FIAWEC+",
-          "type": "streaming-paid"
-        }
-      ],
-      "broadcastersVerifiedAt": "2026-08-21",
-      "broadcastersUnverified": true
     },
     {
       "series": "wec",
