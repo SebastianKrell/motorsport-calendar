@@ -13,7 +13,8 @@ export function SourceAttribution({ language }: { language: Language }) {
         <a href="https://supergt.net/en/calendar">Super GT</a>, SRO series, and{' '}
         <a href="https://raceweek.io">raceweek.io</a> for IMSA. Additional event schedules: the official{' '}
         <a href="https://1000kmnuerburgring.de/besucher/">ADAC 1000 km Nürburgring</a> and{' '}
-        <a href="https://www.goodwood.com/motorsport/festival-of-speed/">Goodwood Festival of Speed</a> websites.
+        <a href="https://www.goodwood.com/motorsport/festival-of-speed/">Goodwood Festival of Speed</a> websites. Flag icons:{' '}
+        <a href="https://github.com/jdecked/twemoji">Twemoji</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
       </p>
     );
   }
@@ -29,7 +30,8 @@ export function SourceAttribution({ language }: { language: Language }) {
       <a href="https://supergt.net/en/calendar">Super GT</a>, den SRO-Serien sowie{' '}
       <a href="https://raceweek.io">raceweek.io</a> für IMSA. Weitere Veranstaltungspläne: die offiziellen Seiten von{' '}
       <a href="https://1000kmnuerburgring.de/besucher/">ADAC 1000 km Nürburgring</a> und{' '}
-      <a href="https://www.goodwood.com/motorsport/festival-of-speed/">Goodwood Festival of Speed</a>.
+      <a href="https://www.goodwood.com/motorsport/festival-of-speed/">Goodwood Festival of Speed</a>. Flaggen-Icons:{' '}
+      <a href="https://github.com/jdecked/twemoji">Twemoji</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).
     </p>
   );
 }
