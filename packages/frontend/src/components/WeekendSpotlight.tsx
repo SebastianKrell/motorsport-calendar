@@ -1,16 +1,16 @@
 import { DateTime } from 'luxon';
 import { useEffect, useMemo, useState } from 'react';
-import { isBroadcasterInfoUncertain } from '../broadcasterInfo';
 import { getCircuitFlag } from '../circuitFlags';
 import { SERIES_COLORS } from '../colors';
 import { findNextEventGroup, isGroupLive } from '../eventGroups';
 import { formatCountdown } from '../countdown';
-import { formatWhen } from '../formatSessionTime';
-import { broadcasterLabel, SERIES_LABELS, SESSION_TYPE_LABELS, UI_TEXT, type Language } from '../i18n';
+import { formatTrackTime, formatWhen } from '../formatSessionTime';
+import { SERIES_LABELS, SESSION_TYPE_LABELS, UI_TEXT, type Language } from '../i18n';
 import { findNextSession } from '../nextSession';
 import { isLive, isPast } from '../sessionStatus';
 import { SESSION_TYPE_ICONS } from '../sessionTypeIcons';
 import type { Session } from '../types';
+import { BroadcasterChips } from './BroadcasterChips';
 
 function sessionStatusClass(session: Session, now: DateTime): 'done' | 'live' | 'upcoming' {
   if (isLive(session, now)) return 'live';
@@ -45,6 +45,7 @@ export function WeekendSpotlight({
   const live = isGroupLive(group, now);
   const flag = getCircuitFlag(group.circuit);
   const countdown = !isLive(targetSession, now) ? formatCountdown(DateTime.fromISO(targetSession.startUtc, { zone: 'utc' }), now, language) : null;
+  const trackTime = formatTrackTime(targetSession, timeZone, language);
   const heading = live ? text.liveNow : group.sessions.length > 1 ? text.thisWeekend : text.nextSession;
 
   return (
@@ -79,6 +80,7 @@ export function WeekendSpotlight({
         <div>
           <p className="next-session-when">
             {formatWhen(targetSession, timeZone, language)}
+            {trackTime && <span className="next-session-track-time"> · {trackTime}</span>}
             {countdown && <span className="next-session-countdown"> · {countdown}</span>}
           </p>
           <p className="next-session-title">
@@ -87,26 +89,7 @@ export function WeekendSpotlight({
         </div>
         {targetSession.broadcasters.length > 0 && (
           <div className="next-session-broadcasters">
-            {targetSession.broadcasters.map((broadcaster) =>
-              broadcaster.url ? (
-                <a
-                  className="calendar-chip calendar-chip-link"
-                  href={broadcaster.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  key={broadcaster.name}
-                >
-                  {broadcasterLabel(broadcaster.name, language)}
-                </a>
-              ) : (
-                <span className="calendar-chip" key={broadcaster.name}>
-                  {broadcasterLabel(broadcaster.name, language)}
-                </span>
-              ),
-            )}
-            {isBroadcasterInfoUncertain(targetSession, now) && (
-              <span className="calendar-chip calendar-chip-stale">{text.unverified}</span>
-            )}
+            <BroadcasterChips session={targetSession} now={now} language={language} />
           </div>
         )}
       </div>

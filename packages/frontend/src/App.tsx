@@ -7,12 +7,14 @@ import { SiteHeader } from './components/SiteHeader';
 import { SourceAttribution } from './components/SourceAttribution';
 import { SubscribeMenu } from './components/SubscribeMenu';
 import { WeekendSpotlight } from './components/WeekendSpotlight';
+import { WeekView } from './components/WeekView';
 import { hasFreeBroadcaster } from './broadcasterInfo';
 import { loadFavoriteSeries, saveFavoriteSeries } from './favorites';
 import { localeFor, SERIES_LABELS, SESSION_TYPE_LABELS, UI_TEXT, type Language } from './i18n';
+import { matchesSearch } from './search';
 import { DEFAULT_TIME_ZONE, isSupportedTimeZone } from './timeZones';
 import type { Session, SessionsFile, SessionType, SeriesId } from './types';
-import { buildUrlSearch, parseUrlFilters } from './urlState';
+import { buildUrlSearch, parseUrlFilters, type ViewMode } from './urlState';
 
 const SESSION_TYPE_ORDER: SessionType[] = ['fp', 'sprint_quali', 'quali', 'sprint', 'race', 'event'];
 const TIME_ZONE_STORAGE_KEY = 'timeZone-v2';
@@ -22,7 +24,6 @@ const VIEW_MODE_STORAGE_KEY = 'viewMode-v1';
 const DEFAULT_SESSION_TYPES: SessionType[] = ['race', 'event'];
 
 type Theme = 'light' | 'dark';
-type ViewMode = 'calendar' | 'agenda';
 
 // index.html setzt data-theme schon vor dem React-Mount (verhindert Flackern
 // beim Laden) -- hier nur den bereits gesetzten Wert übernehmen.
@@ -45,7 +46,8 @@ const INITIAL_URL_FILTERS = parseUrlFilters(window.location.search);
 
 function getInitialViewMode(): ViewMode {
   if (INITIAL_URL_FILTERS.view) return INITIAL_URL_FILTERS.view;
-  return localStorage.getItem(VIEW_MODE_STORAGE_KEY) === 'agenda' ? 'agenda' : 'calendar';
+  const stored = localStorage.getItem(VIEW_MODE_STORAGE_KEY);
+  return stored === 'agenda' || stored === 'week' ? stored : 'calendar';
 }
 
 function formatGeneratedAt(value: string | null, timeZone: string, language: Language): string | null {
@@ -72,6 +74,8 @@ export function App() {
   const [timeZone, setTimeZone] = useState<string>(getInitialTimeZone);
   const [viewMode, setViewMode] = useState<ViewMode>(getInitialViewMode);
   const [favoriteSeries, setFavoriteSeries] = useState<Set<SeriesId>>(loadFavoriteSeries);
+  const [query, setQuery] = useState(INITIAL_URL_FILTERS.query);
+  const [online, setOnline] = useState(() => navigator.onLine);
   const text = UI_TEXT[language];
 
   useEffect(() => {
@@ -97,6 +101,16 @@ export function App() {
       language === 'de' ? 'de_DE' : 'en_GB',
     );
   }, [language]);
+
+  useEffect(() => {
+    const update = () => setOnline(navigator.onLine);
+    window.addEventListener('online', update);
+    window.addEventListener('offline', update);
+    return () => {
+      window.removeEventListener('online', update);
+      window.removeEventListener('offline', update);
+    };
+  }, []);
 
   useEffect(() => {
     localStorage.setItem(TIME_ZONE_STORAGE_KEY, timeZone);
@@ -147,21 +161,24 @@ export function App() {
         (s) =>
           selectedSeries.has(s.series) &&
           selectedSessionTypes.has(s.sessionType) &&
-          (!freeOnly || hasFreeBroadcaster(s)),
+          (!freeOnly || hasFreeBroadcaster(s)) &&
+          matchesSearch(s, query),
       ),
-    [sessions, selectedSeries, selectedSessionTypes, freeOnly],
+    [sessions, selectedSeries, selectedSessionTypes, freeOnly, query],
   );
 
   useEffect(() => {
     if (!loaded) return;
     const search = buildUrlSearch(
-      { series: selectedSeries, sessionTypes: selectedSessionTypes, view: viewMode, freeOnly },
+      { series: selectedSeries, sessionTypes: selectedSessionTypes, view: viewMode, freeOnly, query },
       { allSeries: availableSeries, sessionTypes: DEFAULT_SESSION_TYPES },
     );
     if (search !== window.location.search) {
       window.history.replaceState(null, '', `${window.location.pathname}${search}${window.location.hash}`);
     }
-  }, [loaded, selectedSeries, selectedSessionTypes, viewMode, freeOnly, availableSeries]);
+  }, [loaded, selectedSeries, selectedSessionTypes, viewMode, freeOnly, query, availableSeries]);
+
+  const hiddenSessionTypes = availableSessionTypes.filter((type) => !selectedSessionTypes.has(type));
 
   function toggleSeries(series: SeriesId) {
     setSelectedSeries((prev) => {
@@ -202,7 +219,27 @@ export function App() {
       />
       <main>
         {error && <p role="alert">{text.loadError}: {error}</p>}
+        {!online && (
+          <p className="offline-notice" role="status">
+            {text.offline}
+            {formattedGeneratedAt && ` (${text.dataAsOf}: ${formattedGeneratedAt})`}
+          </p>
+        )}
         <div className="filters">
+          <div className="search-field">
+            <input
+              type="search"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder={text.searchPlaceholder}
+              aria-label={text.search}
+            />
+            {query && (
+              <button type="button" onClick={() => setQuery('')} aria-label={text.clearSearch} title={text.clearSearch}>
+                ×
+              </button>
+            )}
+          </div>
           <MultiSelectDropdown
             label={text.series}
             options={availableSeries}
@@ -255,17 +292,26 @@ export function App() {
             <button type="button" className={viewMode === 'calendar' ? 'is-active' : ''} onClick={() => setViewMode('calendar')}>
               {text.viewCalendar}
             </button>
+            <button type="button" className={viewMode === 'week' ? 'is-active' : ''} onClick={() => setViewMode('week')}>
+              {text.week}
+            </button>
             <button type="button" className={viewMode === 'agenda' ? 'is-active' : ''} onClick={() => setViewMode('agenda')}>
               {text.viewAgenda}
             </button>
           </div>
         </div>
-        <WeekendSpotlight sessions={filtered} language={language} timeZone={timeZone} />
-        {viewMode === 'calendar' ? (
-          <MonthCalendar sessions={filtered} language={language} timeZone={timeZone} />
-        ) : (
-          <AgendaView sessions={filtered} language={language} timeZone={timeZone} />
+        {loaded && hiddenSessionTypes.length > 0 && (
+          <p className="filter-hint">
+            {text.hiddenSessionTypes}: {hiddenSessionTypes.map((type) => SESSION_TYPE_LABELS[language][type]).join(', ')} ·{' '}
+            <button type="button" onClick={() => setSelectedSessionTypes(new Set(availableSessionTypes))}>
+              {text.showAllSessions}
+            </button>
+          </p>
         )}
+        <WeekendSpotlight sessions={filtered} language={language} timeZone={timeZone} />
+        {viewMode === 'calendar' && <MonthCalendar sessions={filtered} language={language} timeZone={timeZone} />}
+        {viewMode === 'week' && <WeekView sessions={filtered} language={language} timeZone={timeZone} />}
+        {viewMode === 'agenda' && <AgendaView sessions={filtered} language={language} timeZone={timeZone} />}
         <footer>
           {formattedGeneratedAt && <p>{text.dataAsOf}: {formattedGeneratedAt}</p>}
           <SourceAttribution language={language} />

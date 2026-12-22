@@ -24,10 +24,20 @@ describe('URL-Filter', () => {
       sessionTypes: ['quali', 'race'],
       view: 'agenda',
       freeOnly: true,
+      query: '',
     });
   });
 
+  it('übernimmt Wochenansicht und Suchbegriff', () => {
+    const search = buildUrlSearch(
+      { series: new Set(defaults.allSeries), sessionTypes: new Set(defaults.sessionTypes), view: 'week', freeOnly: false, query: ' Spa ' },
+      defaults,
+    );
+    expect(search).toBe('?view=week&q=Spa');
+    expect(parseUrlFilters(search)).toMatchObject({ view: 'week', query: 'Spa' });
+  });
+
   it('liefert ohne Parameter "kein Filter"', () => {
-    expect(parseUrlFilters('')).toEqual({ series: null, sessionTypes: null, view: null, freeOnly: false });
+    expect(parseUrlFilters('')).toEqual({ series: null, sessionTypes: null, view: null, freeOnly: false, query: '' });
   });
 });

@@ -1,17 +1,18 @@
 import { DateTime } from 'luxon';
 import { useState } from 'react';
-import { isBroadcasterInfoUncertain } from '../broadcasterInfo';
 import { getCircuitFlag } from '../circuitFlags';
 import { SERIES_COLORS } from '../colors';
 import type { EventGroup } from '../eventGroups';
 import { isGroupLive, isGroupPast } from '../eventGroups';
-import { displayStart, formatWhen } from '../formatSessionTime';
-import { broadcasterLabel, localeFor, SERIES_LABELS, SESSION_TYPE_LABELS, UI_TEXT, type Language } from '../i18n';
+import { displayStart, formatTrackTime, formatWhen } from '../formatSessionTime';
+import { localeFor, SERIES_LABELS, SESSION_TYPE_LABELS, UI_TEXT, type Language } from '../i18n';
 import { buildIcsCalendar, triggerIcsDownload } from '../ics';
 import { describeSession, sessionSummary } from '../icsFeeds';
 import { findNextSession } from '../nextSession';
-import { isLive, isPast, isToday } from '../sessionStatus';
+import { isLive, isToday } from '../sessionStatus';
 import { SESSION_TYPE_ICONS } from '../sessionTypeIcons';
+import type { Session } from '../types';
+import { BroadcasterChips } from './BroadcasterChips';
 
 function formatDateRange(group: EventGroup, timeZone: string, language: Language): string {
   const first = displayStart(group.sessions[0], timeZone).setLocale(localeFor(language));
@@ -27,12 +28,14 @@ export function EventGroupCard({
   language,
   timeZone,
   defaultExpanded = false,
+  highlighted = false,
 }: {
   group: EventGroup;
   now: DateTime;
   language: Language;
   timeZone: string;
   defaultExpanded?: boolean;
+  highlighted?: boolean;
 }) {
   const [expanded, setExpanded] = useState(defaultExpanded);
   const text = UI_TEXT[language];
@@ -43,6 +46,7 @@ export function EventGroupCard({
   const showCircuit = group.circuit && group.circuit !== group.eventName;
   const hasMultipleSessions = group.sessions.length > 1;
   const compactSession = findNextSession(group.sessions, now) ?? group.sessions[group.sessions.length - 1];
+  const trackTime = (session: Session) => formatTrackTime(session, timeZone, language);
 
   function handleDownload(event: React.MouseEvent) {
     event.stopPropagation();
@@ -54,7 +58,7 @@ export function EventGroupCard({
 
   return (
     <div
-      className={`calendar-entry${today ? ' calendar-entry-today' : ''}${live ? ' calendar-entry-live' : ''}${past ? ' calendar-entry-past' : ''}`}
+      className={`calendar-entry${today ? ' calendar-entry-today' : ''}${live ? ' calendar-entry-live' : ''}${past ? ' calendar-entry-past' : ''}${highlighted ? ' calendar-entry-highlighted' : ''}`}
     >
       <button
         type="button"
@@ -67,10 +71,13 @@ export function EventGroupCard({
             {live && <span className="calendar-chip-live-dot" />}
             {formatDateRange(group, timeZone, language)}
           </span>
-          <span className="calendar-entry-title">
+          <span className="calendar-entry-series">
             <span className="calendar-entry-series-dot" style={{ background: SERIES_COLORS[group.series] }} />
+            {SERIES_LABELS[language][group.series]}
+          </span>
+          <span className="calendar-entry-title">
             {flag && <span className="calendar-entry-flag">{flag}</span>}
-            {SERIES_LABELS[language][group.series]} — {group.eventName}
+            {group.eventName}
           </span>
           {showCircuit && <span className="calendar-entry-circuit">{group.circuit}</span>}
         </span>
@@ -111,32 +118,14 @@ export function EventGroupCard({
               <span className="calendar-entry-session-when">
                 {isLive(session, now) && <span className="calendar-chip-live-dot" />}
                 {formatWhen(session, timeZone, language)}
+                {trackTime(session) && <span className="calendar-entry-track-time"> · {trackTime(session)}</span>}
               </span>
               <div className="calendar-entry-meta">
                 {isLive(session, now) && <span className="calendar-chip calendar-chip-live">{text.live}</span>}
                 <span className="calendar-chip calendar-chip-type">
                   {SESSION_TYPE_ICONS[session.sessionType]} {SESSION_TYPE_LABELS[language][session.sessionType]}
                 </span>
-                {session.broadcasters.map((b) =>
-                  b.url && !isPast(session, now) ? (
-                    <a
-                      className="calendar-chip calendar-chip-link"
-                      href={b.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      key={b.name}
-                    >
-                      {broadcasterLabel(b.name, language)}
-                    </a>
-                  ) : (
-                    <span className="calendar-chip" key={b.name}>
-                      {broadcasterLabel(b.name, language)}
-                    </span>
-                  ),
-                )}
-                {session.broadcasters.length > 0 && isBroadcasterInfoUncertain(session, now) && (
-                  <span className="calendar-chip calendar-chip-stale">{text.unverified}</span>
-                )}
+                <BroadcasterChips session={session} now={now} language={language} />
               </div>
             </div>
           ))}
