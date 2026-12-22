@@ -880,6 +880,43 @@ main {
   overflow-y: auto;
 }
 
+.calendar-week {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.calendar-week + .calendar-week {
+  border-top: 2px solid rgba(255, 255, 255, 0.35);
+  padding-top: 0.7rem;
+}
+
+.calendar-week-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0;
+  color: var(--brand-text);
+}
+
+.calendar-week-label {
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.calendar-week-range {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+.calendar-week.is-current-week .calendar-week-label::after {
+  content: ' ●';
+}
+
 .calendar-entry {
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
   padding-bottom: 0.6rem;
@@ -1115,78 +1152,6 @@ a.calendar-chip-link:focus-visible {
   margin-bottom: 1.25rem;
 }
 
-.upcoming-rail {
-  margin-bottom: 1.25rem;
-}
-
-.upcoming-rail-heading {
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--text-muted);
-  margin: 0 0 0.5rem;
-}
-
-.upcoming-rail-empty {
-  color: var(--text-muted);
-  font-size: 0.85rem;
-  margin: 0;
-}
-
-.upcoming-rail-track {
-  display: flex;
-  gap: 0.6rem;
-  overflow-x: auto;
-  padding-bottom: 0.3rem;
-}
-
-.upcoming-rail-card {
-  flex: none;
-  width: 160px;
-  display: flex;
-  flex-direction: column;
-  gap: 0.15rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--border);
-  border-radius: 8px;
-  padding: 0.5rem 0.6rem;
-}
-
-.upcoming-rail-card-live {
-  box-shadow: 0 0 0 1px #e53935;
-}
-
-.upcoming-rail-live-chip {
-  align-self: flex-start;
-  margin-bottom: 0.1rem;
-}
-
-.upcoming-rail-when {
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  color: var(--text-muted);
-}
-
-.upcoming-rail-title {
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: var(--text);
-}
-
-.upcoming-rail-event {
-  font-size: 0.72rem;
-  color: var(--text-muted);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.upcoming-rail-types {
-  margin-top: 0.1rem;
-  font-size: 0.8rem;
-}
-
 .skeleton {
   background: linear-gradient(90deg, var(--day-bg) 25%, var(--border) 37%, var(--day-bg) 63%);
   background-size: 400% 100%;
@@ -1236,8 +1201,4 @@ footer {
 
 footer a {
   color: var(--text-muted);
-}
-
-.upcoming-rail-openers {
-  margin-top: 0.6rem;
 }

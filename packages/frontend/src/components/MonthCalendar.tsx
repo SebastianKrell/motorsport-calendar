@@ -2,7 +2,7 @@ import { DateTime } from 'luxon';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { assignLanes, computeEventSpans } from '../calendarLanes';
 import { SERIES_COLORS } from '../colors';
-import { eventKeyFor, groupSessionsByEvent, isGroupPast } from '../eventGroups';
+import { eventKeyFor, groupSessionsByEvent, isGroupPast, type EventGroup } from '../eventGroups';
 import { displayStart, formatWhen } from '../formatSessionTime';
 import { localeFor, SERIES_LABELS, UI_TEXT, type Language } from '../i18n';
 import { isLive, isToday } from '../sessionStatus';
@@ -75,6 +75,21 @@ export function MonthCalendar({
       a.sessions[0].startUtc.localeCompare(b.sessions[0].startUtc),
     );
   }, [monthSessions]);
+
+  // Rechte Liste nach Kalenderzeilen (Woche 1..n des Monatsrasters) gruppieren,
+  // damit sofort sichtbar ist, welche Rennen in welcher Woche liegen.
+  const weekGroups = useMemo(() => {
+    if (!visibleMonth) return [];
+    const leading = DateTime.fromObject({ year: visibleMonth.year, month: visibleMonth.month, day: 1 }).weekday - 1;
+    const weeks = new Map<number, EventGroup[]>();
+    for (const group of monthGroups) {
+      const week = Math.floor((leading + displayStart(group.sessions[0], timeZone).day - 1) / 7);
+      const list = weeks.get(week) ?? [];
+      list.push(group);
+      weeks.set(week, list);
+    }
+    return [...weeks.entries()].sort(([a], [b]) => a - b);
+  }, [monthGroups, visibleMonth, timeZone]);
 
   const sessionsByDay = useMemo(() => {
     const map = new Map<number, Session[]>();
@@ -232,16 +247,37 @@ export function MonthCalendar({
         {monthGroups.length === 0 ? (
           <p className="calendar-entries-empty">{UI_TEXT[language].noEvents}</p>
         ) : (
-          monthGroups.map((group) => (
-            <EventGroupCard
-              key={group.key}
-              group={group}
-              now={now}
-              language={language}
-              timeZone={timeZone}
-              defaultExpanded={!isGroupPast(group, now) && group.sessions.some((s) => isToday(s, now, timeZone))}
-            />
-          ))
+          weekGroups.map(([week, groups]) => {
+            const daysInMonth = monthStart.daysInMonth ?? 30;
+            const firstDay = Math.max(1, week * 7 - leadingBlanks + 1);
+            const lastDay = Math.min(daysInMonth, week * 7 - leadingBlanks + 7);
+            const rangeFormat = language === 'de' ? 'dd.LL.' : 'dd LLL';
+            const range = `${monthStart.set({ day: firstDay }).setLocale(localeFor(language)).toFormat(rangeFormat)} – ${monthStart
+              .set({ day: lastDay })
+              .setLocale(localeFor(language))
+              .toFormat(rangeFormat)}`;
+            const isCurrentWeek = isCurrentMonth && zonedNow.day >= firstDay && zonedNow.day <= lastDay;
+            return (
+              <section className={`calendar-week${isCurrentWeek ? ' is-current-week' : ''}`} key={week}>
+                <h3 className="calendar-week-heading">
+                  <span className="calendar-week-label">
+                    {UI_TEXT[language].week} {week + 1}
+                  </span>
+                  <span className="calendar-week-range">{range}</span>
+                </h3>
+                {groups.map((group) => (
+                  <EventGroupCard
+                    key={group.key}
+                    group={group}
+                    now={now}
+                    language={language}
+                    timeZone={timeZone}
+                    defaultExpanded={!isGroupPast(group, now) && group.sessions.some((s) => isToday(s, now, timeZone))}
+                  />
+                ))}
+              </section>
+            );
+          })
         )}
       </div>
     </div>

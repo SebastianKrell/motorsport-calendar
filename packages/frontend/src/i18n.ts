@@ -120,8 +120,7 @@ export const UI_TEXT = {
     expandSessions: 'Alle Sessions anzeigen',
     collapseSessions: 'Sessions ausblenden',
     sessionsLabel: 'Sessions',
-    next7Days: 'Nächste 7 Tage',
-    noUpcoming: 'Keine Termine in den nächsten 7 Tagen.',
+    week: 'Woche',
     agendaEmpty: 'Keine Termine für die gewählten Filter.',
     subscribeCalendar: 'Abonnieren',
     subscribeIntro:
@@ -132,7 +131,6 @@ export const UI_TEXT = {
     copied: 'Kopiert ✓',
     allSeries: 'Alle Serien',
     freeOnly: 'Nur kostenlos',
-    seasonOpeners: 'Die nächsten Saisonstarts',
     freeOnlyHint: 'Nur Termine mit Free-TV oder kostenlosem Stream',
   },
   en: {
@@ -173,8 +171,7 @@ export const UI_TEXT = {
     expandSessions: 'Show all sessions',
     collapseSessions: 'Hide sessions',
     sessionsLabel: 'sessions',
-    next7Days: 'Next 7 days',
-    noUpcoming: 'No events in the next 7 days.',
+    week: 'Week',
     agendaEmpty: 'No events for the selected filters.',
     subscribeCalendar: 'Subscribe',
     subscribeIntro:
@@ -185,7 +182,6 @@ export const UI_TEXT = {
     copied: 'Copied ✓',
     allSeries: 'All series',
     freeOnly: 'Free to watch',
-    seasonOpeners: 'Next season openers',
     freeOnlyHint: 'Only events on free-to-air TV or a free stream',
   },
 } satisfies Record<Language, Record<string, string>>;

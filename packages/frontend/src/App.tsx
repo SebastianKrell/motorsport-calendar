@@ -6,7 +6,6 @@ import { MultiSelectDropdown } from './components/MultiSelectDropdown';
 import { SiteHeader } from './components/SiteHeader';
 import { SourceAttribution } from './components/SourceAttribution';
 import { SubscribeMenu } from './components/SubscribeMenu';
-import { UpcomingRail } from './components/UpcomingRail';
 import { WeekendSpotlight } from './components/WeekendSpotlight';
 import { hasFreeBroadcaster } from './broadcasterInfo';
 import { loadFavoriteSeries, saveFavoriteSeries } from './favorites';
@@ -262,7 +261,6 @@ export function App() {
           </div>
         </div>
         <WeekendSpotlight sessions={filtered} language={language} timeZone={timeZone} />
-        <UpcomingRail sessions={filtered} language={language} timeZone={timeZone} />
         {viewMode === 'calendar' ? (
           <MonthCalendar sessions={filtered} language={language} timeZone={timeZone} />
         ) : (
