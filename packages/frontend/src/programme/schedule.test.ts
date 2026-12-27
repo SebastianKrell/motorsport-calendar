@@ -1,7 +1,7 @@
 import { DateTime } from 'luxon';
 import { expect, it } from 'vitest';
 import type { Session } from '../types';
-import { buildProgramme, timeline } from './schedule';
+import { buildProgramme, editionFromUrl, startGroups, timeline, weekendDays } from './schedule';
 
 const race: Session = {
   series: 'creventic_24h', eventName: 'Michelin 24H KYALAMI', circuit: 'Kyalami', round: null,
@@ -32,4 +32,27 @@ it('retains races without an announced start time for their full calendar day', 
   const result = buildProgramme([undated, { ...race, startUtc: '2027-01-10T11:00:00Z', endUtc: null }],
     DateTime.fromISO('2027-01-09T15:00:00Z'));
   expect(result.feature).toBe(undated);
+});
+
+it('counts local starts per day, including sprints but not finishes or varying placeholder hours', () => {
+  const friday = DateTime.fromISO('2027-06-18', { zone: 'Europe/Berlin' });
+  const sprint: Session = { ...race, sessionType: 'sprint', startUtc: '2027-06-19T22:10:00Z', endUtc: null };
+  const untimed: Session = { ...race, confidence: 'date-only', startUtc: '2027-06-20T23:00:00Z', endUtc: null };
+  const saturday = { ...race, startUtc: '2027-06-19T15:00:00Z', endUtc: '2027-06-20T15:00:00Z' };
+  const other = { ...practice, startUtc: '2027-06-18T10:00:00Z' };
+  const [fri, sat, sun] = weekendDays([untimed, saturday, other, sprint], friday);
+  expect(fri).toMatchObject({ races: [], other: [other] });
+  expect(sat.races).toEqual([saturday]);
+  expect(sun.races).toEqual([untimed, sprint]);
+  const later = { ...sprint, startUtc: '2027-06-20T08:00:00Z' };
+  expect(startGroups([later, ...sun.races])).toEqual({ timed: [sprint, later], untimed: [untimed] });
+});
+
+it('uses the feed edition by default and accepts only complete calendar dates in weekend links', () => {
+  const stamp = '2026-12-27T12:00:00Z';
+  expect(editionFromUrl(new URLSearchParams(), stamp).toMillis()).toBe(DateTime.fromISO(stamp).toMillis());
+  expect(editionFromUrl(new URLSearchParams('weekend=2027-06-18'), stamp).toISODate()).toBe('2027-06-18');
+  for (const value of ['2027-06', '2027-06-31', '']) {
+    expect(() => editionFromUrl(new URLSearchParams({ weekend: value }), stamp)).toThrow('Wochenenddatum');
+  }
 });

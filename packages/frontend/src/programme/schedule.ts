@@ -1,10 +1,13 @@
 import { DateTime } from 'luxon';
 import { displayStart } from '../formatSessionTime';
+import { SERIES_LABELS } from '../i18n';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session } from '../types';
 
 export const isRace = (s: Session) => s.sessionType === 'race' || s.sessionType === 'sprint';
 export const localStart = (s: Session) => displayStart(s, DEFAULT_TIME_ZONE).setLocale('de');
+export const eventTitle = (s: Session) => s.eventName.replace(/\bKYALAMI\b/g, 'Kyalami');
+export const seriesName = (s: Session) => SERIES_LABELS.de[s.series];
 const startDay = (s: Session) => localStart(s).toISODate()!;
 const endDay = (s: Session) => s.endUtc && s.confidence === 'exact'
   ? DateTime.fromISO(s.endUtc).setZone(DEFAULT_TIME_ZONE).toISODate()!
@@ -13,6 +16,30 @@ const endDay = (s: Session) => s.endUtc && s.confidence === 'exact'
 function weekendOf(date: DateTime) {
   const friday = date.startOf('week').plus({ days: 4 });
   return { friday, sunday: friday.plus({ days: 2 }) };
+}
+
+export function editionFromUrl(search: URLSearchParams, generatedAt: string) {
+  const value = search.get('weekend');
+  if (value === null) return DateTime.fromISO(generatedAt);
+  const date = DateTime.fromISO(value, { zone: DEFAULT_TIME_ZONE });
+  if (date.toISODate() !== value) throw new Error('Ungültiges Wochenenddatum. Bitte JJJJ-MM-TT verwenden.');
+  return date;
+}
+
+export function weekendDays(entries: Session[], friday: DateTime) {
+  return Array.from({ length: 3 }, (_, i) => {
+    const date = friday.plus({ days: i });
+    const starts = entries.filter((s) => startDay(s) === date.toISODate());
+    return { date, races: starts.filter(isRace), other: starts.filter((s) => !isRace(s)) };
+  });
+}
+
+export function startGroups(sessions: Session[]) {
+  const timed = sessions.filter((s) => s.confidence === 'exact')
+    .sort((a, b) => localStart(a).toMillis() - localStart(b).toMillis());
+  const untimed = sessions.filter((s) => s.confidence === 'date-only')
+    .sort((a, b) => seriesName(a).localeCompare(seriesName(b), 'de') || eventTitle(a).localeCompare(eventTitle(b), 'de'));
+  return { timed, untimed };
 }
 
 export function buildProgramme(sessions: Session[], date: DateTime) {

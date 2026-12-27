@@ -1,16 +1,15 @@
-import { DateTime } from 'luxon';
-import { isBroadcasterInfoUncertain } from '../broadcasterInfo';
+import { DateTime, Interval } from 'luxon';
 import { getCircuitFlag, getCircuitTimeZone } from '../circuitFlags';
 import { PixelStripes } from '../components/SiteHeader';
-import { SERIES_LABELS, SESSION_TYPE_LABELS } from '../i18n';
+import { SESSION_TYPE_LABELS } from '../i18n';
+import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session, SessionsFile } from '../types';
-import { buildProgramme, isRace, localStart, timeline } from './schedule';
+import { buildProgramme, eventTitle as title, isRace, localStart, seriesName as series, timeline, weekendDays } from './schedule';
+import { Viewing } from './Viewing';
+import { WeekendBoard } from './WeekendBoard';
 
 const calendar = './?view=calendar';
-const title = (s: Session) => s.eventName.replace(/\bKYALAMI\b/g, 'Kyalami');
-const series = (s: Session) => SERIES_LABELS.de[s.series];
 const arrow = <span aria-hidden="true">→</span>;
-const external = <span aria-hidden="true">↗</span>;
 const seriesUrl = (s: Session) => `./?view=agenda&series=${encodeURIComponent(s.series)}`;
 
 function Cover({ session }: { session: Session }) {
@@ -22,6 +21,11 @@ function Cover({ session }: { session: Session }) {
   const country = flag && new Intl.DisplayNames('de', { type: 'region' }).of(
     [...flag].map((c) => String.fromCharCode(c.codePointAt(0)! - 127397)).join(''),
   );
+  return <Poster top={['Rennplakat', start.toFormat('dd / MM / yy')]} number={endurance ? hours : start.toFormat('dd')}
+    unit={endurance ? 'STD' : start.toFormat('LLL')} foot={[series(session), country || 'Motorsport']} />;
+}
+
+function Poster({ top, number, unit, foot }: { top: [string, string]; number: number | string; unit: string; foot: [string, string] }) {
   return <aside className="cover" aria-hidden="true">
     <svg className="cover-art" viewBox="0 0 500 360" preserveAspectRatio="xMidYMid slice" fill="none">
       <defs>
@@ -37,26 +41,10 @@ function Cover({ session }: { session: Session }) {
         {[0, 1, 2, 3, 4, 5, 6].map((i) => <use key={i} href="#bend" transform={`translate(0 ${i * 7 - 21})`} stroke="#df927b" strokeWidth="2.4" />)}
       </g>
     </svg>
-    <div className="cover-top"><span>Rennplakat</span><span>{start.toFormat('dd / MM / yy')}</span></div>
-    <div className="cover-number"><b>{endurance ? hours : start.toFormat('dd')}</b><span>{endurance ? 'STD' : start.toFormat('LLL')}</span></div>
-    <div className="cover-foot"><span>{series(session)}</span><span>{country || 'Motorsport'}</span></div>
+    <div className="cover-top"><span>{top[0]}</span><span>{top[1]}</span></div>
+    <div className="cover-number"><b>{number}</b><span>{unit}</span></div>
+    <div className="cover-foot"><span>{foot[0]}</span><span>{foot[1]}</span></div>
   </aside>;
-}
-
-function Viewing({ session, edition }: { session: Session; edition: DateTime }) {
-  const links = session.broadcasters.filter((b) => b.url);
-  const listings = session.broadcasters.filter((b) => !b.url);
-  const uncertain = isBroadcasterInfoUncertain(session, edition);
-  return <div className="viewing">
-    <p className="label">Wo kann ich zuschauen?</p>
-    {links.map((b) => <a className="channel" key={b.name} href={b.url}>
-      {b.name.includes('(YouTube)') ? `YouTube-Kanal der ${b.name.replace(' (YouTube)', '')}` : `${b.name}: Anbieterseite`} {external}
-    </a>)}
-    <p>{uncertain && session.broadcasters.length > 0 ? 'Übertragung noch nicht bestätigt.' : ''}
-      {listings.length > 0 && ` Ohne Direktlink: ${listings.map((b) => b.name).join(', ')}.`}
-      {!session.broadcasters.length && 'Noch keine Sender oder Streams eingetragen.'}
-    </p>
-  </div>;
 }
 
 function Headliner({ session, edition, onWeekend }: { session: Session; edition: DateTime; onWeekend: boolean }) {
@@ -107,9 +95,15 @@ function Day({ rows }: { rows: Row[] }) {
   </div>;
 }
 
-export function Programme({ data }: { data: SessionsFile }) {
-  // Each WIP edition is reproducible from the feed, including its reference weekend.
-  const { edition, weekend, entries, feature, lineup, nextEvents } = buildProgramme(data.sessions, DateTime.fromISO(data.generatedAt));
+export function Programme({ data, reference }: { data: SessionsFile; reference: DateTime }) {
+  const asOf = DateTime.fromISO(data.generatedAt).setZone(DEFAULT_TIME_ZONE);
+  const { edition, weekend, entries, feature, lineup, nextEvents } = buildProgramme(data.sessions, reference);
+  const selectors = weekendDays(entries, weekend.friday);
+  const raceCount = selectors.reduce((n, day) => n + day.races.length, 0);
+  const packed = raceCount >= 3;
+  const otherStarts = selectors.flatMap((d) => d.other);
+  const practiceCount = otherStarts.filter((s) => s.sessionType === 'fp').length;
+  const qualifyingCount = otherStarts.filter((s) => s.sessionType === 'quali' || s.sessionType === 'sprint_quali').length;
   const days = timeline(lineup);
   const seriesEntries = [...new Map(data.sessions.map((s) => [s.series, s])).values()].sort((a, b) => series(a).localeCompare(series(b), 'de'));
   return <div className="sheet" id="oben">
@@ -121,17 +115,24 @@ export function Programme({ data }: { data: SessionsFile }) {
     <main>
       <div className="mast"><span className="label">Das Wochenendprogramm</span>
         <span className="label">Ausgabe {String(edition.weekNumber).padStart(2, '0')} <i>/</i> {edition.weekYear}</span></div>
-      <p className="week-note"><b>{weekend.friday.toFormat('dd.MM.')}–{weekend.sunday.toFormat('dd.MM.')}</b>
-        {entries.length ? 'Dieses Wochenende auf der Strecke.' : 'Rennpause an diesem Wochenende.'}</p>
-      {feature ? <Headliner session={feature} edition={edition} onWeekend={entries.includes(feature)} /> :
+      {!packed && <p className="week-note"><b>{weekend.friday.toFormat('dd.MM.')}–{weekend.sunday.toFormat('dd.MM.')}</b>
+        {entries.length ? 'Dieses Wochenende auf der Strecke.' : 'Rennpause an diesem Wochenende.'}</p>}
+      {packed ? <section className="packed-lead" aria-labelledby="race">
+        <div><p className="label feature-kicker"><span className="square" /> {Interval.fromDateTimes(weekend.friday, weekend.sunday).toLocaleString({ day: 'numeric', month: 'long', year: 'numeric' })}</p>
+          <h1 id="race">{raceCount} Rennen in drei Tagen.</h1>
+          <p className="lead-facts">{new Set(entries.map((s) => s.series)).size} Rennserien <i>/</i> {practiceCount} {practiceCount === 1 ? 'Training' : 'Trainings'} <i>/</i> {qualifyingCount} {qualifyingCount === 1 ? 'Qualifying' : 'Qualifyings'}</p>
+        </div>
+        <Poster top={['Wochenendausgabe', `${edition.weekYear}`]} number={edition.weekNumber} unit="KW"
+          foot={[weekend.friday.toFormat('dd.MM.'), weekend.sunday.toFormat('dd.MM.')]} />
+      </section> : feature ? <Headliner session={feature} edition={asOf} onWeekend={entries.includes(feature)} /> :
         <h1 id="race">Noch keine weiteren Renntermine.</h1>}
-      <div className="lower">
-        <section id="programm" className="lineup" aria-labelledby="lineup-title">
+      <div className={packed ? 'lower packed-lower' : 'lower'}>
+        {packed ? <WeekendBoard days={selectors} asOf={asOf} defaultDay={Math.max(0, edition.weekday - 5)} /> : <section id="programm" className="lineup" aria-labelledby="lineup-title">
           <p className="section-label"><span>01</span> Der Zeitplan</p>
           <h2 id="lineup-title">Das Programm</h2>
           <p className="sub">{days.length ? `${days[0][0].at.toFormat('d. LLLL')} bis ${days[days.length - 1][0].at.toFormat('d. LLLL yyyy')} · Alle Zeiten in Berlin.` : 'Derzeit sind keine Sessions eingetragen.'}</p>
           {days.map((day) => <Day key={day[0].at.toISODate()} rows={day} />)}
-        </section>
+        </section>}
         <aside className="next" aria-labelledby="next-title"><p className="section-label"><span>02</span> Die Vorschau</p><h2 id="next-title">Danach am Start</h2>
           {nextEvents.length ? <ol>{nextEvents.map((s) => <li key={`${s.series}:${s.eventName}`}><a href={`./?view=agenda&series=${s.series}&q=${encodeURIComponent(s.eventName)}`}>
             <span className="date-tile">{localStart(s).toFormat('dd')}<small>{localStart(s).toFormat('LLL')}</small></span>
@@ -147,6 +148,6 @@ export function Programme({ data }: { data: SessionsFile }) {
         </details>
       </section>
     </main>
-    <footer><span>Motorsport-Kalender · Programmvorschau</span><span>Datenstand: {edition.toFormat('dd.MM.yyyy')}</span></footer>
+    <footer><span>Motorsport-Kalender · Programmvorschau</span>{reference.toMillis() !== asOf.toMillis() && <a href="./programm.html">Zur aktuellen Ausgabe</a>}<span>Datenstand: {asOf.toFormat('dd.MM.yyyy')}</span></footer>
   </div>;
 }

@@ -134,3 +134,74 @@ section[id], h1[id] { scroll-margin-top: 1rem; }
   .when { gap: .6rem; }
   .when strong { font-size: .9rem; }
 }
+
+.visually-hidden, .day-picker input {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+.packed-lead { display: grid; grid-template-columns: minmax(0, 1fr) minmax(170px, 21%); align-items: stretch; gap: 1rem; margin: .9rem 0 0; padding: 1.2rem 0; border-block: 1px solid var(--ink); }
+.packed-lead > div:first-child { align-self: center; }
+.packed-lead h1 { font-size: clamp(2.65rem, 4.7vw, 4.25rem); margin: .55rem 0 .7rem; }
+.lead-facts { font-size: .93rem; color: var(--quiet); }
+.packed-lead .cover { min-height: 0; padding: .5rem .8rem; }
+.packed-lead .cover-top, .packed-lead .cover-foot { padding: .15rem 0; font-size: .6rem; }
+.packed-lead .cover-number b { font-size: 5.4rem; }
+.packed-lead .cover-number span { font-size: .65rem; }
+.packed-lower { padding-top: 1.25rem; grid-template-columns: minmax(0, 2.2fr) minmax(0, .84fr); gap: clamp(1.5rem, 3.5vw, 3rem); }
+.packed-lower .next { padding-left: 1.5rem; }
+.packed-lower .next h2 { font-size: clamp(2rem, 2.6vw, 2.6rem); }
+.day-picker { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); padding: 0; margin: 0; border: 1px solid var(--ink); }
+.day-picker label { display: flex; position: relative; flex-wrap: wrap; align-items: baseline; justify-content: space-between; align-content: center; gap: .15rem .5rem; min-height: 54px; padding: .55rem .9rem; cursor: pointer; }
+.day-picker label + label { border-left: 1px solid var(--ink); }
+.day-picker label span { font-weight: 650; }
+.day-picker small { color: var(--quiet); font: .76rem/1.4 var(--mono); }
+.day-picker label:hover:not(.selected) { background: #eaeae6; }
+.day-picker .selected, .day-picker .selected small { background: var(--wine); color: #fff; }
+.day-picker .selected span { text-decoration: underline; text-underline-offset: .22em; }
+.day-picker label:has(:focus-visible) { outline: 3px solid #1a4fa0; outline-offset: 3px; z-index: 1; }
+.board-heading { margin: 1.6rem 0 .85rem; }
+.board-heading h2 { font-size: clamp(2rem, 3.1vw, 2.85rem); }
+.board-rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
+.board-rows > li { border-bottom: 1px solid var(--line); }
+.board-row { display: grid; grid-template-columns: 4rem minmax(5.8rem, .52fr) minmax(0, 1.3fr) 1rem; align-items: baseline; gap: .6rem; padding: .72rem .45rem; min-height: 44px; }
+.race-info summary:hover, .race-info[open] > summary { background: #efede7; color: var(--ink); }
+.slot-time { font: 650 .94rem/1.4 var(--mono); color: var(--wine); }
+.slot-series { font: 600 .76rem/1.45 var(--mono); color: var(--quiet); }
+.slot-name { font-size: 1rem; overflow-wrap: anywhere; }
+.slot-name small { font-weight: 500; font-size: .88rem; }
+.board-info { padding: .65rem .8rem .9rem; border-left: 2px solid var(--wine); }
+.board-info > p { font-size: .87rem; margin-bottom: .5rem; }
+.board-info .viewing { margin: 0; padding: 0; border: 0; }
+.board-info .viewing p:not(.label) { max-width: none; }
+.untimed { margin-top: 1.1rem; }
+.untimed h3 { font: 650 .96rem/1.4 var(--sans); margin: 0; }
+.untimed > p { color: var(--quiet); font-size: .85rem; margin: .15rem 0 .45rem; }
+.other-sessions { border-block: 1px solid var(--line); margin-top: 1.15rem; background: #efede7; }
+.other-sessions > summary { display: flex; align-items: center; gap: .5rem; padding: .65rem .8rem; min-height: 44px; font-weight: 600; font-size: .91rem; }
+.other-sessions .untimed { padding-inline: .5rem; }
+@media (max-width: 850px) {
+  .packed-lower { display: block; }
+  .packed-lower .next { margin-top: 2rem; padding: 1rem 0 0; border-left: 0; border-top: 1px solid var(--ink); }
+}
+@media (max-width: 650px) {
+  .packed-lead { grid-template-columns: minmax(0, 1fr) 65px; align-items: start; gap: .45rem; padding-block: .85rem; margin-top: .6rem; }
+  .packed-lead h1 { font-size: clamp(2.35rem, 9.5vw, 3.1rem); line-height: .98; margin: .5rem 0; }
+  .lead-facts { font-size: .85rem; }
+  .lead-facts i { margin: 0; }
+  .packed-lead .cover { padding: .3rem; min-height: 68px; align-content: center; }
+  .packed-lead .cover-number b { font-size: 2.55rem; }
+  .packed-lead .cover-number span { border: 0; margin: 0; padding: 0; font-size: .5rem; }
+  .packed-lead .cover-top, .packed-lead .cover-foot { display: none; }
+  .packed-lower { padding-top: .8rem; }
+  .day-picker label { flex-direction: column; justify-content: center; gap: .12rem; padding: .45rem .65rem; }
+  .day-picker label span { font-size: .9rem; }
+  .board-heading { margin-top: 1.15rem; }
+  .board-heading .sub { font-size: .87rem; }
+  .board-row { grid-template-columns: 3rem minmax(0,1fr) .9rem; align-items: center; gap: .08rem .6rem; padding: .5rem .2rem; }
+  .slot-time { grid-column: 1; grid-row: 1 / 3; font-size: .85rem; }
+  .slot-series { grid-column: 2; grid-row: 1; font-size: .72rem; }
+  .slot-name { grid-column: 2; grid-row: 2; font-size: .93rem; }
+  .board-row .expand { grid-column: 3; grid-row: 1 / 3; }
+  .channel + .channel { margin-left: 0; }
+  .board-info .channel { display: flex; }
+}
