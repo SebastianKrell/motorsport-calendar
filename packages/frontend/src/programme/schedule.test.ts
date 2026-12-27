@@ -1,7 +1,7 @@
 import { DateTime } from 'luxon';
 import { expect, it } from 'vitest';
 import type { Session } from '../types';
-import { buildProgramme, editionFromUrl, startGroups, timeline, weekDays } from './schedule';
+import { buildProgramme, editionFromUrl, programmeZone, startGroups, timeline, timetableZoneNote, weekDays } from './schedule';
 
 const race: Session = {
   series: 'creventic_24h', eventName: 'Michelin 24H KYALAMI', circuit: 'Kyalami', round: null,
@@ -11,6 +11,21 @@ const race: Session = {
 const practice: Session = { ...race, sessionType: 'fp', startUtc: '2027-01-08T08:30:00Z', endUtc: null };
 
 const berlin = (date: string) => DateTime.fromISO(date, { zone: 'Europe/Berlin' });
+
+it.each([['2027-01-09', 'MEZ'], ['2027-06-20', 'MESZ']])('labels the timetable for %s, not the current season', (date, zone) => {
+  expect(timetableZoneNote(berlin(date))).toBe(`Alle Zeiten in ${zone}.`);
+});
+
+it.each([
+  ['2027-03-28', 'MEZ', 'MESZ'], ['2027-10-31', 'MESZ', 'MEZ'],
+])('labels race instants and the mixed timetable across the clock change on %s', (date, before, after) => {
+  const utc = (clock: string) => DateTime.fromISO(`${date}T${clock}`, { zone: 'utc' });
+  expect(programmeZone(utc('00:59:59'))).toBe(before);
+  expect(programmeZone(utc('01:00:00'))).toBe(after);
+  expect(timetableZoneNote(berlin(date))).toBe('Alle Zeiten in MEZ/MESZ.');
+  expect(timetableZoneNote(berlin(date).minus({ days: 2 }), utc('23:59'))).toBe('Alle Zeiten in MEZ/MESZ.');
+});
+
 const jerez: Session = { ...race, eventName: '4 Hours of Jerez', series: 'elms', confidence: 'date-only',
   startUtc: '2027-01-16T00:00:00Z', endUtc: null };
 const mexico: Session = { ...jerez, eventName: 'Mexico City ePrix', series: 'fe' };

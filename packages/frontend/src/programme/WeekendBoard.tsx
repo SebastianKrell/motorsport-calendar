@@ -4,7 +4,7 @@ import { SESSION_TYPE_LABELS } from '../i18n';
 import { formatTrackTime } from '../formatSessionTime';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session } from '../types';
-import { eventTitle, isRace, localStart, seriesName, startGroups, type weekDays } from './schedule';
+import { eventTitle, isRace, localStart, seriesName, startGroups, timetableZoneNote, type weekDays } from './schedule';
 import { Viewing } from './Viewing';
 
 type Days = ReturnType<typeof weekDays>;
@@ -56,8 +56,8 @@ export function WeekendBoard({ days, asOf, defaultDay, pinned }: { days: Days; a
     <div id="day-programme" key={index}>
       <div className="board-heading"><p className="section-label"><span>01</span> Tagesprogramm</p>
         <h2>{day.date.toFormat('cccc, d. LLLL')}</h2>
-        <p className="sub">{day.races.length ? 'Alle Zeiten in Berlin. Rennen für Übertragungsinfos aufklappen.'
-          : day.other.length ? 'Kein Rennstart. Hier sind die übrigen Sessions in Berliner Zeit.' : 'Für diesen Tag sind keine Sessions eingetragen.'}</p>
+        <p className="sub">{day.races.length ? `${timetableZoneNote(day.date)} Rennen für Übertragungsinfos aufklappen.`
+          : day.other.length ? `Kein Rennstart. ${timetableZoneNote(day.date)}` : 'Für diesen Tag sind keine Sessions eingetragen.'}</p>
       </div>
       {day.races.length > 0 && <SessionList sessions={day.races} asOf={asOf} />}
       {day.other.length > 0 && (day.races.length > 0

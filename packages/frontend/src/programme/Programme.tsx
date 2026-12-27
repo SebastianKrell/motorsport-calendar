@@ -5,7 +5,7 @@ import { AppearanceControl } from '../components/AppearanceControl';
 import { SESSION_TYPE_LABELS } from '../i18n';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session, SessionsFile } from '../types';
-import { buildProgramme, eventTitle as title, isRace, localStart, seriesName as series, timeline, weekDays } from './schedule';
+import { buildProgramme, eventTitle as title, isRace, localStart, programmeZone, seriesName as series, timeline, timetableZoneNote, weekDays } from './schedule';
 import { Viewing } from './Viewing';
 import { WeekendBoard } from './WeekendBoard';
 
@@ -59,7 +59,7 @@ function Headliner({ session, edition }: { session: Session; edition: DateTime }
       <div className="when">
         <div><span className="label">{isRace(session) ? 'Renntag' : 'Datum'}</span><strong>{start.toFormat('cccc, d. LLLL yyyy')}</strong></div>
         <div><span className="label">{isRace(session) ? 'Rennstart' : 'Beginn'}</span>
-          <strong>{session.confidence === 'exact' ? `${start.toFormat('HH:mm')} Uhr Berlin` : 'Uhrzeit noch offen'}</strong>
+          <strong>{session.confidence === 'exact' ? `${start.toFormat('HH:mm')} Uhr ${programmeZone(start)}` : 'Uhrzeit noch offen'}</strong>
           {session.confidence === 'exact' && track && <small>{track.hasSame(start, 'day') ? '' : `${track.toFormat('ccc, d. LLL')} · `}{track.toFormat('HH:mm')} Uhr an der Strecke</small>}
         </div>
       </div>
@@ -120,6 +120,8 @@ export function Programme({ data, pinned }: { data: SessionsFile; pinned: DateTi
   const practiceCount = otherStarts.filter((s) => s.sessionType === 'fp').length;
   const qualifyingCount = otherStarts.filter((s) => s.sessionType === 'quali' || s.sessionType === 'sprint_quali').length;
   const days = timeline(entries);
+  const firstDay = days[0]?.[0].at;
+  const lastDay = days.at(-1)?.[0].at;
   const dateRange = Interval.fromDateTimes(monday, sunday).toLocaleString({ day: 'numeric', month: 'long', year: 'numeric' });
   const defaultDate = pinned ?? (feature && localStart(feature));
   const defaultDay = selectors.findIndex((day) => day.date.toISODate() === defaultDate?.toISODate());
@@ -148,7 +150,7 @@ export function Programme({ data, pinned }: { data: SessionsFile; pinned: DateTi
         {packed ? <WeekendBoard key={monday.toISODate()} days={selectors} asOf={asOf} defaultDay={Math.max(0, defaultDay)} pinned={!!pinned} /> : <section id="programm" className="lineup" aria-labelledby="lineup-title">
           <p className="section-label"><span>01</span> Der Zeitplan</p>
           <h2 id="lineup-title">Das Programm</h2>
-          <p className="sub">{days.length ? `${days[0][0].at.toFormat('d. LLLL')} bis ${days[days.length - 1][0].at.toFormat('d. LLLL yyyy')} · Alle Zeiten in Berlin.` : 'Derzeit sind keine Sessions eingetragen.'}</p>
+          <p className="sub">{firstDay && lastDay ? `${firstDay.toFormat('d. LLLL')} bis ${lastDay.toFormat('d. LLLL yyyy')} · ${timetableZoneNote(firstDay, lastDay)}` : 'Derzeit sind keine Sessions eingetragen.'}</p>
           {days.map((day) => <Day key={day[0].at.toISODate()} rows={day} />)}
         </section>}
         <aside className="next" aria-labelledby="week-series"><p className="section-label"><span>02</span> Im Überblick</p><h2 id="week-series">Serien dieser Woche</h2>

@@ -7,6 +7,15 @@ import type { Session } from '../types';
 
 export const isRace = (s: Session) => s.sessionType === 'race' || s.sessionType === 'sprint';
 export const localStart = (s: Session) => displayStart(s, DEFAULT_TIME_ZONE).setLocale('de');
+export const programmeZone = (at: DateTime) => at.setZone(DEFAULT_TIME_ZONE).isInDST ? 'MESZ' : 'MEZ';
+
+export function timetableZoneNote(firstDay: DateTime, lastDay = firstDay) {
+  // Date-only entries carry UTC placeholders; keep their displayed calendar dates.
+  const start = firstDay.setZone(DEFAULT_TIME_ZONE, { keepLocalTime: true }).startOf('day');
+  const end = lastDay.setZone(DEFAULT_TIME_ZONE, { keepLocalTime: true }).endOf('day');
+  return `Alle Zeiten in ${start.offset === end.offset ? programmeZone(start) : 'MEZ/MESZ'}.`;
+}
+
 export const eventTitle = (s: Session) => s.eventName.replace(/\bKYALAMI\b/g, 'Kyalami');
 export const seriesName = (s: Session) => SERIES_LABELS.de[s.series];
 const startDay = (s: Session) => localStart(s).toISODate()!;
