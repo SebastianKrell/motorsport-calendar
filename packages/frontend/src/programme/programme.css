@@ -1,8 +1,4 @@
 html, body { margin: 0; background: #f7f7f5; }
-@font-face {
-  font-family: Pixel; font-style: normal; font-weight: 400; font-display: swap;
-  src: url('../fonts/press-start-2p-v16-latin.woff2') format('woff2');
-}
 :root {
   --paper: #f7f7f5; --ink: #211c1a; --wine: #7a1f1f; --line: #c9c6be; --quiet: #59564f;
   --serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
@@ -20,13 +16,11 @@ a:hover, summary:hover { color: var(--wine); }
 .skip:focus { top: 8px; }
 a, summary { -webkit-tap-highlight-color: #e6b3b3; }
 p, h1, h2, h3, ol, ul { margin: 0; }
-header, nav, .brand, .mast, .week-note, .feature-kicker, .section-label, .calendar-button, footer, .cover-top, .cover-foot {
+nav, .mast, .week-note, .feature-kicker, .section-label, .calendar-button, footer, .cover-top, .cover-foot {
   display: flex; align-items: center;
 }
-header { min-height: 72px; justify-content: space-between; border-bottom: 1px solid var(--ink); }
-.brand { gap: .65rem; text-decoration: none; font: .76rem/1.3 Pixel, var(--mono); min-height: 44px; }
-.brand svg { flex: none; }
-nav { gap: 1.65rem; align-self: stretch; }
+header { border-bottom: 1px solid var(--ink); }
+nav { gap: 1.65rem; }
 nav a { display: grid; align-content: center; border-bottom: 3px solid transparent; padding: 3px 1px 0; text-decoration: none; font-size: .93rem; font-weight: 620; min-height: 44px; }
 nav a.active { color: var(--wine); border-color: var(--wine); }
 .mast { justify-content: space-between; padding-top: 1.25rem; }
@@ -105,8 +99,6 @@ section[id], h1[id] { scroll-margin-top: 1rem; }
 }
 @media (max-width: 650px) {
   .sheet { width: calc(100% - 2.25rem); }
-  header { display: block; padding-top: .45rem; }
-  .brand { font-size: .66rem; }
   nav { gap: 1.5rem; }
   .mast { padding-top: .9rem; }
   .label, .section-label, .cover-top, .cover-foot { font-size: .69rem; }

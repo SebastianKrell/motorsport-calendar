@@ -1,6 +1,5 @@
 import { DateTime, Interval } from 'luxon';
 import { getCircuitFlag, getCircuitTimeZone } from '../circuitFlags';
-import { PixelStripes } from '../components/SiteHeader';
 import { SESSION_TYPE_LABELS } from '../i18n';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session, SessionsFile } from '../types';
@@ -109,7 +108,6 @@ export function Programme({ data, reference }: { data: SessionsFile; reference: 
   return <div className="sheet" id="oben">
     <a className="skip" href="#race">Zum Hauptprogramm springen</a>
     <header>
-      <a className="brand" href="#oben" aria-label="Motorsport-Kalender, zum Seitenanfang"><PixelStripes />MOTORSPORT-KALENDER</a>
       <nav aria-label="Hauptnavigation"><a href="#programm" className="active">Programm</a><a href={calendar}>Kalender</a><a href="#serien">Serien</a></nav>
     </header>
     <main>
