@@ -2,6 +2,7 @@ import { createRoot } from 'react-dom/client';
 import type { SessionsFile } from '../types';
 import { Programme } from './Programme';
 import { editionFromUrl } from './schedule';
+import '../flagFont';
 import '../registerServiceWorker';
 import './programme.css';
 

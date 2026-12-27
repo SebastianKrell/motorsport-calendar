@@ -40,6 +40,10 @@ i { font-style: normal; margin: 0 .22rem; color: #99877e; }
 .square { width: .55rem; height: .55rem; display: inline-block; background: var(--wine); margin-right: .22rem; }
 h1, h2 { font-family: var(--serif); font-weight: 500; }
 h1 { font-size: clamp(3.5rem, 5.75vw, 5.2rem); line-height: .94; letter-spacing: -.058em; margin: 1rem 0 1.6rem; text-wrap: balance; overflow-wrap: anywhere; }
+.race-host { display: block; color: var(--quiet); }
+.race-host > span { font-family: 'Twemoji Country Flags', var(--sans); }
+.feature-copy h1:has(+ .race-host) { margin-bottom: .4rem; }
+.feature-copy > .race-host { margin-bottom: 1rem; }
 .when { display: flex; flex-wrap: wrap; gap: 1.1rem 2rem; }
 .when div { display: grid; align-content: start; gap: .15rem; }
 .when .label, .viewing .label { color: var(--quiet); }
@@ -170,6 +174,7 @@ section[id], h1[id] { scroll-margin-top: 1rem; }
 .slot-time { font: 650 .94rem/1.4 var(--mono); color: var(--wine); }
 .slot-series { font: 600 .76rem/1.45 var(--mono); color: var(--quiet); }
 .slot-name { font-size: 1rem; overflow-wrap: anywhere; }
+.slot-name .race-host { font-size: .85rem; }
 .slot-name small { font-weight: 500; font-size: .88rem; }
 .board-info { padding: .65rem .8rem .9rem; border-left: 2px solid var(--wine); }
 .board-info > p { font-size: .87rem; margin-bottom: .5rem; }

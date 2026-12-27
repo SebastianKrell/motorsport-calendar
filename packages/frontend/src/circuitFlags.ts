@@ -11,7 +11,7 @@ const CIRCUIT_COUNTRY_PATTERNS: [RegExp, string, string][] = [
   [/lausitzring/i, '🇩🇪', 'Europe/Berlin'],
   [/norisring/i, '🇩🇪', 'Europe/Berlin'],
   [/tempelhof/i, '🇩🇪', 'Europe/Berlin'],
-  [/spa/i, '🇧🇪', 'Europe/Brussels'],
+  [/\bspa\b/i, '🇧🇪', 'Europe/Brussels'],
   [/zolder/i, '🇧🇪', 'Europe/Brussels'],
   [/silverstone/i, '🇬🇧', 'Europe/London'],
   [/donington/i, '🇬🇧', 'Europe/London'],
@@ -26,7 +26,7 @@ const CIRCUIT_COUNTRY_PATTERNS: [RegExp, string, string][] = [
   [/monte carlo|monaco/i, '🇲🇨', 'Europe/Monaco'],
   [/magny-?cours/i, '🇫🇷', 'Europe/Paris'],
   [/monza/i, '🇮🇹', 'Europe/Rome'],
-  [/imola/i, '🇮🇹', 'Europe/Rome'],
+  [/imola|enzo e dino ferrari/i, '🇮🇹', 'Europe/Rome'],
   [/mugello/i, '🇮🇹', 'Europe/Rome'],
   [/vallelunga/i, '🇮🇹', 'Europe/Rome'],
   [/misano/i, '🇮🇹', 'Europe/Rome'],
@@ -78,6 +78,17 @@ const CIRCUIT_COUNTRY_PATTERNS: [RegExp, string, string][] = [
 export function getCircuitFlag(circuit: string): string | null {
   const match = CIRCUIT_COUNTRY_PATTERNS.find(([pattern]) => pattern.test(circuit));
   return match?.[1] ?? null;
+}
+
+const countryNames = new Intl.DisplayNames('de', { type: 'region' });
+
+export function getCircuitCountry(circuit: string) {
+  const flag = getCircuitFlag(circuit);
+  if (!flag) return null;
+  // A flag consists of two regional indicators, starting with U+1F1E6 for A.
+  const region = [...flag].map((c) => String.fromCharCode(65 + c.codePointAt(0)! - 0x1f1e6)).join('');
+  const name = countryNames.of(region);
+  return name ? { flag, name } : null;
 }
 
 export function getCircuitTimeZone(circuit: string): string | null {

@@ -1,6 +1,6 @@
 import { DateTime, Interval } from 'luxon';
 import { useEffect, useState } from 'react';
-import { getCircuitFlag, getCircuitTimeZone } from '../circuitFlags';
+import { getCircuitCountry, getCircuitTimeZone } from '../circuitFlags';
 import { AppearanceControl } from '../components/AppearanceControl';
 import { SESSION_TYPE_LABELS } from '../i18n';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
@@ -8,20 +8,17 @@ import type { Session, SessionsFile } from '../types';
 import { buildProgramme, eventTitle as title, isRace, localStart, programmeZone, seriesName as series, timeline, timetableZoneNote, weekDays } from './schedule';
 import { Viewing } from './Viewing';
 import { WeekendBoard } from './WeekendBoard';
+import { RaceHost } from './RaceHost';
 
 const calendar = './kalender.html?view=calendar';
 const arrow = <span aria-hidden="true">→</span>;
 const seriesUrl = (s: Session) => `./kalender.html?view=agenda&series=${encodeURIComponent(s.series)}`;
 
-function Cover({ session }: { session: Session }) {
+function Cover({ session, country }: { session: Session; country?: string }) {
   const start = localStart(session);
   const hours = session.endUtc && session.confidence === 'exact'
     ? DateTime.fromISO(session.endUtc).diff(start, 'hours').hours : 0;
   const endurance = hours >= 1 && Number.isInteger(hours);
-  const flag = getCircuitFlag(session.circuit);
-  const country = flag && new Intl.DisplayNames('de', { type: 'region' }).of(
-    [...flag].map((c) => String.fromCharCode(c.codePointAt(0)! - 127397)).join(''),
-  );
   return <Poster top={['Rennplakat', start.toFormat('dd / MM / yy')]} number={endurance ? hours : start.toFormat('dd')}
     unit={endurance ? 'STD' : start.toFormat('LLL')} foot={[series(session), country || 'Motorsport']} />;
 }
@@ -52,10 +49,12 @@ function Headliner({ session, edition }: { session: Session; edition: DateTime }
   const start = localStart(session);
   const zone = getCircuitTimeZone(session.circuit);
   const track = zone ? start.setZone(zone) : null;
+  const country = getCircuitCountry(session.circuit);
   return <section className="feature" aria-labelledby="race">
     <div className="feature-copy">
       <p className="label feature-kicker"><span className="square" /> Im Fokus <i>/</i> {series(session)}</p>
       <h1 id="race">{title(session)}</h1>
+      <RaceHost country={country} />
       <div className="when">
         <div><span className="label">{isRace(session) ? 'Renntag' : 'Datum'}</span><strong>{start.toFormat('cccc, d. LLLL yyyy')}</strong></div>
         <div><span className="label">{isRace(session) ? 'Rennstart' : 'Beginn'}</span>
@@ -65,7 +64,7 @@ function Headliner({ session, edition }: { session: Session; edition: DateTime }
       </div>
       <Viewing session={session} edition={edition} />
     </div>
-    <Cover session={session} />
+    <Cover session={session} country={country?.name} />
   </section>;
 }
 

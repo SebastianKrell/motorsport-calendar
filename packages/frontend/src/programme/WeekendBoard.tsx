@@ -2,10 +2,12 @@ import { useState } from 'react';
 import type { DateTime } from 'luxon';
 import { SESSION_TYPE_LABELS } from '../i18n';
 import { formatTrackTime } from '../formatSessionTime';
+import { getCircuitCountry } from '../circuitFlags';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session } from '../types';
 import { eventTitle, isRace, localStart, seriesName, startGroups, timetableZoneNote, type weekDays } from './schedule';
 import { Viewing } from './Viewing';
+import { RaceHost } from './RaceHost';
 
 type Days = ReturnType<typeof weekDays>;
 const dayIds = ['mo', 'di', 'mi', 'do', 'fr', 'sa', 'so'];
@@ -18,7 +20,8 @@ function SessionList({ sessions, asOf }: { sessions: Session[]; asOf: DateTime }
       const label = <><span className="slot-time">{s.confidence === 'exact'
         ? <time dateTime={s.startUtc}>{localStart(s).toFormat('HH:mm')}</time> : <span aria-hidden="true">—</span>}</span>
         <span className="slot-series">{seriesName(s)}</span>
-        <strong className="slot-name">{s.sessionType !== 'race' && <small>{SESSION_TYPE_LABELS.de[s.sessionType]} · </small>}{eventTitle(s)}</strong></>;
+        <span className="slot-name"><strong>{s.sessionType !== 'race' && <small>{SESSION_TYPE_LABELS.de[s.sessionType]} · </small>}{eventTitle(s)}</strong>
+          {isRace(s) && <RaceHost country={getCircuitCountry(s.circuit)} />}</span></>;
       return <li key={`${s.startUtc}-${s.series}-${s.eventName}-${i}`}>{isRace(s)
         ? <details className="race-info"><summary className="board-row">{label}<span className="visually-hidden"> · Übertragung</span><span className="expand" aria-hidden="true">+</span></summary>
           <div className="board-info">{trackTime && <p>{trackTime} an der Strecke</p>}<Viewing session={s} edition={asOf} /></div>
