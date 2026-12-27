@@ -1,5 +1,6 @@
 import { DateTime, Interval } from 'luxon';
 import { getCircuitFlag, getCircuitTimeZone } from '../circuitFlags';
+import { AppearanceControl } from '../components/AppearanceControl';
 import { SESSION_TYPE_LABELS } from '../i18n';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session, SessionsFile } from '../types';
@@ -109,6 +110,7 @@ export function Programme({ data, reference }: { data: SessionsFile; reference: 
     <a className="skip" href="#race">Zum Hauptprogramm springen</a>
     <header>
       <nav aria-label="Hauptnavigation"><a href="#programm" className="active">Programm</a><a href={calendar}>Kalender</a><a href="#serien">Serien</a></nav>
+      <AppearanceControl language="de" />
     </header>
     <main>
       <div className="mast"><span className="label">Das Wochenendprogramm</span>

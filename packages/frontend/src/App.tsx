@@ -23,14 +23,6 @@ const VIEW_MODE_STORAGE_KEY = 'viewMode-v1';
 // Sender-Frage meist irrelevant und würden die Tabelle unnötig aufblähen.
 const DEFAULT_SESSION_TYPES: SessionType[] = ['race', 'event'];
 
-type Theme = 'light' | 'dark';
-
-// index.html setzt data-theme schon vor dem React-Mount (verhindert Flackern
-// beim Laden) -- hier nur den bereits gesetzten Wert übernehmen.
-function getInitialTheme(): Theme {
-  return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-}
-
 function getInitialLanguage(): Language {
   return localStorage.getItem('language') === 'en' ? 'en' : 'de';
 }
@@ -69,7 +61,6 @@ export function App() {
   );
   const [freeOnly, setFreeOnly] = useState(INITIAL_URL_FILTERS.freeOnly);
   const [loaded, setLoaded] = useState(false);
-  const [theme, setTheme] = useState<Theme>(getInitialTheme);
   const [language, setLanguage] = useState<Language>(getInitialLanguage);
   const [timeZone, setTimeZone] = useState<string>(getInitialTimeZone);
   const [viewMode, setViewMode] = useState<ViewMode>(getInitialViewMode);
@@ -77,11 +68,6 @@ export function App() {
   const [query, setQuery] = useState(INITIAL_URL_FILTERS.query);
   const [online, setOnline] = useState(() => navigator.onLine);
   const text = UI_TEXT[language];
-
-  useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
-  }, [theme]);
 
   useEffect(() => {
     document.documentElement.lang = language;
@@ -210,8 +196,6 @@ export function App() {
   return (
     <>
       <SiteHeader
-        theme={theme}
-        onSelectTheme={setTheme}
         language={language}
         onSelectLanguage={setLanguage}
         timeZone={timeZone}
@@ -316,8 +300,8 @@ export function App() {
           {formattedGeneratedAt && <p>{text.dataAsOf}: {formattedGeneratedAt}</p>}
           <SourceAttribution language={language} />
           <p>
-            <a href={`${import.meta.env.BASE_URL}impressum/`}>{text.imprint}</a> ·{' '}
-            <a href={`${import.meta.env.BASE_URL}datenschutz/`}>{text.privacy}</a>
+            <a href={`${import.meta.env.BASE_URL}impressum/index.html`}>{text.imprint}</a> ·{' '}
+            <a href={`${import.meta.env.BASE_URL}datenschutz/index.html`}>{text.privacy}</a>
           </p>
         </footer>
       </main>

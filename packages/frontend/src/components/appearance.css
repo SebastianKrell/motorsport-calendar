@@ -1,0 +1,18 @@
+.appearance-control {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 44px;
+  white-space: nowrap;
+  font-size: .82rem;
+  font-weight: 600;
+}
+.appearance-control select {
+  font: inherit;
+  color: inherit;
+  background: var(--surface, var(--paper));
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: .38rem .22rem;
+  cursor: pointer;
+}

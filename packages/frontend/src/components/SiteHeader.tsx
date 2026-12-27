@@ -1,6 +1,7 @@
 import { UI_TEXT, type Language } from '../i18n';
 import { TIME_ZONE_OPTIONS } from '../timeZones';
 import { LanguageSelector } from './LanguageSelector';
+import { AppearanceControl } from './AppearanceControl';
 
 // Drei parallele schräge Pixel-Balken vor dem Schriftzug (klassisches
 // "MOTORSPORT"-Wordmark-Motiv) -- nur Rot-Abstufungen, hell zu unserem
@@ -51,15 +52,11 @@ export function PixelStripes() {
 }
 
 export function SiteHeader({
-  theme,
-  onSelectTheme,
   language,
   onSelectLanguage,
   timeZone,
   onSelectTimeZone,
 }: {
-  theme: 'light' | 'dark';
-  onSelectTheme: (theme: 'light' | 'dark') => void;
   language: Language;
   onSelectLanguage: (language: Language) => void;
   timeZone: string;
@@ -75,22 +72,7 @@ export function SiteHeader({
           <h1 className="site-header-title">{text.title}</h1>
         </div>
         <div className="site-header-actions">
-          <div className="theme-toggle" aria-label={text.theme}>
-            <button
-              type="button"
-              className={theme === 'light' ? 'is-active' : ''}
-              onClick={() => onSelectTheme('light')}
-            >
-              {text.light}
-            </button>
-            <button
-              type="button"
-              className={theme === 'dark' ? 'is-active' : ''}
-              onClick={() => onSelectTheme('dark')}
-            >
-              {text.dark}
-            </button>
-          </div>
+          <AppearanceControl language={language} />
           <label className="header-select header-time-zone">
             <span>{text.timeZone}:</span>
             <select value={timeZone} onChange={(event) => onSelectTimeZone(event.target.value)}>

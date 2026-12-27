@@ -12,7 +12,7 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then((cache) => cache.addAll([SCOPE, `${SCOPE}data/sessions.json`]))
+      .then((cache) => cache.addAll([SCOPE, `${SCOPE}appearance.js`, `${SCOPE}data/sessions.json`]))
       .then(() => self.skipWaiting()),
   );
 });

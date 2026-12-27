@@ -21,18 +21,9 @@
     <link rel="manifest" href="/motorsport-calendar/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/motorsport-calendar/icons/icon-180.png" />
     <title>Motorsport-Kalender</title>
+    <script src="/appearance.js"></script>
     <script>
-      (function () {
-        var stored = localStorage.getItem('theme');
-        var theme =
-          stored === 'light' || stored === 'dark'
-            ? stored
-            : window.matchMedia('(prefers-color-scheme: dark)').matches
-              ? 'dark'
-              : 'light';
-        document.documentElement.setAttribute('data-theme', theme);
-        document.documentElement.lang = localStorage.getItem('language') === 'en' ? 'en' : 'de';
-      })();
+      document.documentElement.lang = localStorage.getItem('language') === 'en' ? 'en' : 'de';
     </script>
   </head>
   <body>
