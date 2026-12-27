@@ -1,10 +1,11 @@
 import { DateTime, Interval } from 'luxon';
+import { useEffect, useState } from 'react';
 import { getCircuitFlag, getCircuitTimeZone } from '../circuitFlags';
 import { AppearanceControl } from '../components/AppearanceControl';
 import { SESSION_TYPE_LABELS } from '../i18n';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session, SessionsFile } from '../types';
-import { buildProgramme, eventTitle as title, isRace, localStart, seriesName as series, timeline, weekendDays } from './schedule';
+import { buildProgramme, eventTitle as title, isRace, localStart, seriesName as series, timeline, weekDays } from './schedule';
 import { Viewing } from './Viewing';
 import { WeekendBoard } from './WeekendBoard';
 
@@ -47,13 +48,13 @@ function Poster({ top, number, unit, foot }: { top: [string, string]; number: nu
   </aside>;
 }
 
-function Headliner({ session, edition, onWeekend }: { session: Session; edition: DateTime; onWeekend: boolean }) {
+function Headliner({ session, edition }: { session: Session; edition: DateTime }) {
   const start = localStart(session);
   const zone = getCircuitTimeZone(session.circuit);
   const track = zone ? start.setZone(zone) : null;
   return <section className="feature" aria-labelledby="race">
     <div className="feature-copy">
-      <p className="label feature-kicker"><span className="square" /> {onWeekend ? 'Im Wochenendprogramm' : isRace(session) ? 'Das nächste Rennen' : 'Der nächste Termin'} <i>/</i> {series(session)}</p>
+      <p className="label feature-kicker"><span className="square" /> Im Fokus <i>/</i> {series(session)}</p>
       <h1 id="race">{title(session)}</h1>
       <div className="when">
         <div><span className="label">{isRace(session) ? 'Renntag' : 'Datum'}</span><strong>{start.toFormat('cccc, d. LLLL yyyy')}</strong></div>
@@ -95,16 +96,34 @@ function Day({ rows }: { rows: Row[] }) {
   </div>;
 }
 
-export function Programme({ data, reference }: { data: SessionsFile; reference: DateTime }) {
+export function Programme({ data, pinned }: { data: SessionsFile; pinned: DateTime | null }) {
+  const [now, setNow] = useState(() => DateTime.now());
   const asOf = DateTime.fromISO(data.generatedAt).setZone(DEFAULT_TIME_ZONE);
-  const { edition, weekend, entries, feature, lineup, nextEvents } = buildProgramme(data.sessions, reference);
-  const selectors = weekendDays(entries, weekend.friday);
+  const { monday, sunday, entries, feature, nextUpdate } = buildProgramme(data.sessions, now, pinned);
+  useEffect(() => {
+    if (pinned || nextUpdate === null) return;
+    const refresh = () => setNow(DateTime.now());
+    // Long waits can exceed the browser's signed 32-bit timer limit.
+    const timer = window.setTimeout(refresh, Math.min(Math.max(nextUpdate - Date.now(), 0), 2_147_483_647));
+    document.addEventListener('visibilitychange', refresh);
+    window.addEventListener('pageshow', refresh);
+    return () => {
+      window.clearTimeout(timer);
+      document.removeEventListener('visibilitychange', refresh);
+      window.removeEventListener('pageshow', refresh);
+    };
+  }, [pinned, nextUpdate, now]);
+  const selectors = weekDays(entries, monday);
   const raceCount = selectors.reduce((n, day) => n + day.races.length, 0);
   const packed = raceCount >= 3;
   const otherStarts = selectors.flatMap((d) => d.other);
   const practiceCount = otherStarts.filter((s) => s.sessionType === 'fp').length;
   const qualifyingCount = otherStarts.filter((s) => s.sessionType === 'quali' || s.sessionType === 'sprint_quali').length;
-  const days = timeline(lineup);
+  const days = timeline(entries);
+  const dateRange = Interval.fromDateTimes(monday, sunday).toLocaleString({ day: 'numeric', month: 'long', year: 'numeric' });
+  const defaultDate = pinned ?? (feature && localStart(feature));
+  const defaultDay = selectors.findIndex((day) => day.date.toISODate() === defaultDate?.toISODate());
+  const weekSeries = [...new Map(entries.map((s) => [s.series, s])).values()].sort((a, b) => series(a).localeCompare(series(b), 'de'));
   const seriesEntries = [...new Map(data.sessions.map((s) => [s.series, s])).values()].sort((a, b) => series(a).localeCompare(series(b), 'de'));
   return <div className="sheet" id="oben">
     <a className="skip" href="#race">Zum Hauptprogramm springen</a>
@@ -113,30 +132,28 @@ export function Programme({ data, reference }: { data: SessionsFile; reference: 
       <AppearanceControl language="de" />
     </header>
     <main>
-      <div className="mast"><span className="label">Das Wochenendprogramm</span>
-        <span className="label">Ausgabe {String(edition.weekNumber).padStart(2, '0')} <i>/</i> {edition.weekYear}</span></div>
-      {!packed && <p className="week-note"><b>{weekend.friday.toFormat('dd.MM.')}–{weekend.sunday.toFormat('dd.MM.')}</b>
-        {entries.length ? 'Dieses Wochenende auf der Strecke.' : 'Rennpause an diesem Wochenende.'}</p>}
+      <div className="mast"><span className="label">Die Rennwoche</span>
+        {(pinned || feature) && <span className="label">Ausgabe {String(monday.weekNumber).padStart(2, '0')} <i>/</i> {monday.weekYear}</span>}</div>
+      {!packed && (pinned || feature) && <p className="week-note"><b>{dateRange}</b> · {raceCount} Rennen</p>}
       {packed ? <section className="packed-lead" aria-labelledby="race">
-        <div><p className="label feature-kicker"><span className="square" /> {Interval.fromDateTimes(weekend.friday, weekend.sunday).toLocaleString({ day: 'numeric', month: 'long', year: 'numeric' })}</p>
-          <h1 id="race">{raceCount} Rennen in drei Tagen.</h1>
-          <p className="lead-facts">{new Set(entries.map((s) => s.series)).size} Rennserien <i>/</i> {practiceCount} {practiceCount === 1 ? 'Training' : 'Trainings'} <i>/</i> {qualifyingCount} {qualifyingCount === 1 ? 'Qualifying' : 'Qualifyings'}</p>
+        <div><p className="label feature-kicker"><span className="square" /> {dateRange}</p>
+          <h1 id="race">{raceCount} Rennen in dieser Ausgabe.</h1>
+          <p className="lead-facts">{weekSeries.length} {weekSeries.length === 1 ? 'Rennserie' : 'Rennserien'} <i>/</i> {practiceCount} {practiceCount === 1 ? 'Training' : 'Trainings'} <i>/</i> {qualifyingCount} {qualifyingCount === 1 ? 'Qualifying' : 'Qualifyings'}</p>
         </div>
-        <Poster top={['Wochenendausgabe', `${edition.weekYear}`]} number={edition.weekNumber} unit="KW"
-          foot={[weekend.friday.toFormat('dd.MM.'), weekend.sunday.toFormat('dd.MM.')]} />
-      </section> : feature ? <Headliner session={feature} edition={asOf} onWeekend={entries.includes(feature)} /> :
-        <h1 id="race">Noch keine weiteren Renntermine.</h1>}
+        <Poster top={['Wochenausgabe', `${monday.weekYear}`]} number={monday.weekNumber} unit="KW"
+          foot={[monday.toFormat('dd.MM.'), sunday.toFormat('dd.MM.')]} />
+      </section> : feature ? <Headliner session={feature} edition={asOf} /> :
+        <h1 id="race">{pinned ? 'Keine Rennen in dieser Woche.' : 'Noch keine weiteren Renntermine.'}</h1>}
       <div className={packed ? 'lower packed-lower' : 'lower'}>
-        {packed ? <WeekendBoard days={selectors} asOf={asOf} defaultDay={Math.max(0, edition.weekday - 5)} /> : <section id="programm" className="lineup" aria-labelledby="lineup-title">
+        {packed ? <WeekendBoard key={monday.toISODate()} days={selectors} asOf={asOf} defaultDay={Math.max(0, defaultDay)} pinned={!!pinned} /> : <section id="programm" className="lineup" aria-labelledby="lineup-title">
           <p className="section-label"><span>01</span> Der Zeitplan</p>
           <h2 id="lineup-title">Das Programm</h2>
           <p className="sub">{days.length ? `${days[0][0].at.toFormat('d. LLLL')} bis ${days[days.length - 1][0].at.toFormat('d. LLLL yyyy')} · Alle Zeiten in Berlin.` : 'Derzeit sind keine Sessions eingetragen.'}</p>
           {days.map((day) => <Day key={day[0].at.toISODate()} rows={day} />)}
         </section>}
-        <aside className="next" aria-labelledby="next-title"><p className="section-label"><span>02</span> Die Vorschau</p><h2 id="next-title">Danach am Start</h2>
-          {nextEvents.length ? <ol>{nextEvents.map((s) => <li key={`${s.series}:${s.eventName}`}><a href={`./?view=agenda&series=${s.series}&q=${encodeURIComponent(s.eventName)}`}>
-            <span className="date-tile">{localStart(s).toFormat('dd')}<small>{localStart(s).toFormat('LLL')}</small></span>
-            <span><small>{series(s)}</small><strong>{title(s)}</strong></span>{arrow}</a></li>)}</ol> : <p>Keine weiteren Rennen im Datenstand.</p>}
+        <aside className="next" aria-labelledby="week-series"><p className="section-label"><span>02</span> Im Überblick</p><h2 id="week-series">Serien dieser Woche</h2>
+          {weekSeries.length ? <ul>{weekSeries.map((s) => <li key={s.series}><a href={seriesUrl(s)}>
+            <span><strong>{series(s)}</strong><small>{entries.filter((e) => e.series === s.series && isRace(e)).length} Rennen</small></span>{arrow}</a></li>)}</ul> : <p>Keine Rennserie eingetragen.</p>}
           <a className="calendar-button" href={calendar}>Zum vollständigen Kalender {arrow}</a>
         </aside>
       </div>
@@ -148,6 +165,6 @@ export function Programme({ data, reference }: { data: SessionsFile; reference: 
         </details>
       </section>
     </main>
-    <footer><span>Motorsport-Kalender · Programmvorschau</span>{reference.toMillis() !== asOf.toMillis() && <a href="./programm.html">Zur aktuellen Ausgabe</a>}<span>Datenstand: {asOf.toFormat('dd.MM.yyyy')}</span></footer>
+    <footer><span>Motorsport-Kalender · Rennprogramm</span>{pinned && <a href="./programm.html">Zur aktuellen Ausgabe</a>}<span>Datenstand: {asOf.toFormat('dd.MM.yyyy')}</span></footer>
   </div>;
 }

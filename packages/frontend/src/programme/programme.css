@@ -65,7 +65,7 @@ h2 { font-size: clamp(2.2rem, 3.65vw, 3.3rem); line-height: 1.06; letter-spacing
 .day { margin-top: 1.35rem; }
 .day h3 { display: flex; gap: .65rem; align-items: baseline; padding: .55rem .7rem; border-top: 1px solid var(--ink); background: var(--paper-band); font-size: 1rem; }
 .day h3 span { color: var(--quiet); font: .82rem var(--mono); }
-.slots, .next ol { list-style: none; padding: 0; }
+.slots, .next ul { list-style: none; padding: 0; }
 .slots li, .qualifying summary { display: flex; align-items: baseline; padding: .72rem .7rem; gap: .8rem; border-bottom: 1px solid var(--line); }
 .slots time, .qualifying time { min-width: 3.8rem; font: 600 .92rem var(--mono); color: var(--wine); }
 .slots li div { font-size: .94rem; }
@@ -83,9 +83,7 @@ details[open] > summary .expand { transform: rotate(45deg); }
 .next a:not(.calendar-button) { display: flex; align-items: center; gap: 1rem; min-height: 66px; text-decoration: none; }
 .next li a > span:last-child { margin-left: auto; }
 .next li a:hover strong { text-decoration: underline; }
-.date-tile { flex: none; width: 2.3rem; display: grid; color: var(--wine); font: 1.7rem/1 var(--serif); }
 .next small { display: block; color: var(--quiet); font: .73rem/1.45 var(--mono); text-transform: uppercase; letter-spacing: .04em; }
-.date-tile small { color: var(--wine); }
 .next strong { font-size: .96rem; }
 .calendar-button { justify-content: space-between; gap: .75rem; min-height: 46px; padding: .65rem 1rem; background: var(--solid-wine); color: white; text-decoration: none; font-weight: 600; margin-top: 1.15rem; }
 .calendar-button:hover { color: white; background: #501818; }
@@ -163,6 +161,7 @@ section[id], h1[id] { scroll-margin-top: 1rem; }
 .day-picker .selected span { text-decoration: underline; text-underline-offset: .22em; }
 .day-picker label:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 3px; z-index: 1; }
 .board-heading { margin: 1.6rem 0 .85rem; }
+.day-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: .6rem; color: var(--quiet); font-size: .89rem; }
 .board-heading h2 { font-size: clamp(2rem, 3.1vw, 2.85rem); }
 .board-rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
 .board-rows > li { border-bottom: 1px solid var(--line); }

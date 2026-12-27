@@ -1,6 +1,7 @@
 import { DateTime } from 'luxon';
 import { displayStart } from '../formatSessionTime';
 import { SERIES_LABELS } from '../i18n';
+import { DEFAULT_DURATION_MINUTES } from '../sessionDuration';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session } from '../types';
 
@@ -13,25 +14,20 @@ const endDay = (s: Session) => s.endUtc && s.confidence === 'exact'
   ? DateTime.fromISO(s.endUtc).setZone(DEFAULT_TIME_ZONE).toISODate()!
   : startDay(s);
 
-function weekendOf(date: DateTime) {
-  const friday = date.startOf('week').plus({ days: 4 });
-  return { friday, sunday: friday.plus({ days: 2 }) };
-}
-
-export function editionFromUrl(search: URLSearchParams, generatedAt: string) {
+export function editionFromUrl(search: URLSearchParams) {
   const value = search.get('weekend');
-  if (value === null) return DateTime.fromISO(generatedAt);
+  if (value === null) return null;
   const date = DateTime.fromISO(value, { zone: DEFAULT_TIME_ZONE });
   if (date.toISODate() !== value) throw new Error('Ungültiges Wochenenddatum. Bitte JJJJ-MM-TT verwenden.');
   return date;
 }
 
-export function weekendDays(entries: Session[], friday: DateTime) {
-  return Array.from({ length: 3 }, (_, i) => {
-    const date = friday.plus({ days: i });
+export function weekDays(entries: Session[], monday: DateTime) {
+  return Array.from({ length: 7 }, (_, i) => {
+    const date = monday.plus({ days: i });
     const starts = entries.filter((s) => startDay(s) === date.toISODate());
     return { date, races: starts.filter(isRace), other: starts.filter((s) => !isRace(s)) };
-  });
+  }).filter((d) => d.date.weekday >= 5 || d.races.length || d.other.length);
 }
 
 export function startGroups(sessions: Session[]) {
@@ -42,33 +38,28 @@ export function startGroups(sessions: Session[]) {
   return { timed, untimed };
 }
 
-export function buildProgramme(sessions: Session[], date: DateTime) {
-  const edition = date.setZone(DEFAULT_TIME_ZONE).setLocale('de');
-  const weekend = weekendOf(edition);
-  const sorted = [...sessions].sort((a, b) => a.startUtc.localeCompare(b.startUtc));
-  const overlaps = (s: Session, range: typeof weekend) =>
-    startDay(s) <= range.sunday.toISODate()! && endDay(s) >= range.friday.toISODate()!;
-  const entries = sorted.filter((s) => overlaps(s, weekend));
-  const eligible = (s: Session) => s.confidence === 'date-only'
-    ? startDay(s) >= edition.toISODate()!
-    : DateTime.fromISO(s.endUtc ?? s.startUtc) >= edition;
-  const upcoming = sorted.filter(eligible);
-  const feature = entries.find((s) => isRace(s) && eligible(s))
-    ?? entries.find(isRace) ?? upcoming.find(isRace) ?? upcoming[0];
-  // When the edition is quiet, show the programme around the next race instead.
-  const focusDate = feature ? localStart(feature) : edition;
-  const focus = entries.length ? weekend : weekendOf(focusDate);
-  const lineup = entries.length ? entries : sorted.filter((s) =>
-    overlaps(s, focus) || (feature && startDay(s) === startDay(feature)));
-  const nextRaces = upcoming.filter((s) => isRace(s) && startDay(s) > focus.sunday.toISODate()!);
-  const seen = new Set<string>();
-  const nextEvents = nextRaces.filter((s) => {
-    const key = `${s.series}:${s.eventName}`;
-    if (seen.has(key)) return false;
-    seen.add(key);
-    return true;
-  }).slice(0, 3);
-  return { edition, weekend, entries, feature, lineup, nextEvents };
+function raceCutoff(s: Session): number {
+  if (s.confidence === 'date-only') {
+    const lastDate = (s.endUtc ?? s.startUtc).slice(0, 10);
+    return DateTime.fromISO(lastDate, { zone: DEFAULT_TIME_ZONE }).plus({ days: 1 }).toMillis();
+  }
+  return s.endUtc ? DateTime.fromISO(s.endUtc).toMillis()
+    : localStart(s).plus({ minutes: DEFAULT_DURATION_MINUTES[s.sessionType] }).toMillis();
+}
+
+export function buildProgramme(sessions: Session[], now: DateTime, pinned: DateTime | null = null) {
+  const dated = sessions.map((session) => ({ session, day: startDay(session) }))
+    .sort((a, b) => a.day.localeCompare(b.day) || a.session.startUtc.localeCompare(b.session.startUtc));
+  // A race belongs to its start week, even when it is still running on Monday.
+  const next = pinned ? undefined : dated.find(({ session }) => isRace(session) && raceCutoff(session) > now.toMillis());
+  const anchor = pinned ?? (next && DateTime.fromISO(next.day, { zone: DEFAULT_TIME_ZONE }));
+  const monday = (anchor ?? now).setZone(DEFAULT_TIME_ZONE).setLocale('de').startOf('week');
+  const sunday = monday.plus({ days: 6 });
+  const first = monday.toISODate()!;
+  const last = sunday.toISODate()!;
+  const entries = anchor ? dated.filter(({ day }) => day >= first && day <= last).map(({ session }) => session) : [];
+  const feature = next?.session ?? entries.find(isRace);
+  return { monday, sunday, entries, feature, nextUpdate: next ? raceCutoff(next.session) : null };
 }
 
 export function timeline(sessions: Session[]) {

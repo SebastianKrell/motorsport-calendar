@@ -10,5 +10,5 @@ fetch('./data/sessions.json')
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json() as Promise<SessionsFile>;
   })
-  .then((data) => root.render(<Programme data={data} reference={editionFromUrl(new URLSearchParams(window.location.search), data.generatedAt)} />))
+  .then((data) => root.render(<Programme data={data} pinned={editionFromUrl(new URLSearchParams(window.location.search))} />))
   .catch((error: Error) => root.render(<p role="alert">Rennprogramm nicht verfügbar: {error.message} <a href="./programm.html">Zur aktuellen Ausgabe</a></p>));

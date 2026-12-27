@@ -4,11 +4,11 @@ import { SESSION_TYPE_LABELS } from '../i18n';
 import { formatTrackTime } from '../formatSessionTime';
 import { DEFAULT_TIME_ZONE } from '../timeZones';
 import type { Session } from '../types';
-import { eventTitle, isRace, localStart, seriesName, startGroups, type weekendDays } from './schedule';
+import { eventTitle, isRace, localStart, seriesName, startGroups, type weekDays } from './schedule';
 import { Viewing } from './Viewing';
 
-type Days = ReturnType<typeof weekendDays>;
-const dayIds = ['fr', 'sa', 'so'];
+type Days = ReturnType<typeof weekDays>;
+const dayIds = ['mo', 'di', 'mi', 'do', 'fr', 'sa', 'so'];
 
 function SessionList({ sessions, asOf }: { sessions: Session[]; asOf: DateTime }) {
   const { timed, untimed } = startGroups(sessions);
@@ -32,24 +32,24 @@ function SessionList({ sessions, asOf }: { sessions: Session[]; asOf: DateTime }
       {rows(untimed)}</section>}</>;
 }
 
-export function WeekendBoard({ days, asOf, defaultDay }: { days: Days; asOf: DateTime; defaultDay: number }) {
+export function WeekendBoard({ days, asOf, defaultDay, pinned }: { days: Days; asOf: DateTime; defaultDay: number; pinned: boolean }) {
   const [index, setIndex] = useState(() => {
-    const requested = new URLSearchParams(window.location.search).get('day');
-    const i = dayIds.indexOf(requested ?? '');
+    const requested = pinned && new URLSearchParams(window.location.search).get('day');
+    const i = days.findIndex((d) => dayIds[d.date.weekday - 1] === requested);
     return i < 0 ? defaultDay : i;
   });
   const day = days[index];
   function selectDay(i: number) {
     setIndex(i);
+    if (!pinned) return;
     const url = new URL(window.location.href);
-    url.searchParams.set('weekend', days[0].date.toISODate()!);
-    url.searchParams.set('day', dayIds[i]);
+    url.searchParams.set('day', dayIds[days[i].date.weekday - 1]);
     window.history.replaceState(null, '', url);
   }
   return <section className="weekend-board" id="programm" aria-label="Tagesprogramm">
     <fieldset className="day-picker"><legend className="visually-hidden">Programmtag wählen</legend>
-      {days.map((d, i) => <label key={dayIds[i]} className={i === index ? 'selected' : undefined}>
-        <input type="radio" name="programmtag" value={dayIds[i]} checked={i === index} onChange={() => selectDay(i)} aria-controls="day-programme" />
+      {days.map((d, i) => <label key={d.date.weekday} className={i === index ? 'selected' : undefined}>
+        <input type="radio" name="programmtag" value={dayIds[d.date.weekday - 1]} checked={i === index} onChange={() => selectDay(i)} aria-controls="day-programme" />
         <span>{d.date.toFormat('cccc')}</span><small>{d.races.length} Rennen</small>
       </label>)}
     </fieldset>
@@ -63,6 +63,7 @@ export function WeekendBoard({ days, asOf, defaultDay }: { days: Days; asOf: Dat
       {day.other.length > 0 && (day.races.length > 0
         ? <details className="other-sessions"><summary>Weitere Sessions ({day.other.length}) · {Array.from(new Set(day.other.map((s) => SESSION_TYPE_LABELS.de[s.sessionType]))).join(', ')} <span className="expand" aria-hidden="true">+</span></summary><SessionList sessions={day.other} asOf={asOf} /></details>
         : <SessionList sessions={day.other} asOf={asOf} />)}
+      {!pinned && <a className="day-link" href={`?weekend=${day.date.toISODate()}&day=${dayIds[day.date.weekday - 1]}`}>Direktlink zu diesem Programmtag</a>}
     </div>
   </section>;
 }

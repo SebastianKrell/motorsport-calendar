@@ -1,16 +1,6 @@
 import { DateTime } from 'luxon';
+import { DEFAULT_DURATION_MINUTES } from './sessionDuration';
 import type { Session, SessionType } from './types';
-
-// Fallback-Dauer, falls kein endUtc vorliegt (z.B. ICS-Quellen ohne Endzeit) --
-// grobe, aber plausible Richtwerte pro Sessiontyp.
-const DEFAULT_DURATION_MINUTES: Record<SessionType, number> = {
-  fp: 90,
-  sprint_quali: 45,
-  quali: 60,
-  sprint: 60,
-  race: 180,
-  event: 480,
-};
 
 export interface IcsCalendarOptions {
   /** Kalendername, den Kalender-Apps beim Abonnieren anzeigen (X-WR-CALNAME). */
