@@ -5,23 +5,29 @@
 //   das Netz verfügbar ist.
 // - Gehashte Build-Assets (/assets/*): Cache zuerst, sie ändern sich nie.
 // Neue Version = neuer CACHE-Name; alte Caches werden beim Aktivieren gelöscht.
-const CACHE = 'motorsport-calendar-v1';
+const CACHE = 'motorsport-calendar-v2';
 const SCOPE = self.registration.scope;
 
+async function cachePages() {
+  const response = await fetch(`${SCOPE}build-manifest.json`, { cache: 'reload' });
+  if (!response.ok) throw new Error(`Build manifest: HTTP ${response.status}`);
+  const chunks = Object.values(await response.json());
+  const assets = chunks.flatMap((chunk) => [chunk.file, ...(chunk.css ?? []), ...(chunk.assets ?? [])])
+    .filter((file) => file.startsWith('assets/'));
+  const paths = new Set(['', 'index.html', 'programm.html', 'kalender.html', 'appearance.js', 'data/sessions.json', ...assets]);
+  const cache = await caches.open(CACHE);
+  await cache.addAll([...paths].map((path) => new Request(SCOPE + path, { cache: 'reload' })));
+}
+
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches
-      .open(CACHE)
-      .then((cache) => cache.addAll([SCOPE, `${SCOPE}appearance.js`, `${SCOPE}data/sessions.json`]))
-      .then(() => self.skipWaiting()),
-  );
+  event.waitUntil(cachePages().then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((key) => key.startsWith('motorsport-calendar-') && key !== CACHE).map((key) => caches.delete(key))))
       .then(() => self.clients.claim()),
   );
 });
@@ -35,10 +41,6 @@ async function networkFirst(request) {
   } catch (error) {
     const cached = await cache.match(request, { ignoreSearch: request.mode === 'navigate' });
     if (cached) return cached;
-    if (request.mode === 'navigate') {
-      const shell = await cache.match(SCOPE);
-      if (shell) return shell;
-    }
     throw error;
   }
 }

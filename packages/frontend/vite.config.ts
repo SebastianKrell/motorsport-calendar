@@ -40,6 +40,6 @@ function icsFeedsPlugin(): Plugin {
 // zeigen HTML und Static-Server auf unterschiedliche Pfade.
 export default defineConfig(({ command, isPreview }) => ({
   base: command === 'build' || isPreview ? '/motorsport-calendar/' : '/',
-  build: { rolldownOptions: { input: ['index.html', 'programm.html'] } },
+  build: { manifest: 'build-manifest.json', rolldownOptions: { input: ['index.html', 'programm.html', 'kalender.html'] } },
   plugins: [react(), icsFeedsPlugin()],
 }));

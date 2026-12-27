@@ -84,6 +84,7 @@ export const SESSION_TYPE_LABELS: Record<Language, Record<SessionType, string>> 
 export const UI_TEXT = {
   de: {
     title: 'MOTORSPORT-KALENDER',
+    raceWeek: 'Zur Rennwoche',
     light: 'Hell',
     dark: 'Dunkel',
     system: 'System',
@@ -154,6 +155,7 @@ export const UI_TEXT = {
   },
   en: {
     title: 'MOTORSPORT CALENDAR',
+    raceWeek: 'Race week programme',
     light: 'Light',
     dark: 'Dark',
     system: 'System',

@@ -202,6 +202,7 @@ export function App() {
         onSelectTimeZone={setTimeZone}
       />
       <main>
+        <a className="programme-link" href="./">← {text.raceWeek}</a>
         {error && <p role="alert">{text.loadError}: {error}</p>}
         {!online && (
           <p className="offline-notice" role="status">
@@ -296,7 +297,7 @@ export function App() {
         {viewMode === 'calendar' && <MonthCalendar sessions={filtered} language={language} timeZone={timeZone} />}
         {viewMode === 'week' && <WeekView sessions={filtered} language={language} timeZone={timeZone} />}
         {viewMode === 'agenda' && <AgendaView sessions={filtered} language={language} timeZone={timeZone} />}
-        <footer>
+        <footer id="quellen">
           {formattedGeneratedAt && <p>{text.dataAsOf}: {formattedGeneratedAt}</p>}
           <SourceAttribution language={language} />
           <p>

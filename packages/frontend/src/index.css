@@ -232,6 +232,8 @@ main {
   border-bottom-color: var(--brand);
 }
 
+.programme-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-text); }
+
 .filters {
   display: flex;
   flex-wrap: wrap;

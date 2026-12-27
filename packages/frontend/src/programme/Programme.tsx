@@ -9,9 +9,9 @@ import { buildProgramme, eventTitle as title, isRace, localStart, seriesName as 
 import { Viewing } from './Viewing';
 import { WeekendBoard } from './WeekendBoard';
 
-const calendar = './?view=calendar';
+const calendar = './kalender.html?view=calendar';
 const arrow = <span aria-hidden="true">→</span>;
-const seriesUrl = (s: Session) => `./?view=agenda&series=${encodeURIComponent(s.series)}`;
+const seriesUrl = (s: Session) => `./kalender.html?view=agenda&series=${encodeURIComponent(s.series)}`;
 
 function Cover({ session }: { session: Session }) {
   const start = localStart(session);
@@ -165,6 +165,8 @@ export function Programme({ data, pinned }: { data: SessionsFile; pinned: DateTi
         </details>
       </section>
     </main>
-    <footer><span>Motorsport-Kalender · Rennprogramm</span>{pinned && <a href="./programm.html">Zur aktuellen Ausgabe</a>}<span>Datenstand: {asOf.toFormat('dd.MM.yyyy')}</span></footer>
+    <footer><span>Motorsport-Kalender · Rennprogramm</span>{pinned && <a href="./">Zur aktuellen Ausgabe</a>}
+      <span><a href="./kalender.html#quellen">Quellen</a> · <a href="./impressum/">Impressum</a> · <a href="./datenschutz/">Datenschutz</a></span>
+      <span>Datenstand: {asOf.toFormat('dd.MM.yyyy')}</span></footer>
   </div>;
 }
