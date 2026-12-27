@@ -17,7 +17,7 @@ const STRIPE_PIXEL_SIZE = 3;
 const STRIPE_SHIFT_EVERY = 2;
 const STRIPE_MAX_SHIFT = Math.floor((STRIPE_ROWS - 1) / STRIPE_SHIFT_EVERY);
 
-function PixelStripes() {
+export function PixelStripes() {
   const pixels = STRIPE_BARS.flatMap((bar) =>
     Array.from({ length: STRIPE_ROWS }, (_, row) => {
       const shift = STRIPE_MAX_SHIFT - Math.floor(row / STRIPE_SHIFT_EVERY);
